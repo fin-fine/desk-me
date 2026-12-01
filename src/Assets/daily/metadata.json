@@ -1,0 +1,725 @@
+{
+  "frameCount": 18,
+  "frames": [
+    {
+      "index": 0,
+      "file": "frame_00.png",
+      "kind": "idle_open",
+      "sourceCell": 0,
+      "sourceBBox": [
+        180,
+        13,
+        358,
+        464
+      ],
+      "footXSource": 271.88,
+      "footYSource": 463,
+      "scale": 0.909091,
+      "pasteOffset": [
+        -87,
+        7
+      ],
+      "opaqueBBox": [
+        77,
+        19,
+        238,
+        428
+      ],
+      "sha256": "8ec3fb1d890496cc8399fb6ee222728a1549eef038335433b12cb77cf521b075"
+    },
+    {
+      "index": 1,
+      "file": "frame_01.png",
+      "kind": "blink_half",
+      "sourceCell": 1,
+      "sourceBBox": [
+        180,
+        13,
+        358,
+        464
+      ],
+      "footXSource": 271.79,
+      "footYSource": 463,
+      "scale": 0.909091,
+      "pasteOffset": [
+        -87,
+        7
+      ],
+      "opaqueBBox": [
+        77,
+        19,
+        238,
+        428
+      ],
+      "sha256": "458828ecd245e83651ca777882d1a1e9e8d125677219c6ba58b21e35eb8e37c3"
+    },
+    {
+      "index": 2,
+      "file": "frame_02.png",
+      "kind": "blink_closed",
+      "sourceCell": 2,
+      "sourceBBox": [
+        180,
+        13,
+        358,
+        464
+      ],
+      "footXSource": 271.84,
+      "footYSource": 463,
+      "scale": 0.909091,
+      "pasteOffset": [
+        -87,
+        7
+      ],
+      "opaqueBBox": [
+        77,
+        19,
+        238,
+        428
+      ],
+      "sha256": "44b75d2972d1efd5598b29577d0d94c9d24bdb9f049be244527b315c0d16f34c"
+    },
+    {
+      "index": 3,
+      "file": "frame_03.png",
+      "kind": "small_wave_start",
+      "sourceCell": 3,
+      "sourceBBox": [
+        180,
+        14,
+        358,
+        464
+      ],
+      "footXSource": 271.88,
+      "footYSource": 463,
+      "scale": 0.909091,
+      "pasteOffset": [
+        -87,
+        7
+      ],
+      "opaqueBBox": [
+        77,
+        20,
+        238,
+        428
+      ],
+      "sha256": "d3c5132ec7e2b6f181b7a361f23545a60bec7e0ee6bcb9fb78acebc3a5d7d5f1"
+    },
+    {
+      "index": 4,
+      "file": "frame_04.png",
+      "kind": "small_wave_middle",
+      "sourceCell": 4,
+      "sourceBBox": [
+        180,
+        14,
+        357,
+        464
+      ],
+      "footXSource": 271.84,
+      "footYSource": 463,
+      "scale": 0.909091,
+      "pasteOffset": [
+        -87,
+        7
+      ],
+      "opaqueBBox": [
+        77,
+        20,
+        237,
+        428
+      ],
+      "sha256": "7db529a6a5de9dc37be70ca12fd5e5fc5dccb6608cdb3e9a5caa802f8a145c07"
+    },
+    {
+      "index": 5,
+      "file": "frame_05.png",
+      "kind": "small_wave_end",
+      "sourceCell": 5,
+      "sourceBBox": [
+        166,
+        14,
+        357,
+        464
+      ],
+      "footXSource": 271.72,
+      "footYSource": 463,
+      "scale": 0.909091,
+      "pasteOffset": [
+        -87,
+        7
+      ],
+      "opaqueBBox": [
+        64,
+        20,
+        237,
+        428
+      ],
+      "sha256": "1020ef8252ab508a8e029312d00c0b6ae74146f37c6bc7669e4f68acef322817"
+    },
+    {
+      "index": 6,
+      "file": "frame_06.png",
+      "kind": "pat_lift",
+      "sourceAtlas": "daily-expansion-v1.png",
+      "sourceCell": 0,
+      "sourceBBox": [
+        118,
+        11,
+        260,
+        354
+      ],
+      "scale": 1.195906,
+      "anchorMode": "foot_baseline",
+      "sourceAnchor": [
+        195.495,
+        353
+      ],
+      "targetAnchor": [
+        160,
+        428
+      ],
+      "pasteOffset": [
+        -74,
+        6
+      ],
+      "opaqueBBox": [
+        67,
+        19,
+        237,
+        429
+      ],
+      "sha256": "d0bffbf65578717587d01b71869a31c020a7fcb4ea03f36c1682d02a41dc7030"
+    },
+    {
+      "index": 7,
+      "file": "frame_07.png",
+      "kind": "pat_content",
+      "sourceAtlas": "daily-expansion-v1.png",
+      "sourceCell": 1,
+      "sourceBBox": [
+        116,
+        11,
+        263,
+        353
+      ],
+      "scale": 1.195906,
+      "anchorMode": "foot_baseline",
+      "sourceAnchor": [
+        194.799,
+        352
+      ],
+      "targetAnchor": [
+        160,
+        428
+      ],
+      "pasteOffset": [
+        -73,
+        7
+      ],
+      "opaqueBBox": [
+        66,
+        21,
+        241,
+        429
+      ],
+      "sha256": "65fbc4b52eccfb27ed53d1f60500e227d1333e2bec7d57e623d1b39b37bd61db"
+    },
+    {
+      "index": 8,
+      "file": "frame_08.png",
+      "kind": "pat_lean",
+      "sourceAtlas": "daily-expansion-v1.png",
+      "sourceCell": 2,
+      "sourceBBox": [
+        116,
+        11,
+        261,
+        353
+      ],
+      "scale": 1.195906,
+      "anchorMode": "foot_baseline",
+      "sourceAnchor": [
+        194.574,
+        352
+      ],
+      "targetAnchor": [
+        160,
+        428
+      ],
+      "pasteOffset": [
+        -73,
+        7
+      ],
+      "opaqueBBox": [
+        66,
+        20,
+        239,
+        429
+      ],
+      "sha256": "fae0bcd41c641b020dabdcafc5321b43c8e96cbfbd3db9f12afcdba8c33d22bc"
+    },
+    {
+      "index": 9,
+      "file": "frame_09.png",
+      "kind": "pat_settle",
+      "sourceAtlas": "daily-expansion-v1.png",
+      "sourceCell": 3,
+      "sourceBBox": [
+        112,
+        11,
+        258,
+        353
+      ],
+      "scale": 1.195906,
+      "anchorMode": "foot_baseline",
+      "sourceAnchor": [
+        195.27,
+        352
+      ],
+      "targetAnchor": [
+        160,
+        428
+      ],
+      "pasteOffset": [
+        -74,
+        7
+      ],
+      "opaqueBBox": [
+        60,
+        21,
+        234,
+        430
+      ],
+      "sha256": "de0e2a0fb405f650688a0f9e80cd63aae4a2955655eb251f743bbb19df3ebe16"
+    },
+    {
+      "index": 10,
+      "file": "frame_10.png",
+      "kind": "startle",
+      "sourceAtlas": "daily-expansion-v1.png",
+      "sourceCell": 4,
+      "sourceBBox": [
+        115,
+        13,
+        263,
+        352
+      ],
+      "scale": 1.195906,
+      "anchorMode": "foot_baseline",
+      "sourceAnchor": [
+        193.901,
+        351
+      ],
+      "targetAnchor": [
+        160,
+        428
+      ],
+      "pasteOffset": [
+        -72,
+        8
+      ],
+      "opaqueBBox": [
+        65,
+        24,
+        242,
+        428
+      ],
+      "sha256": "6c461ddc650f5411d40669cc289d8a1b841489f6bc0c717f708b89cc7e15124d"
+    },
+    {
+      "index": 11,
+      "file": "frame_11.png",
+      "kind": "held_tucked",
+      "sourceAtlas": "daily-expansion-v1.png",
+      "sourceCell": 5,
+      "sourceBBox": [
+        104,
+        10,
+        287,
+        303
+      ],
+      "scale": 1.195906,
+      "anchorMode": "head_top_and_cranial_center_for_suspended_pose",
+      "sourceAnchor": [
+        185.5,
+        10
+      ],
+      "targetAnchor": [
+        157.0,
+        19
+      ],
+      "pasteOffset": [
+        -65,
+        7
+      ],
+      "opaqueBBox": [
+        59,
+        19,
+        278,
+        369
+      ],
+      "sha256": "68e1d0216ab24b6cc3f37c2a5831ddfa9796ce475655958b7d4c50bf91087dd0"
+    },
+    {
+      "index": 12,
+      "file": "frame_12.png",
+      "kind": "held_wriggle",
+      "sourceAtlas": "daily-expansion-v1.png",
+      "sourceCell": 6,
+      "sourceBBox": [
+        100,
+        10,
+        290,
+        306
+      ],
+      "scale": 1.195906,
+      "anchorMode": "head_top_and_cranial_center_for_suspended_pose",
+      "sourceAnchor": [
+        182.5,
+        10
+      ],
+      "targetAnchor": [
+        157.0,
+        19
+      ],
+      "pasteOffset": [
+        -61,
+        7
+      ],
+      "opaqueBBox": [
+        59,
+        19,
+        285,
+        373
+      ],
+      "sha256": "2f1d77f2221adbeac249d2afe944413b26d1a9d2749d35751299ec870b5aead5"
+    },
+    {
+      "index": 13,
+      "file": "frame_13.png",
+      "kind": "land_crouch",
+      "sourceAtlas": "daily-expansion-v1.png",
+      "sourceCell": 7,
+      "sourceBBox": [
+        112,
+        45,
+        273,
+        351
+      ],
+      "scale": 1.195906,
+      "anchorMode": "foot_baseline",
+      "sourceAnchor": [
+        186.607,
+        350
+      ],
+      "targetAnchor": [
+        160,
+        428
+      ],
+      "pasteOffset": [
+        -63,
+        9
+      ],
+      "opaqueBBox": [
+        71,
+        64,
+        263,
+        429
+      ],
+      "sha256": "6c365767d8617fa9c00d92e894a38dbaf5c379798f9c78bdafa9e9585c652358"
+    },
+    {
+      "index": 14,
+      "file": "frame_14.png",
+      "kind": "chase_reach",
+      "sourceAtlas": "daily-expansion-v1.png",
+      "sourceCell": 8,
+      "sourceBBox": [
+        102,
+        10,
+        303,
+        354
+      ],
+      "scale": 1.195906,
+      "anchorMode": "foot_baseline",
+      "sourceAnchor": [
+        212.536,
+        353
+      ],
+      "targetAnchor": [
+        160,
+        428
+      ],
+      "pasteOffset": [
+        -94,
+        6
+      ],
+      "opaqueBBox": [
+        28,
+        19,
+        269,
+        429
+      ],
+      "sha256": "48a9cd0230a04b66604de73b342fe456069fbda06d447a42c2993c774b6ddd32"
+    },
+    {
+      "index": 15,
+      "file": "frame_15.png",
+      "kind": "chase_catch",
+      "sourceAtlas": "daily-expansion-v1.png",
+      "sourceCell": 9,
+      "sourceBBox": [
+        109,
+        11,
+        300,
+        354
+      ],
+      "scale": 1.195906,
+      "anchorMode": "foot_baseline",
+      "sourceAnchor": [
+        177.193,
+        353
+      ],
+      "targetAnchor": [
+        160,
+        428
+      ],
+      "pasteOffset": [
+        -52,
+        6
+      ],
+      "opaqueBBox": [
+        79,
+        20,
+        306,
+        429
+      ],
+      "sha256": "a79f996aa4664295cd8bf902029ecdbbea4812cadbd2c1af76eae6fe65e890bd"
+    },
+    {
+      "index": 16,
+      "file": "frame_16.png",
+      "kind": "sulk",
+      "sourceAtlas": "daily-expansion-v1.png",
+      "sourceCell": 10,
+      "sourceBBox": [
+        112,
+        10,
+        258,
+        353
+      ],
+      "scale": 1.195906,
+      "anchorMode": "foot_baseline",
+      "sourceAnchor": [
+        192.009,
+        352
+      ],
+      "targetAnchor": [
+        160,
+        428
+      ],
+      "pasteOffset": [
+        -70,
+        7
+      ],
+      "opaqueBBox": [
+        64,
+        19,
+        239,
+        430
+      ],
+      "sha256": "f9949fc815ba35efb9ddd813f4ec602fcdbb4dd7adf0335c69221e864a99084f"
+    },
+    {
+      "index": 17,
+      "file": "frame_17.png",
+      "kind": "reconcile_peek",
+      "sourceAtlas": "daily-expansion-v1.png",
+      "sourceCell": 11,
+      "sourceBBox": [
+        113,
+        12,
+        264,
+        354
+      ],
+      "scale": 1.195906,
+      "anchorMode": "foot_baseline",
+      "sourceAnchor": [
+        191.512,
+        353
+      ],
+      "targetAnchor": [
+        160,
+        428
+      ],
+      "pasteOffset": [
+        -69,
+        6
+      ],
+      "opaqueBBox": [
+        67,
+        21,
+        247,
+        429
+      ],
+      "sha256": "7033d04c004042b49c4a1ccbdb373454dc52ebccc4fe7c30e1351f71329b52c5"
+    }
+  ],
+  "clips": {
+    "idle": {
+      "frames": [
+        0,
+        1,
+        2,
+        1,
+        0
+      ],
+      "durationMs": [
+        3000,
+        80,
+        110,
+        80,
+        1200
+      ],
+      "loop": true
+    },
+    "greet": {
+      "frames": [
+        0,
+        3,
+        4,
+        5,
+        4,
+        3,
+        0
+      ],
+      "durationMs": [
+        100,
+        140,
+        150,
+        170,
+        150,
+        140,
+        500
+      ],
+      "loop": false
+    },
+    "dance": {
+      "frames": [
+        3,
+        4,
+        5,
+        4
+      ],
+      "durationMs": [
+        180,
+        180,
+        180,
+        180
+      ],
+      "loop": true
+    },
+    "sleep": {
+      "frames": [
+        2
+      ],
+      "durationMs": [
+        1000
+      ],
+      "loop": true
+    },
+    "pat": {
+      "frames": [
+        6,
+        7,
+        8,
+        7,
+        9,
+        0
+      ],
+      "durationMs": [
+        150,
+        180,
+        240,
+        140,
+        180,
+        500
+      ],
+      "loop": false
+    },
+    "startle": {
+      "frames": [
+        10,
+        17,
+        0
+      ],
+      "durationMs": [
+        250,
+        300,
+        500
+      ],
+      "loop": false
+    },
+    "held": {
+      "frames": [
+        11,
+        12,
+        11,
+        12
+      ],
+      "durationMs": [
+        240,
+        240,
+        240,
+        240
+      ],
+      "loop": true
+    },
+    "land": {
+      "frames": [
+        13,
+        9,
+        0
+      ],
+      "durationMs": [
+        160,
+        220,
+        500
+      ],
+      "loop": false
+    },
+    "chase": {
+      "frames": [
+        14,
+        15,
+        14,
+        15
+      ],
+      "durationMs": [
+        190,
+        190,
+        190,
+        190
+      ],
+      "loop": true
+    },
+    "sulk": {
+      "frames": [
+        16,
+        17,
+        9,
+        0
+      ],
+      "durationMs": [
+        850,
+        350,
+        250,
+        500
+      ],
+      "loop": false
+    }
+  },
+  "alignment": "uniform scale per outfit; foot centroids aligned; no per-frame bounding-box scaling",
+  "limitations": "AI-drawn keyframes may have minor line variation; independently drawn pat/startle/held/land/chase/sulk/peek poses are included. No dedicated typing or full walk cycle."
+}

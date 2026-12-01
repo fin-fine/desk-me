@@ -1,0 +1,227 @@
+{
+  "frameCount": 6,
+  "frames": [
+    {
+      "index": 0,
+      "file": "frame_00.png",
+      "kind": "idle_open",
+      "sourceCell": 0,
+      "sourceBBox": [
+        185,
+        10,
+        381,
+        492
+      ],
+      "footXSource": 286.87,
+      "footYSource": 491,
+      "scale": 0.850622,
+      "pasteOffset": [
+        -84,
+        10
+      ],
+      "opaqueBBox": [
+        74,
+        19,
+        240,
+        428
+      ],
+      "sha256": "d7e09cb31e8e694777fa05b629073e59daf30455d55044c4c4ef62d65e7c3005"
+    },
+    {
+      "index": 1,
+      "file": "frame_01.png",
+      "kind": "blink_half",
+      "sourceCell": 1,
+      "sourceBBox": [
+        154,
+        10,
+        350,
+        491
+      ],
+      "footXSource": 255.97,
+      "footYSource": 490,
+      "scale": 0.850622,
+      "pasteOffset": [
+        -58,
+        11
+      ],
+      "opaqueBBox": [
+        73,
+        20,
+        240,
+        429
+      ],
+      "sha256": "2e64a3566daa340dce56d4abfb3203a2fefb23ee7a8bc911819e977106fbc4c0"
+    },
+    {
+      "index": 2,
+      "file": "frame_02.png",
+      "kind": "blink_closed",
+      "sourceCell": 2,
+      "sourceBBox": [
+        123,
+        10,
+        319,
+        492
+      ],
+      "footXSource": 225.22,
+      "footYSource": 491,
+      "scale": 0.850622,
+      "pasteOffset": [
+        -32,
+        10
+      ],
+      "opaqueBBox": [
+        73,
+        19,
+        239,
+        428
+      ],
+      "sha256": "ab1f2276d239239a897aa48c841354df3e2ceb853aab9e73a306834c9d2b6b7b"
+    },
+    {
+      "index": 3,
+      "file": "frame_03.png",
+      "kind": "fan_sway_start",
+      "sourceCell": 3,
+      "sourceBBox": [
+        185,
+        11,
+        381,
+        492
+      ],
+      "footXSource": 286.96,
+      "footYSource": 491,
+      "scale": 0.850622,
+      "pasteOffset": [
+        -84,
+        10
+      ],
+      "opaqueBBox": [
+        74,
+        20,
+        240,
+        429
+      ],
+      "sha256": "0c06b048b725900b25cadfdec33e5d8b1d483b00b3b660156b21cbe241da2ca1"
+    },
+    {
+      "index": 4,
+      "file": "frame_04.png",
+      "kind": "fan_sway_middle",
+      "sourceCell": 4,
+      "sourceBBox": [
+        154,
+        11,
+        350,
+        492
+      ],
+      "footXSource": 256.0,
+      "footYSource": 491,
+      "scale": 0.850622,
+      "pasteOffset": [
+        -58,
+        10
+      ],
+      "opaqueBBox": [
+        74,
+        20,
+        240,
+        429
+      ],
+      "sha256": "cb5e122b7a8941b7a2f927b9cb73890381f44d23fe71b7a3e4a5bc2ed9ccf71b"
+    },
+    {
+      "index": 5,
+      "file": "frame_05.png",
+      "kind": "fan_sway_end",
+      "sourceCell": 5,
+      "sourceBBox": [
+        123,
+        11,
+        319,
+        492
+      ],
+      "footXSource": 225.16,
+      "footYSource": 491,
+      "scale": 0.850622,
+      "pasteOffset": [
+        -32,
+        10
+      ],
+      "opaqueBBox": [
+        73,
+        20,
+        239,
+        429
+      ],
+      "sha256": "efa6821efe0709f6d3ef9436c20215c932e04d118b75a225e66377ff8005d6ef"
+    }
+  ],
+  "clips": {
+    "idle": {
+      "frames": [
+        0,
+        1,
+        2,
+        1,
+        0
+      ],
+      "durationMs": [
+        3000,
+        80,
+        110,
+        80,
+        1200
+      ],
+      "loop": true
+    },
+    "greet": {
+      "frames": [
+        0,
+        3,
+        4,
+        5,
+        4,
+        3,
+        0
+      ],
+      "durationMs": [
+        100,
+        140,
+        150,
+        170,
+        150,
+        140,
+        500
+      ],
+      "loop": false
+    },
+    "dance": {
+      "frames": [
+        3,
+        4,
+        5,
+        4
+      ],
+      "durationMs": [
+        180,
+        180,
+        180,
+        180
+      ],
+      "loop": true
+    },
+    "sleep": {
+      "frames": [
+        2
+      ],
+      "durationMs": [
+        1000
+      ],
+      "loop": true
+    }
+  },
+  "alignment": "uniform scale per outfit; foot centroids aligned; no per-frame bounding-box scaling",
+  "limitations": "AI-drawn key frames; minor linework variation between frames; typing and drag use existing greeting/idle clips, not bespoke hand-typing or lifted-leg frames."
+}

@@ -1,0 +1,39 @@
+# Build and IDE files
+**/bin/
+**/obj/
+.vs/
+.idea/
+*.user
+*.suo
+*.pdb
+
+# Local builds, downloaded releases and temporary work
+artifacts/
+dist/
+publish/
+work/
+*.zip
+*.tmp
+
+# Local state and diagnostics; do not publish personal runtime data
+state.json
+state.json.bak
+*-state.json
+!src/Assets/initial-state.json
+*-status.json
+*-report.json
+errors.log
+*.log
+
+# Credentials and machine-specific configuration
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+credentials.json
+
+# OS metadata
+Thumbs.db
+Desktop.ini
+.DS_Store
