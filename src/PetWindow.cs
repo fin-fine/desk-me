@@ -65,7 +65,7 @@ public sealed partial class PetWindow : Window
         layout.RowDefinitions.Add(new RowDefinition {Height=new GridLength(1,GridUnitType.Star)});
         balloon=new Border {Child=speech,Background=new SolidColorBrush(Color.FromRgb(255,252,245)), BorderBrush=new SolidColorBrush(Color.FromRgb(208,218,202)),BorderThickness=new Thickness(1),CornerRadius=new CornerRadius(12),Padding=new Thickness(10,7,10,7),Margin=new Thickness(3,0,3,7),VerticalAlignment=VerticalAlignment.Bottom,Visibility=Visibility.Hidden};
         layout.Children.Add(balloon); Grid.SetRow(sprite,1); layout.Children.Add(sprite);Grid.SetRow(effect,1);layout.Children.Add(effect);
-        InitializeBodyEffects(layout);Content=layout;
+        InitializeBodyEffects(layout);InitializeAffectionEffects(layout);Content=layout;
         Closing+=(_,_)=>Cleanup();
         foreach(string outfit in PetEngine.Outfits.Keys)
         {
@@ -223,32 +223,45 @@ public sealed partial class PetWindow : Window
     private void OnPointerDown(object sender,MouseButtonEventArgs e)
     {
         if(!NativeWindows.TryGetCursor(out dragStart))return;
-        pressedHead=e.GetPosition(sprite).Y<sprite.ActualHeight*.52;
+        var contact=e.GetPosition(sprite);
+        pressedHead=contact.Y<sprite.ActualHeight*.52;
+        kissOnRelease=IsFaceDoubleTap(contact,new Size(sprite.ActualWidth,sprite.ActualHeight),e.ClickCount);
         pointerDownAt=Environment.TickCount64;lastHeldPat=0;heldPat=false;
         var origin=PointToScreen(new Point(0,0));dragOrigin=new((int)origin.X,(int)origin.Y);pointerDown=true;dragging=false;sprite.CaptureMouse();e.Handled=true;
     }
     private void OnPointerMove(object sender,MouseEventArgs e)
     {
         if(!pointerDown||!NativeWindows.TryGetCursor(out var point))return;
+        ProcessPointerMove(point,Environment.TickCount64);
+    }
+    private void ProcessPointerMove(NativePoint point,long now)
+    {
+        if(!pointerDown)return;
         int dx=point.X-dragStart.X,dy=point.Y-dragStart.Y;
-        long now=Environment.TickCount64;
-        if(!dragging&&Math.Sqrt(dx*(double)dx+dy*(double)dy)>8*deviceScale){BeginDirectDrag(point,now);dragging=true;State.WindowFollowEnabled=false;anchor=0;Send("DRAG_START",null,false);}
+        if(!dragging&&Math.Sqrt(dx*(double)dx+dy*(double)dy)>8*deviceScale)
+        {
+            // A held hug can move the window before the pointer starts dragging.
+            // Continue from that position instead of jumping to the old origin.
+            if(heldPat&&!pressedHead)
+            {var current=PointToScreen(new Point());dragOrigin=new((int)current.X-dx,(int)current.Y-dy);}
+            BeginDirectDrag(point,now);dragging=true;State.WindowFollowEnabled=false;anchor=0;Send("DRAG_START",null,false);
+        }
         if(dragging){TrackDragGesture(point,now);MoveClamped(dragOrigin.X+dx,dragOrigin.Y+dy,NativeWindows.GetMonitorArea(point).WorkArea);}
     }
     private void OnPointerUp(object sender,MouseButtonEventArgs e)
     {
-        if(!pointerDown)return;bool moved=dragging;bool stroked=heldPat;EndDrag();
+        if(!pointerDown)return;bool moved=dragging;bool stroked=heldPat;bool kiss=kissOnRelease;EndDrag();
         if(!moved&&!stroked)
         {
-            Play(pressedHead?"headpat":"poke");
+            Play(kiss?"kiss":pressedHead?"headpat":"poke");
         }
         e.Handled=true;
     }
     private void EndDrag()
     {
         bool moved=dragging;
-        if(!moved&&playMode!="none")motionStarted+=Environment.TickCount64-Math.Max(pointerDownAt,motionStarted);
-        pointerDown=false;dragging=false;sprite.ReleaseMouseCapture();
+        if(!moved&&playMode!="none"&&!(heldPat&&!pressedHead))motionStarted+=Environment.TickCount64-Math.Max(pointerDownAt,motionStarted);
+        pointerDown=false;dragging=false;kissOnRelease=false;sprite.ReleaseMouseCapture();
         if(moved){ClampCurrentPosition();SavePosition();CompleteDirectDrag(Environment.TickCount64);Save();}
     }
     public void ResizePet()

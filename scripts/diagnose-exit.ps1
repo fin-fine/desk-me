@@ -138,7 +138,7 @@ if ($tracked.Count -gt 0) {
             $candidate=@($shortcutRecords | Where-Object { Test-Path -LiteralPath $_.TargetPath -PathType Leaf } | Select-Object -First 1)
             if ($candidate.Count) { $ExecutablePath=$candidate[0].TargetPath }
             else {
-                foreach($version in @('v3.2.0','v3.1.0')) {
+                foreach($version in @('v3.3.0','v3.2.0','v3.1.0')) {
                     $official=Join-Path $env:LOCALAPPDATA "Programs\DeskMe\versions\$version\DeskMe.exe"
                     if(Test-Path -LiteralPath $official -PathType Leaf){$ExecutablePath=$official;break}
                 }

@@ -30,16 +30,18 @@ public sealed class TeaseBrain
     public bool IsPouting => Mood == "pouting";
     public TeaseFollowup? PendingFollowup => pending?.Step;
 
-    private sealed record Pending(TeaseFollowup Step, string NextMood);
+    private sealed record Pending(TeaseFollowup Step, string NextMood, Pending? Next = null);
+    private sealed record AffectionStep(string Action, string Text, string Effect,
+        string Movement, int Duration, string Mood);
     private readonly int seed;
     private readonly Dictionary<string, int> phraseTurns = new();
     private readonly Queue<long> rapidPokes = new();
     private Pending? pending;
     private long clock, lastInput, busyUntil;
-    private long? lastRawPoke, lastAcceptedPoke, lastAcceptedPat, lastFastHover, lastStillHover;
-    private bool hasInput;
+    private long? lastRawPoke, lastAcceptedPoke, lastAcceptedPat, lastFastHover, lastStillHover, lastAffectionAt;
+    private bool hasInput, rushedKiss;
     private string lastGesture = "none", lastMovement = "none", lastPatAction = "none";
-    private int pokeTurn, movementTurn, gentlePats;
+    private int pokeTurn, movementTurn, gentlePats, kissTurn, heartTurn;
 
     public TeaseBrain(int seed = 0) { this.seed = seed; Reset(); }
 
@@ -53,9 +55,9 @@ public sealed class TeaseBrain
         hasInput = false; pending = null; Mood = "calm";
         rapidPokes.Clear();
         if (clearPhrases) phraseTurns.Clear();
-        lastRawPoke = lastAcceptedPoke = lastAcceptedPat = lastFastHover = lastStillHover = null;
+        lastRawPoke = lastAcceptedPoke = lastAcceptedPat = lastFastHover = lastStillHover = lastAffectionAt = null;
         lastGesture = lastMovement = lastPatAction = "none";
-        pokeTurn = movementTurn = gentlePats = 0;
+        pokeTurn = movementTurn = gentlePats = kissTurn = heartTurn = 0; rushedKiss = false;
     }
 
     private long Advance(long now)
@@ -109,6 +111,7 @@ public sealed class TeaseBrain
         {
             "poke" => Poke(now),
             "headpat" => Headpat(now),
+            "kiss" or "hug" or "cheek" or "heart" => Affection(gesture, now),
             "hover_fast" => HoverFast(now),
             "hover_still" => HoverStill(now),
             "release" => Release(now),
@@ -123,7 +126,9 @@ public sealed class TeaseBrain
     {
         now = Advance(now);
         if (pending is null || now < pending.Step.DueAt) return null;
-        var continuation = pending; pending = null;
+        var continuation = pending;
+        // Late dispatcher ticks keep the remaining poses' full durations.
+        pending = ShiftPending(continuation.Next, now - continuation.Step.DueAt);
         Mood = continuation.NextMood;
         busyUntil = now + continuation.Step.DurationMs;
         // A doze is brief, not a new mode that needs a button to leave. A new
@@ -134,6 +139,121 @@ public sealed class TeaseBrain
                 "none", "none", 850), "affectionate");
         return new(continuation.Step.Action, continuation.Step.Text,
             continuation.Step.Effect, continuation.Step.Movement, continuation.Step.DurationMs, pending?.Step);
+    }
+
+    private static Pending? ShiftPending(Pending? value, long delay) => value is null ? null :
+        value with { Step = value.Step with { DueAt = value.Step.DueAt + Math.Max(0, delay) },
+            Next = ShiftPending(value.Next, delay) };
+
+    private bool AffectionIsActive => lastGesture is "kiss" or "hug" or "cheek" or "heart" &&
+        (clock < busyUntil || pending is not null);
+
+    // These short lines are authored interaction copy, not additional samples
+    // of the user's actual speech. Only explicit touch/menu requests enter here.
+    private TeaseResponse? Affection(string gesture, long now)
+    {
+        Touch(now);
+        if (lastAffectionAt is long recent && now - recent < PatMergeMs) return null;
+        if (lastGesture == gesture && AffectionIsActive)
+        {
+            // One fast repeat can change the already-scheduled blush, but it
+            // cannot restart a kiss or move its deadline on every click.
+            if (gesture == "kiss" && !rushedKiss && Mood == "kissing" && pending is not null)
+            {
+                rushedKiss = true;
+                long due = pending.Step.DueAt;
+                pending = new(new(due, "kiss_shy", Say("rushed-kiss", "亲太快啦，脸先藏一下。", "等一下，脸都热了。", "慢点嘛，我还没反应过来。"),
+                    "heart", "none", 1300), "affection_shy",
+                    new(new(due + 1500, "shy_peek", Say("rushed-peek", "……再看你一眼。", "好了，脸露出来。", "我还在这儿呢。"), "none", "none", 1000), "affectionate"));
+            }
+            return null;
+        }
+
+        bool sleepy = Mood is "sleepy" or "dozing";
+        bool pouting = IsPouting;
+        bool afterPat = lastGesture == "headpat";
+        bool afterHug = lastGesture == "hug";
+        lastAffectionAt = now; lastGesture = gesture; rushedKiss = false;
+        rapidPokes.Clear(); lastRawPoke = null; pokeTurn = 0; gentlePats = 0; lastPatAction = "none";
+
+        AffectionStep Peek(string key = "close-peek") => new("shy_peek",
+            Say(key, "好了，我在这儿。", "抬头看看你。", "再靠一小会儿。"), "none", "none", 1000, "affectionate");
+        AffectionStep Doze() => new("doze", Say("close-doze", "嗯……眯一下。", "就靠一小会儿。", "……"), "none", "none", 2400, "dozing");
+
+        if (sleepy)
+        {
+            Mood = "sleepy";
+            string pose = gesture switch { "kiss" => "blow_kiss", "hug" => "hug", "heart" => "finger_heart", _ => "cheek" };
+            int duration = pose switch { "blow_kiss" => 1500, "hug" => 1800, "finger_heart" => 1250, _ => 1600 };
+            return StartAffection(now, pose,
+                gesture == "kiss" ? Say("sleepy-kiss", "轻轻亲一下……", "嗯，亲到了。", "亲完再眯会儿。") :
+                Say("sleepy-close", "嗯……靠一下。", "轻一点，困着呢。", "这样抱着就好。"),
+                gesture == "hug" ? "cuddle" : "nuzzle", duration, gesture == "kiss" ? "kiss" : "heart", Doze());
+        }
+
+        if (gesture == "kiss")
+        {
+            int turn = kissTurn++;
+            if (pouting)
+            {
+                Mood = "softening";
+                return StartAffection(now, "soften", Say("pout-kiss", "……先不鼓脸了。", "亲一下就想哄好呀。", "好啦，我靠过来一点。"),
+                    "none", 850, "heart",
+                    new("blow_kiss", Say("makeup-kiss", "好，回你一个。", "这次先和好。", "收到啦，也给你一个。"), "kiss", "nuzzle", 1500, "kissing"), Peek("makeup-peek"));
+            }
+            Mood = "kissing";
+            if (afterPat)
+                return StartAffection(now, "kiss", Say("kiss-after-pat", "头刚摸好，又凑过来啦。", "嗯，亲一下。", "摸摸头，再亲亲。"),
+                    "nuzzle", 1350, "kiss", new("cheek", Say("pat-kiss-cheek", "脸也贴一下。", "我再靠过来一点。", "这样刚刚好。"), "hearts", "nuzzle", 1600, "cuddly"), Peek());
+            if (afterHug)
+                return StartAffection(now, "blow_kiss", Say("kiss-after-hug", "抱完还要亲一下呀。", "这个是回礼。", "接住，亲亲。"),
+                    "nuzzle", 1500, "kiss", new("cheek", Say("hug-kiss-cheek", "再贴一小下。", "靠着就好。", "嗯，这边。"), "heart", "nuzzle", 1600, "cuddly"), Peek());
+            if (turn % 3 == 1)
+                return StartAffection(now, "blow_kiss", Say("blow-kiss", "接住。", "飞过去一个亲亲。", "这个送你啦。"),
+                    "none", 1500, "kiss", Peek("blow-peek"));
+            if (turn % 3 == 2)
+                return StartAffection(now, "kiss", Say("close-kiss", "凑近一点点。", "亲到了，嘿。", "这边也亲一下。"),
+                    "nuzzle", 1350, "kiss", new("cheek", Say("kiss-cheek", "顺便贴贴。", "再靠一小下。", "脸热热的。"), "hearts", "nuzzle", 1600, "cuddly"), Peek());
+            return StartAffection(now, "kiss", Say("first-kiss", "啵。", "亲一下。", "嗯，收到啦。"),
+                "nuzzle", 1350, "kiss",
+                new("kiss_shy", Say("kiss-blush", "……有点不好意思。", "亲完先藏一下脸。", "别看，脸红了。"), "heart", "none", 1300, "affection_shy"), Peek());
+        }
+        if (gesture == "hug")
+        {
+            Mood = "hugging";
+            return StartAffection(now, "hug_open", pouting ? Say("pout-hug", "好吧，先抱一下。", "胳膊松开一点，给你抱。") :
+                Say("hug-open", "来，抱一下。", "手张开啦。", "往这边靠。"), "none", 1100, "heart",
+                new("hug", Say("hug-close", "抱住了。", "再抱一小会儿。", "嗯，就这样。"), "hearts", "cuddle", 1800, "hugging"),
+                new("peek", Say("hug-done", "抱好了。", "松开一点，看看你。", "好啦，还在旁边。"), "none", "none", 850, "affectionate"));
+        }
+        if (gesture == "cheek")
+        {
+            Mood = "cuddly";
+            return StartAffection(now, "cheek", Say("cheek", "贴一下。", "这边脸也靠靠。", "嗯，就靠这儿。"),
+                "nuzzle", 1600, "hearts", Peek("cheek-peek"));
+        }
+        Mood = "affectionate";
+        bool big = heartTurn++ % 2 == 1;
+        return StartAffection(now, big ? "heart_big" : "finger_heart",
+            big ? Say("heart-big", "这次是大一点的。", "两只手一起给你。", "这个够大了吧。") :
+            Say("heart-small", "给你一个小心心。", "看，捏出来啦。", "这个送你。"),
+            "none", big ? 1400 : 1250, "hearts", Peek("heart-peek"));
+    }
+
+    private TeaseResponse StartAffection(long now, string action, string text, string movement,
+        int duration, string effect, params AffectionStep[] steps)
+    {
+        busyUntil = now + duration;
+        var due = new long[steps.Length];
+        long cursor = busyUntil + 200;
+        for (int i = 0; i < steps.Length; i++) { due[i] = cursor; cursor += steps[i].Duration + 200; }
+        pending = null;
+        for (int i = steps.Length - 1; i >= 0; i--)
+        {
+            var step = steps[i];
+            pending = new(new(due[i], step.Action, step.Text, step.Effect, step.Movement, step.Duration), step.Mood, pending);
+        }
+        return new(action, text, effect, movement, duration, pending?.Step);
     }
 
     private TeaseResponse? Poke(long now)
@@ -270,7 +390,7 @@ public sealed class TeaseBrain
 
     private TeaseResponse? HoverFast(long now)
     {
-        if (IsPouting || Mood is "softening" or "shy" or "sleepy" or "dozing" || now < busyUntil ||
+        if (AffectionIsActive || IsPouting || Mood is "softening" or "shy" or "sleepy" or "dozing" || now < busyUntil ||
             lastFastHover is long previous && now - previous < 3000) return null;
         Touch(now); lastFastHover = now;
         Mood = "playful";
@@ -283,7 +403,7 @@ public sealed class TeaseBrain
 
     private TeaseResponse? HoverStill(long now)
     {
-        if (IsPouting || Mood is "sleepy" or "dozing" || now < busyUntil || pending is not null ||
+        if (AffectionIsActive || IsPouting || Mood is "sleepy" or "dozing" || now < busyUntil || pending is not null ||
             lastStillHover is long previous && now - previous < 5000) return null;
         Touch(now); lastStillHover = now;
         return Respond(now, "peek", Say("hover-still", "你在这里等我呀。", "手停在这里了。", "我也看看你。"), "none", 850);

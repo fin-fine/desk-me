@@ -7,7 +7,7 @@ namespace DeskMe;
 /// has a defined end or explicit loop; gesture and recovery timing live separately.</summary>
 public static class PetAnimations
 {
-    public const int ExpectedFrameCount = 24;
+    public const int ExpectedFrameCount = 32;
     public sealed record Clip(int[] Frames,int FrameMs,int DurationMs,bool Loop=false);
     public static readonly IReadOnlyDictionary<string,Clip> Clips=new Dictionary<string,Clip>
     {
@@ -37,6 +37,15 @@ public static class PetAnimations
         ["yawn"]=new([1,22,22,22,2,0],266,1600),
         ["doze"]=new([2,2,2,1,2],500,2400,true),
         ["startle"]=new([10,10,20,9,0],200,1000),
+        ["kiss"]=new([0,24,24,24,25,26,26,0],165,1350),
+        ["blow_kiss"]=new([24,24,25,25,25,26,9,0],185,1500),
+        ["kiss_shy"]=new([26,26,26,26,17,9,0],185,1300),
+        ["hug_open"]=new([0,27,27,27,27,28],180,1100),
+        ["hug"]=new([27,28,28,28,28,29,28,28,0],200,1800),
+        ["cheek"]=new([9,29,29,29,29,29,9,0],200,1600),
+        ["finger_heart"]=new([0,30,30,30,30,9,0],175,1250),
+        ["heart_big"]=new([0,31,31,31,31,31,9,0],175,1400),
+        ["shy_peek"]=new([26,26,17,9,0],200,1000),
         ["sulk"]=new([16],250,2600,true),
         ["reconcile"]=new([17,6,7,7,8,9,0],200,1400),
         ["sleep"]=new([1,2],250,7000),

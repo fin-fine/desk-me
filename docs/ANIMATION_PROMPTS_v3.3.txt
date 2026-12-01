@@ -1,0 +1,75 @@
+DeskMe v3.3 affectionate pose expansion
+Generated with the built-in image_gen tool, using the existing four outfit sprites as reference.
+Transparent RGBA source sheets; eight new poses per outfit; no existing frames replaced.
+
+=== daily ===
+Reference: src/Assets/daily/frame_00.png
+Use case: stylized-concept, identity-preserving animation expansion.
+Asset: exactly EIGHT full-body animation key poses of the SAME adult woman chibi desktop pet, on a truly transparent RGBA sprite sheet.
+Use the attached existing chibi sprite as the strict character, outfit, face, proportions, line-weight, warm watercolor-like cel shading and color reference. This is a friendly non-explicit adult avatar expressing affectionate gestures toward the viewer; there is NO second person.
+Composition is an EXACT 4-column by 2-row regular grid, reading left to right then top to bottom. Wide 2:1 canvas, ideally 2048x1024 with eight equal 512x512 cells. Each cell has the entire character including hair ornaments and shoes, centered in the cell; same standing body size, head size, camera and foot baseline. Generous clear transparent padding around every character, no overlap across cells. All characters face forward or slightly three-quarter forward as in reference. Feet stay on one common baseline. No background, no drawn checkerboard, no labels, no text, no frame borders, no watermark, no props except existing outfit accessories, no floating hearts or effects (software adds these).
+Eight distinct poses, in this EXACT order:
+1 top left: close eyes softly, blush lightly, tilt face gently toward viewer, tiny pursed lips preparing a sweet kiss; hands rest calmly near upper chest, full body standing.
+2 top second: blowing a kiss with ONE hand near mouth extending forward, warm closed-eye expression, delicate pursed lips; other hand relaxed; full body standing.
+3 top third: shy after the kiss, rosy cheeks, both hands lightly covering cheeks/part of face, eyes peeking softly, no face obscured entirely.
+4 top right: inviting a hug, both arms clearly open toward viewer, open welcoming palms and a friendly smile.
+5 bottom left: accepting a hug with eyes closed and a contented smile, both arms curving forward and inward around EMPTY AIR, hands together near upper waist; NO hugged object/person, no plush toy.
+6 bottom second: cheek nuzzle, closed happy eyes and gently tilted head leaning toward one shoulder/viewer, hands resting gently near cheek or chest; same foot baseline.
+7 bottom third: a clear small finger heart with one hand (thumb and index finger pinching/crossing) held near shoulder; smile, other hand relaxed.
+8 bottom right: two hands together in front of upper chest forming a clear heart shape, smiling softly.
+Maintain exactly two arms/hands, coherent simple small fingers, no anatomy clutter. Expressions affectionate and playful, modest fully dressed. Keep character recognizable and match reference art precisely. Do NOT simply repeat the same neutral pose. Do NOT add animal features that are not already in the reference.
+Outfit-specific invariants: White short puff-sleeve blouse under dark charcoal pleated pinafore dress, black Mary Jane shoes, brown-black side ponytail. Preserve her clover pendant.
+
+=== dog ===
+Reference: src/Assets/dog/frame_00.png
+Use case: stylized-concept, identity-preserving animation expansion.
+Asset: exactly EIGHT full-body animation key poses of the SAME adult woman chibi desktop pet, on a truly transparent RGBA sprite sheet.
+Use the attached existing chibi sprite as the strict character, outfit, face, proportions, line-weight, warm watercolor-like cel shading and color reference. This is a friendly non-explicit adult avatar expressing affectionate gestures toward the viewer; there is NO second person.
+Composition is an EXACT 4-column by 2-row regular grid, reading left to right then top to bottom. Wide 2:1 canvas, ideally 2048x1024 with eight equal 512x512 cells. Each cell has the entire character including hair ornaments and shoes, centered in the cell; same standing body size, head size, camera and foot baseline. Generous clear transparent padding around every character, no overlap across cells. All characters face forward or slightly three-quarter forward as in reference. Feet stay on one common baseline. No background, no drawn checkerboard, no labels, no text, no frame borders, no watermark, no props except existing outfit accessories, no floating hearts or effects (software adds these).
+Eight distinct poses, in this EXACT order:
+1 top left: close eyes softly, blush lightly, tilt face gently toward viewer, tiny pursed lips preparing a sweet kiss; hands rest calmly near upper chest, full body standing.
+2 top second: blowing a kiss with ONE hand near mouth extending forward, warm closed-eye expression, delicate pursed lips; other hand relaxed; full body standing.
+3 top third: shy after the kiss, rosy cheeks, both hands lightly covering cheeks/part of face, eyes peeking softly, no face obscured entirely.
+4 top right: inviting a hug, both arms clearly open toward viewer, open welcoming palms and a friendly smile.
+5 bottom left: accepting a hug with eyes closed and a contented smile, both arms curving forward and inward around EMPTY AIR, hands together near upper waist; NO hugged object/person, no plush toy.
+6 bottom second: cheek nuzzle, closed happy eyes and gently tilted head leaning toward one shoulder/viewer, hands resting gently near cheek or chest; same foot baseline.
+7 bottom third: a clear small finger heart with one hand (thumb and index finger pinching/crossing) held near shoulder; smile, other hand relaxed.
+8 bottom right: two hands together in front of upper chest forming a clear heart shape, smiling softly.
+Maintain exactly two arms/hands, coherent simple small fingers, no anatomy clutter. Expressions affectionate and playful, modest fully dressed. Keep character recognizable and match reference art precisely. Do NOT simply repeat the same neutral pose. Do NOT add animal features that are not already in the reference.
+Outfit-specific invariants: Pink gingham puff-sleeve dress, fluffy dark floppy dog-ear headband, two low ponytails, pink small shoulder bag and Mary Jane shoes. Keep headband the same recognizable accessory and bag attached naturally.
+
+=== ancient ===
+Reference: src/Assets/ancient/frame_00.png
+Use case: stylized-concept, identity-preserving animation expansion.
+Asset: exactly EIGHT full-body animation key poses of the SAME adult woman chibi desktop pet, on a truly transparent RGBA sprite sheet.
+Use the attached existing chibi sprite as the strict character, outfit, face, proportions, line-weight, warm watercolor-like cel shading and color reference. This is a friendly non-explicit adult avatar expressing affectionate gestures toward the viewer; there is NO second person.
+Composition is an EXACT 4-column by 2-row regular grid, reading left to right then top to bottom. Wide 2:1 canvas, ideally 2048x1024 with eight equal 512x512 cells. Each cell has the entire character including hair ornaments and shoes, centered in the cell; same standing body size, head size, camera and foot baseline. Generous clear transparent padding around every character, no overlap across cells. All characters face forward or slightly three-quarter forward as in reference. Feet stay on one common baseline. No background, no drawn checkerboard, no labels, no text, no frame borders, no watermark, no props except existing outfit accessories, no floating hearts or effects (software adds these).
+Eight distinct poses, in this EXACT order:
+1 top left: close eyes softly, blush lightly, tilt face gently toward viewer, tiny pursed lips preparing a sweet kiss; hands rest calmly near upper chest, full body standing.
+2 top second: blowing a kiss with ONE hand near mouth extending forward, warm closed-eye expression, delicate pursed lips; other hand relaxed; full body standing.
+3 top third: shy after the kiss, rosy cheeks, both hands lightly covering cheeks/part of face, eyes peeking softly, no face obscured entirely.
+4 top right: inviting a hug, both arms clearly open toward viewer, open welcoming palms and a friendly smile.
+5 bottom left: accepting a hug with eyes closed and a contented smile, both arms curving forward and inward around EMPTY AIR, hands together near upper waist; NO hugged object/person, no plush toy.
+6 bottom second: cheek nuzzle, closed happy eyes and gently tilted head leaning toward one shoulder/viewer, hands resting gently near cheek or chest; same foot baseline.
+7 bottom third: a clear small finger heart with one hand (thumb and index finger pinching/crossing) held near shoulder; smile, other hand relaxed.
+8 bottom right: two hands together in front of upper chest forming a clear heart shape, smiling softly.
+Maintain exactly two arms/hands, coherent simple small fingers, no anatomy clutter. Expressions affectionate and playful, modest fully dressed. Keep character recognizable and match reference art precisely. Do NOT simply repeat the same neutral pose. Do NOT add animal features that are not already in the reference.
+Outfit-specific invariants: Red-black-gold long ancient dress, wide sleeves, red ornate hair comb and golden side tassels, same brown-black hair and modest neckline. Hands can emerge from sleeve ends; keep gold trims and full skirt intact.
+
+=== qipao ===
+Reference: src/Assets/qipao/frame_00.png
+Use case: stylized-concept, identity-preserving animation expansion.
+Asset: exactly EIGHT full-body animation key poses of the SAME adult woman chibi desktop pet, on a truly transparent RGBA sprite sheet.
+Use the attached existing chibi sprite as the strict character, outfit, face, proportions, line-weight, warm watercolor-like cel shading and color reference. This is a friendly non-explicit adult avatar expressing affectionate gestures toward the viewer; there is NO second person.
+Composition is an EXACT 4-column by 2-row regular grid, reading left to right then top to bottom. Wide 2:1 canvas, ideally 2048x1024 with eight equal 512x512 cells. Each cell has the entire character including hair ornaments and shoes, centered in the cell; same standing body size, head size, camera and foot baseline. Generous clear transparent padding around every character, no overlap across cells. All characters face forward or slightly three-quarter forward as in reference. Feet stay on one common baseline. No background, no drawn checkerboard, no labels, no text, no frame borders, no watermark, no props except existing outfit accessories, no floating hearts or effects (software adds these).
+Eight distinct poses, in this EXACT order:
+1 top left: close eyes softly, blush lightly, tilt face gently toward viewer, tiny pursed lips preparing a sweet kiss; hands rest calmly near upper chest, full body standing.
+2 top second: blowing a kiss with ONE hand near mouth extending forward, warm closed-eye expression, delicate pursed lips; other hand relaxed; full body standing.
+3 top third: shy after the kiss, rosy cheeks, both hands lightly covering cheeks/part of face, eyes peeking softly, no face obscured entirely.
+4 top right: inviting a hug, both arms clearly open toward viewer, open welcoming palms and a friendly smile.
+5 bottom left: accepting a hug with eyes closed and a contented smile, both arms curving forward and inward around EMPTY AIR, hands together near upper waist; NO hugged object/person, no plush toy.
+6 bottom second: cheek nuzzle, closed happy eyes and gently tilted head leaning toward one shoulder/viewer, hands resting gently near cheek or chest; same foot baseline.
+7 bottom third: a clear small finger heart with one hand (thumb and index finger pinching/crossing) held near shoulder; smile, other hand relaxed.
+8 bottom right: two hands together in front of upper chest forming a clear heart shape, smiling softly.
+Maintain exactly two arms/hands, coherent simple small fingers, no anatomy clutter. Expressions affectionate and playful, modest fully dressed. Keep character recognizable and match reference art precisely. Do NOT simply repeat the same neutral pose. Do NOT add animal features that are not already in the reference.
+Outfit-specific invariants: Dark emerald green short-sleeve qipao with pale blossom embroidery and gold piping, side ponytail, pale shoes. Keep existing round floral fan when one hand is available. For poses requiring both hands, fan may be tucked at her side/belt naturally, without a third hand. Preserve modest skirt length and clothing silhouette.

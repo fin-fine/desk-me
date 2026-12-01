@@ -52,7 +52,7 @@ public static class RuntimeInteractionCheck
 
             var frameEvidence = CheckFrames(pet, out bool validFrames);
             Check("four_outfits_valid_frames", validFrames, frameEvidence);
-            imagePath = Path.Combine(FindOutputs(reportPath), "桌宠_v3_简洁面板.png");
+            imagePath = Path.Combine(FindOutputs(reportPath), "桌宠_v3.3_简洁面板.png");
             CheckPanel(pet, imagePath, Check);
 
             long firstTick = Environment.TickCount64;
@@ -135,6 +135,7 @@ public static class RuntimeInteractionCheck
             Check("legacy_story_entry_is_inert", pet.State.StoryId == legacyStory && pet.State.StoryStep == legacyStep && pet.State.Collection.Count == previousCollectionCount && pet.Engine.LastReaction == previous && legacyResume.Action=="idle" && !legacyResume.Text.Contains("故事"),
                 new { pet.State.StoryId, CollectionCount = pet.State.Collection.Count, Reaction = pet.Engine.LastReaction.Action });
             await RuntimeDragCheck.RunAsync(pet,reportPath,Check);
+            await RuntimeAffectionCheck.RunAsync(pet,reportPath,Check);
         }
         catch (Exception ex)
         {
@@ -253,14 +254,17 @@ public static class RuntimeInteractionCheck
             string[] removed = ["小故事", "收藏", "道具", "随身小物", "蝴蝶", "物品"];
             var expanders = tree.OfType<Expander>().ToArray();
             var outfitLabels = buttons.Select(System.Windows.Automation.AutomationProperties.GetName).Where(PetEngine.Outfits.Values.Contains).ToArray();
-            check("panel_has_only_primary_interactions", labels.Count(s => s is "逗逗她" or "摸摸头" or "哄哄她") == 2 && outfitLabels.Length == 4 &&
+            check("panel_has_only_primary_interactions", labels.Count(s => s is "逗逗她" or "摸摸头" or "哄哄她" or "亲亲") == 3 && outfitLabels.Length == 4 &&
                 !allText.Any(t => removed.Any(t.Contains)) && !tree.OfType<TabControl>().Any() && expanders.Length == 1 && !expanders[0].IsExpanded && Equals(expanders[0].Header, "设置"),
                 new { Buttons = labels, OutfitCards = outfitLabels, Expanders = expanders.Length, SettingsCollapsed = expanders.Length == 1 && !expanders[0].IsExpanded });
             var footer = buttons.Where(b => b.Content is string s && s is "回桌角" or "收起" or "退出").ToArray();
-            var main = buttons.Where(b => b.Content is string s && s is "逗逗她" or "摸摸头" or "哄哄她").ToArray();
+            var main = buttons.Where(b => b.Content is string s && s is "逗逗她" or "摸摸头" or "哄哄她" or "亲亲").ToArray();
             bool footerFits = footer.Length == 3 && footer.All(b => Fits(b, root, viewport));
-            bool actionsFit = main.Length == 2 && main.All(b => Fits(b, root, viewport));
+            bool actionsFit = main.Length == 3 && main.All(b => Fits(b, root, viewport));
             check("panel_default_controls_fit", footerFits && actionsFit, new { Viewport = new { viewport.Width, viewport.Height }, Footer = footer.Select(b => Bounds(b, root)), Primary = main.Select(b => Bounds(b, root)) });
+            var affection=main.SingleOrDefault(b=>Equals(b.Content,"亲亲"));
+            var affectionLabels=affection?.ContextMenu?.Items.OfType<MenuItem>().Select(item=>item.Header as string).ToArray();
+            check("affection_choices_share_one_context_menu",affectionLabels is not null && affectionLabels.SequenceEqual(new[]{"亲亲","抱抱","贴贴","比心"}),new{Choices=affectionLabels});
 
             Directory.CreateDirectory(Path.GetDirectoryName(imagePath)!);
             var bitmap = new RenderTargetBitmap(960, 1000, 192, 192, PixelFormats.Pbgra32);

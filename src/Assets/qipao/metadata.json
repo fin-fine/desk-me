@@ -1,5 +1,5 @@
 {
-  "frameCount": 24,
+  "frameCount": 32,
   "frames": [
     {
       "index": 0,
@@ -960,11 +960,307 @@
       "sha256": "575dd1a787fa418d76eff6dca0fa28aa66175a3d3a1cd6e05b95cdfb7d772d9c",
       "width": 320,
       "height": 440
+    },
+    {
+      "index": 24,
+      "kind": "kiss_prepare",
+      "file": "frame_24.png",
+      "sourceSheet": "qipao-sheet-v33.png",
+      "sourceCell": 0,
+      "sourceCrop": [
+        0,
+        0,
+        444,
+        444
+      ],
+      "sourceBBox": [
+        133,
+        14,
+        304,
+        427
+      ],
+      "scale": 0.993939,
+      "sourceFoot": [
+        233.369,
+        426
+      ],
+      "pasteOffset": [
+        -72,
+        5
+      ],
+      "opaqueBBox": [
+        60,
+        19,
+        230,
+        429
+      ],
+      "sha256": "1d1d7697ceb8354844c4dab370d4e503565890d92048036bafbd63b7c45b9caa",
+      "width": 320,
+      "height": 440
+    },
+    {
+      "index": 25,
+      "kind": "blow_kiss",
+      "file": "frame_25.png",
+      "sourceSheet": "qipao-sheet-v33.png",
+      "sourceCell": 1,
+      "sourceCrop": [
+        444,
+        0,
+        887,
+        444
+      ],
+      "sourceBBox": [
+        134,
+        14,
+        305,
+        427
+      ],
+      "scale": 0.993939,
+      "sourceFoot": [
+        230.055,
+        426
+      ],
+      "pasteOffset": [
+        -69,
+        5
+      ],
+      "opaqueBBox": [
+        64,
+        19,
+        234,
+        429
+      ],
+      "sha256": "1cff3d5ae324ef87a15519f7068ef1c57943e8a303155cee540d7bb225465d86",
+      "width": 320,
+      "height": 440
+    },
+    {
+      "index": 26,
+      "kind": "kiss_blush",
+      "file": "frame_26.png",
+      "sourceSheet": "qipao-sheet-v33.png",
+      "sourceCell": 2,
+      "sourceCrop": [
+        887,
+        0,
+        1330,
+        444
+      ],
+      "sourceBBox": [
+        136,
+        14,
+        305,
+        427
+      ],
+      "scale": 0.993939,
+      "sourceFoot": [
+        233.892,
+        426
+      ],
+      "pasteOffset": [
+        -72,
+        5
+      ],
+      "opaqueBBox": [
+        63,
+        19,
+        231,
+        429
+      ],
+      "sha256": "9c2f425d907b5c6863b273511bf96975ace83455fc0c0b766b077ff0d013138d",
+      "width": 320,
+      "height": 440
+    },
+    {
+      "index": 27,
+      "kind": "hug_open",
+      "file": "frame_27.png",
+      "sourceSheet": "qipao-sheet-v33.png",
+      "sourceCell": 3,
+      "sourceCrop": [
+        1330,
+        0,
+        1774,
+        444
+      ],
+      "sourceBBox": [
+        113,
+        14,
+        333,
+        427
+      ],
+      "scale": 0.993939,
+      "sourceFoot": [
+        234.216,
+        426
+      ],
+      "pasteOffset": [
+        -73,
+        5
+      ],
+      "opaqueBBox": [
+        39,
+        19,
+        258,
+        429
+      ],
+      "sha256": "283abb49bd4a6e16be7808967f029ab774a3675533c52ea9d09aa517e877c068",
+      "width": 320,
+      "height": 440
+    },
+    {
+      "index": 28,
+      "kind": "hug_close",
+      "file": "frame_28.png",
+      "sourceSheet": "qipao-sheet-v33.png",
+      "sourceCell": 4,
+      "sourceCrop": [
+        0,
+        444,
+        444,
+        887
+      ],
+      "sourceBBox": [
+        134,
+        15,
+        305,
+        427
+      ],
+      "scale": 0.993939,
+      "sourceFoot": [
+        232.907,
+        426
+      ],
+      "pasteOffset": [
+        -71,
+        5
+      ],
+      "opaqueBBox": [
+        62,
+        20,
+        232,
+        429
+      ],
+      "sha256": "86ee0741a2821f2c5c175d5c45fa7e35d642d9417effce55fbfbe91c5f1c02f6",
+      "width": 320,
+      "height": 440
+    },
+    {
+      "index": 29,
+      "kind": "cheek_nuzzle",
+      "file": "frame_29.png",
+      "sourceSheet": "qipao-sheet-v33.png",
+      "sourceCell": 5,
+      "sourceCrop": [
+        444,
+        444,
+        887,
+        887
+      ],
+      "sourceBBox": [
+        120,
+        18,
+        306,
+        427
+      ],
+      "scale": 0.993939,
+      "sourceFoot": [
+        233.605,
+        426
+      ],
+      "pasteOffset": [
+        -72,
+        5
+      ],
+      "opaqueBBox": [
+        48,
+        23,
+        232,
+        429
+      ],
+      "sha256": "63ad29c7ca9745ed123cd4052c84413efe1e9ed7104571d6b0a67086ff1534fd",
+      "width": 320,
+      "height": 440
+    },
+    {
+      "index": 30,
+      "kind": "finger_heart",
+      "file": "frame_30.png",
+      "sourceSheet": "qipao-sheet-v33.png",
+      "sourceCell": 6,
+      "sourceCrop": [
+        887,
+        444,
+        1330,
+        887
+      ],
+      "sourceBBox": [
+        136,
+        16,
+        306,
+        427
+      ],
+      "scale": 0.993939,
+      "sourceFoot": [
+        233.859,
+        426
+      ],
+      "pasteOffset": [
+        -72,
+        5
+      ],
+      "opaqueBBox": [
+        63,
+        21,
+        232,
+        429
+      ],
+      "sha256": "1950ef7a4e24141bdfdc57690acaecea50694a80a7dad29781ab294dfa4a0a12",
+      "width": 320,
+      "height": 440
+    },
+    {
+      "index": 31,
+      "kind": "double_hand_heart",
+      "file": "frame_31.png",
+      "sourceSheet": "qipao-sheet-v33.png",
+      "sourceCell": 7,
+      "sourceCrop": [
+        1330,
+        444,
+        1774,
+        887
+      ],
+      "sourceBBox": [
+        137,
+        16,
+        307,
+        427
+      ],
+      "scale": 0.993939,
+      "sourceFoot": [
+        234.202,
+        426
+      ],
+      "pasteOffset": [
+        -73,
+        5
+      ],
+      "opaqueBBox": [
+        63,
+        21,
+        232,
+        429
+      ],
+      "sha256": "cf8235610fd09a2c0be39a31757426b677b198eff7ed50c04050f76cae4f4512",
+      "width": 320,
+      "height": 440
     }
   ],
-  "alignment": "320x440 RGBA; standing foot anchor [160,428]. Frames18-23 use uniform per-outfit scale; frame23 uses virtual standing baseline so bent feet float naturally.",
-  "limitations": "AI-drawn key poses; minor linework variation. Runtime supplements these drawings with small in-between motion. Legacy clip suggestions are retained only as historical metadata.",
-  "assetRevision": "3.2",
+  "alignment": "320x440 RGBA; standing foot anchor [160,428]. Each new sheet uses uniform per-outfit scale. Frame23 keeps a virtual standing baseline for dangling feet; frames24-31 retain the standing foot anchor.",
+  "limitations": "AI-drawn key poses with minor linework variations. Runtime supplements poses with subtle in-between motion. Historical clip suggestions are not playback authority.",
+  "assetRevision": "3.3",
   "legacyClipSuggestions": {
     "idle": {
       "frames": [

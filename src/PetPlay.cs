@@ -26,6 +26,7 @@ public sealed partial class PetWindow
     public void Play(string gesture)
     {
         if(disposed||State.IsQuiet)return;
+        if(dragging&&gesture is "kiss" or "hug" or "cheek" or "heart")return;
         if(manuallyHidden){manuallyHidden=false;Show();NativeWindows.SetTopmostNoActivate(hwnd,true);}
         long now=Environment.TickCount64;
         if(TryLandingTouch(gesture,now)){Save();return;}
@@ -47,7 +48,8 @@ public sealed partial class PetWindow
         if(playMode=="none"&&Math.Abs(motionFromX-playHome.X)+Math.Abs(motionFromY-playHome.Y)>1)playMode="return";
         if(playMode=="none")hasPlayHome=false;
         int toward=NativeWindows.TryGetCursor(out var cursor)&&cursor.X<location.X+ActualWidth*deviceScale/2?-1:1;
-        double distance=response.Movement switch {"dodge"=>58,"feint"=>38,"counter"=>42,"nuzzle"=>12,_=>0};
+        affectionDirection=toward;
+        double distance=response.Movement switch {"dodge"=>58,"feint"=>38,"counter"=>42,"nuzzle"=>12,"cuddle"=>20,_=>0};
         int direction=response.Movement is "dodge" or "feint"?-toward:toward;
         var work=NativeWindows.GetMonitorArea(hwnd).WorkArea;
         double maxX=Math.Max(work.Left,work.Right-ActualWidth*deviceScale);
@@ -67,9 +69,8 @@ public sealed partial class PetWindow
         if(dragging){TickDirectDrag(now);return;}
         if(pointerDown)
         {
-            if(pressedHead&&now-pointerDownAt>=500&&now-lastHeldPat>=900)
-            {heldPat=true;lastHeldPat=now;Play("headpat");}
-            return;
+            HandleHeldContact(now);
+            if(pressedHead||!heldPat)return;
         }
         if(TickLanding(now))return;
         var followup=tease.Tick(now);
@@ -110,7 +111,7 @@ public sealed partial class PetWindow
     }
     private void CancelPlay(bool returnToOrigin)
     {
-        pointerDown=false;dragging=false;
+        pointerDown=false;dragging=false;heldPat=false;
         if(sprite.IsMouseCaptured)sprite.ReleaseMouseCapture();
         ResetDragPlay();
         if(hasPlayHome&&returnToOrigin&&hwnd!=0&&PresentationSource.FromVisual(this)!=null)

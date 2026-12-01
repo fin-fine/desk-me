@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "frameCountPerOutfit": 24,
-  "totalFrameCount": 96,
+  "frameCountPerOutfit": 32,
+  "totalFrameCount": 128,
   "canvas": {
     "width": 320,
     "height": 440,
@@ -14,7 +14,7 @@
   "playbackAuthority": "PetAnimations.cs; runtimeClipsPetAnimations is a generated snapshot; legacy clip suggestions are superseded",
   "runtimeClipsPetAnimations": {
     "source": "PetAnimations.cs",
-    "sha256": "6bbb4e25150a1e66cefa198b92e6499f3d74172265212e55e8d1773e15634ebd",
+    "sha256": "059bbc9575f68cdfba2c2380200697e2c8f0510ce45c0c3b2444a31ddb75f8a6",
     "clips": {
       "headpat": {
         "frames": [
@@ -347,6 +347,135 @@
         "durationMs": 1000,
         "loop": false
       },
+      "kiss": {
+        "frames": [
+          0,
+          24,
+          24,
+          24,
+          25,
+          26,
+          26,
+          0
+        ],
+        "frameMs": 165,
+        "durationMs": 1350,
+        "loop": false
+      },
+      "blow_kiss": {
+        "frames": [
+          24,
+          24,
+          25,
+          25,
+          25,
+          26,
+          9,
+          0
+        ],
+        "frameMs": 185,
+        "durationMs": 1500,
+        "loop": false
+      },
+      "kiss_shy": {
+        "frames": [
+          26,
+          26,
+          26,
+          26,
+          17,
+          9,
+          0
+        ],
+        "frameMs": 185,
+        "durationMs": 1300,
+        "loop": false
+      },
+      "hug_open": {
+        "frames": [
+          0,
+          27,
+          27,
+          27,
+          27,
+          28
+        ],
+        "frameMs": 180,
+        "durationMs": 1100,
+        "loop": false
+      },
+      "hug": {
+        "frames": [
+          27,
+          28,
+          28,
+          28,
+          28,
+          29,
+          28,
+          28,
+          0
+        ],
+        "frameMs": 200,
+        "durationMs": 1800,
+        "loop": false
+      },
+      "cheek": {
+        "frames": [
+          9,
+          29,
+          29,
+          29,
+          29,
+          29,
+          9,
+          0
+        ],
+        "frameMs": 200,
+        "durationMs": 1600,
+        "loop": false
+      },
+      "finger_heart": {
+        "frames": [
+          0,
+          30,
+          30,
+          30,
+          30,
+          9,
+          0
+        ],
+        "frameMs": 175,
+        "durationMs": 1250,
+        "loop": false
+      },
+      "heart_big": {
+        "frames": [
+          0,
+          31,
+          31,
+          31,
+          31,
+          31,
+          9,
+          0
+        ],
+        "frameMs": 175,
+        "durationMs": 1400,
+        "loop": false
+      },
+      "shy_peek": {
+        "frames": [
+          26,
+          26,
+          17,
+          9,
+          0
+        ],
+        "frameMs": 200,
+        "durationMs": 1000,
+        "loop": false
+      },
       "sulk": {
         "frames": [
           16
@@ -481,7 +610,7 @@
   },
   "outfits": {
     "daily": {
-      "frameCount": 24,
+      "frameCount": 32,
       "frames": [
         {
           "index": 0,
@@ -1274,10 +1403,306 @@
           "sha256": "5403def2ac59145df1e35af2eaa7f959cea941920075febbfe0d09baa990b82e",
           "width": 320,
           "height": 440
+        },
+        {
+          "index": 24,
+          "kind": "kiss_prepare",
+          "file": "frame_24.png",
+          "sourceSheet": "daily-sheet-v33.png",
+          "sourceCell": 0,
+          "sourceCrop": [
+            0,
+            0,
+            444,
+            444
+          ],
+          "sourceBBox": [
+            140,
+            11,
+            307,
+            427
+          ],
+          "scale": 0.980815,
+          "sourceFoot": [
+            222.035,
+            426
+          ],
+          "pasteOffset": [
+            -58,
+            10
+          ],
+          "opaqueBBox": [
+            80,
+            21,
+            242,
+            429
+          ],
+          "sha256": "5b4d9b179b250f6fca46e38d606a0bfa5fe2a6362f5596d7d3b829b8d1777669",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 25,
+          "kind": "blow_kiss",
+          "file": "frame_25.png",
+          "sourceSheet": "daily-sheet-v33.png",
+          "sourceCell": 1,
+          "sourceCrop": [
+            444,
+            0,
+            887,
+            444
+          ],
+          "sourceBBox": [
+            139,
+            11,
+            308,
+            428
+          ],
+          "scale": 0.980815,
+          "sourceFoot": [
+            221.157,
+            427
+          ],
+          "pasteOffset": [
+            -57,
+            9
+          ],
+          "opaqueBBox": [
+            80,
+            20,
+            245,
+            428
+          ],
+          "sha256": "6f297ded259b71a99c84238e4fa5fe1c6aa85b1f127e73be2796a44335761ed8",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 26,
+          "kind": "kiss_blush",
+          "file": "frame_26.png",
+          "sourceSheet": "daily-sheet-v33.png",
+          "sourceCell": 2,
+          "sourceCrop": [
+            887,
+            0,
+            1330,
+            444
+          ],
+          "sourceBBox": [
+            138,
+            11,
+            307,
+            428
+          ],
+          "scale": 0.980815,
+          "sourceFoot": [
+            220.999,
+            427
+          ],
+          "pasteOffset": [
+            -57,
+            9
+          ],
+          "opaqueBBox": [
+            78,
+            20,
+            244,
+            428
+          ],
+          "sha256": "5c628f20a039c5e0e278a50e834592a66fbbfd79ea1b4aadc9607aaba8c7859e",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 27,
+          "kind": "hug_open",
+          "file": "frame_27.png",
+          "sourceSheet": "daily-sheet-v33.png",
+          "sourceCell": 3,
+          "sourceCrop": [
+            1330,
+            0,
+            1774,
+            444
+          ],
+          "sourceBBox": [
+            108,
+            10,
+            349,
+            428
+          ],
+          "scale": 0.980815,
+          "sourceFoot": [
+            222.186,
+            427
+          ],
+          "pasteOffset": [
+            -58,
+            9
+          ],
+          "opaqueBBox": [
+            48,
+            19,
+            284,
+            428
+          ],
+          "sha256": "9be896150f6df6b46a106ca358b7f8ec593722eb80eba70ba51905c33aa5aa77",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 28,
+          "kind": "hug_close",
+          "file": "frame_28.png",
+          "sourceSheet": "daily-sheet-v33.png",
+          "sourceCell": 4,
+          "sourceCrop": [
+            0,
+            444,
+            444,
+            887
+          ],
+          "sourceBBox": [
+            140,
+            10,
+            309,
+            428
+          ],
+          "scale": 0.980815,
+          "sourceFoot": [
+            222.074,
+            427
+          ],
+          "pasteOffset": [
+            -58,
+            9
+          ],
+          "opaqueBBox": [
+            79,
+            19,
+            245,
+            429
+          ],
+          "sha256": "997ef6c8ddfa9fae4f4e173b9a4197756fc319938bfe463e71bc82ad8179cd43",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 29,
+          "kind": "cheek_nuzzle",
+          "file": "frame_29.png",
+          "sourceSheet": "daily-sheet-v33.png",
+          "sourceCell": 5,
+          "sourceCrop": [
+            444,
+            444,
+            887,
+            887
+          ],
+          "sourceBBox": [
+            126,
+            11,
+            302,
+            427
+          ],
+          "scale": 0.980815,
+          "sourceFoot": [
+            220.955,
+            426
+          ],
+          "pasteOffset": [
+            -57,
+            10
+          ],
+          "opaqueBBox": [
+            67,
+            21,
+            240,
+            430
+          ],
+          "sha256": "344bea1cb8acab73c3801d568e97b783ac1e504c611d22f36bf0e8015e174793",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 30,
+          "kind": "finger_heart",
+          "file": "frame_30.png",
+          "sourceSheet": "daily-sheet-v33.png",
+          "sourceCell": 6,
+          "sourceCrop": [
+            887,
+            444,
+            1330,
+            887
+          ],
+          "sourceBBox": [
+            140,
+            11,
+            307,
+            428
+          ],
+          "scale": 0.980815,
+          "sourceFoot": [
+            221.245,
+            427
+          ],
+          "pasteOffset": [
+            -57,
+            9
+          ],
+          "opaqueBBox": [
+            81,
+            20,
+            244,
+            429
+          ],
+          "sha256": "71b457e681d1882ede991af0929bb470685e8ff51d03946fb5ae044ed641459a",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 31,
+          "kind": "double_hand_heart",
+          "file": "frame_31.png",
+          "sourceSheet": "daily-sheet-v33.png",
+          "sourceCell": 7,
+          "sourceCrop": [
+            1330,
+            444,
+            1774,
+            887
+          ],
+          "sourceBBox": [
+            140,
+            11,
+            307,
+            427
+          ],
+          "scale": 0.980815,
+          "sourceFoot": [
+            222.333,
+            426
+          ],
+          "pasteOffset": [
+            -58,
+            10
+          ],
+          "opaqueBBox": [
+            80,
+            21,
+            243,
+            430
+          ],
+          "sha256": "e439ec642d5310eb94534b680459bcf980430f37caa4acfa3f07312cc647c1eb",
+          "width": 320,
+          "height": 440
         }
       ],
-      "alignment": "320x440 RGBA; standing foot anchor [160,428]. Frames18-23 use uniform per-outfit scale; frame23 uses virtual standing baseline so bent feet float naturally.",
-      "limitations": "AI-drawn key poses; minor linework variation. Runtime supplements these drawings with small in-between motion. Legacy clip suggestions are retained only as historical metadata.",
+      "alignment": "320x440 RGBA; standing foot anchor [160,428]. Each new sheet uses uniform per-outfit scale. Frame23 keeps a virtual standing baseline for dangling feet; frames24-31 retain the standing foot anchor.",
+      "limitations": "AI-drawn key poses with minor linework variations. Runtime supplements poses with subtle in-between motion. Historical clip suggestions are not playback authority.",
       "legacyClipSuggestions": {
         "idle": {
           "frames": [
@@ -1433,10 +1858,10 @@
         }
       },
       "runtimeClipSource": "PetAnimations.cs",
-      "assetRevision": "3.2"
+      "assetRevision": "3.3"
     },
     "dog": {
-      "frameCount": 24,
+      "frameCount": 32,
       "frames": [
         {
           "index": 0,
@@ -2229,10 +2654,306 @@
           "sha256": "71130b164c0ec35687fb81962cda974346205d4a2ff63541adfbd6b75363be4e",
           "width": 320,
           "height": 440
+        },
+        {
+          "index": 24,
+          "kind": "kiss_prepare",
+          "file": "frame_24.png",
+          "sourceSheet": "dog-sheet-v33.png",
+          "sourceCell": 0,
+          "sourceCrop": [
+            0,
+            0,
+            444,
+            444
+          ],
+          "sourceBBox": [
+            113,
+            12,
+            327,
+            429
+          ],
+          "scale": 0.985577,
+          "sourceFoot": [
+            222.072,
+            428
+          ],
+          "pasteOffset": [
+            -59,
+            6
+          ],
+          "opaqueBBox": [
+            52,
+            17,
+            264,
+            429
+          ],
+          "sha256": "2644c05858849ac010a9958be6082ea9b8710911a8d4468a00677361a8675257",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 25,
+          "kind": "blow_kiss",
+          "file": "frame_25.png",
+          "sourceSheet": "dog-sheet-v33.png",
+          "sourceCell": 1,
+          "sourceCrop": [
+            444,
+            0,
+            887,
+            444
+          ],
+          "sourceBBox": [
+            115,
+            11,
+            328,
+            429
+          ],
+          "scale": 0.985577,
+          "sourceFoot": [
+            221.306,
+            428
+          ],
+          "pasteOffset": [
+            -58,
+            6
+          ],
+          "opaqueBBox": [
+            55,
+            17,
+            266,
+            429
+          ],
+          "sha256": "9ac5634d3a5186e035381819e18be4df609e6ce90a13e80240429fd7dfc7ba4a",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 26,
+          "kind": "kiss_blush",
+          "file": "frame_26.png",
+          "sourceSheet": "dog-sheet-v33.png",
+          "sourceCell": 2,
+          "sourceCrop": [
+            887,
+            0,
+            1330,
+            444
+          ],
+          "sourceBBox": [
+            113,
+            13,
+            330,
+            429
+          ],
+          "scale": 0.985577,
+          "sourceFoot": [
+            221.67,
+            428
+          ],
+          "pasteOffset": [
+            -58,
+            6
+          ],
+          "opaqueBBox": [
+            53,
+            19,
+            267,
+            429
+          ],
+          "sha256": "389db7ec556e762fd1eac1934a761fa13a2f0eb09b682807e9036964f8c8198b",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 27,
+          "kind": "hug_open",
+          "file": "frame_27.png",
+          "sourceSheet": "dog-sheet-v33.png",
+          "sourceCell": 3,
+          "sourceCrop": [
+            1330,
+            0,
+            1774,
+            444
+          ],
+          "sourceBBox": [
+            109,
+            12,
+            345,
+            429
+          ],
+          "scale": 0.985577,
+          "sourceFoot": [
+            222.238,
+            428
+          ],
+          "pasteOffset": [
+            -59,
+            6
+          ],
+          "opaqueBBox": [
+            49,
+            18,
+            282,
+            429
+          ],
+          "sha256": "2222818c1a5ef1ab1f4528004e4c04dac4d30cb765a1b32f984d1a4d1518e21c",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 28,
+          "kind": "hug_close",
+          "file": "frame_28.png",
+          "sourceSheet": "dog-sheet-v33.png",
+          "sourceCell": 4,
+          "sourceCrop": [
+            0,
+            444,
+            444,
+            887
+          ],
+          "sourceBBox": [
+            113,
+            14,
+            331,
+            428
+          ],
+          "scale": 0.985577,
+          "sourceFoot": [
+            222.179,
+            427
+          ],
+          "pasteOffset": [
+            -59,
+            7
+          ],
+          "opaqueBBox": [
+            52,
+            20,
+            268,
+            430
+          ],
+          "sha256": "43b7b6f40e5aa48a386bdcd2109d3d1bf655af539b50996eef218e5d7cd66c42",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 29,
+          "kind": "cheek_nuzzle",
+          "file": "frame_29.png",
+          "sourceSheet": "dog-sheet-v33.png",
+          "sourceCell": 5,
+          "sourceCrop": [
+            444,
+            444,
+            887,
+            887
+          ],
+          "sourceBBox": [
+            101,
+            16,
+            311,
+            429
+          ],
+          "scale": 0.985577,
+          "sourceFoot": [
+            221.847,
+            428
+          ],
+          "pasteOffset": [
+            -59,
+            6
+          ],
+          "opaqueBBox": [
+            40,
+            21,
+            248,
+            429
+          ],
+          "sha256": "101228d4d9aac817f1bb9c6004c638477bbd13c046e5c1468adedc4b51568464",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 30,
+          "kind": "finger_heart",
+          "file": "frame_30.png",
+          "sourceSheet": "dog-sheet-v33.png",
+          "sourceCell": 6,
+          "sourceCrop": [
+            887,
+            444,
+            1330,
+            887
+          ],
+          "sourceBBox": [
+            113,
+            13,
+            330,
+            428
+          ],
+          "scale": 0.985577,
+          "sourceFoot": [
+            221.993,
+            427
+          ],
+          "pasteOffset": [
+            -59,
+            7
+          ],
+          "opaqueBBox": [
+            53,
+            20,
+            266,
+            430
+          ],
+          "sha256": "7993a1e34c56fcbe9329330dfa68de6eb03845818e4cd66ca0bd195c722239de",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 31,
+          "kind": "double_hand_heart",
+          "file": "frame_31.png",
+          "sourceSheet": "dog-sheet-v33.png",
+          "sourceCell": 7,
+          "sourceCrop": [
+            1330,
+            444,
+            1774,
+            887
+          ],
+          "sourceBBox": [
+            114,
+            13,
+            329,
+            429
+          ],
+          "scale": 0.985577,
+          "sourceFoot": [
+            222.523,
+            428
+          ],
+          "pasteOffset": [
+            -59,
+            6
+          ],
+          "opaqueBBox": [
+            54,
+            19,
+            266,
+            429
+          ],
+          "sha256": "b2cf85182324f4685d4c3b77b32438881450484d79d45c703b2272e7a3e81d97",
+          "width": 320,
+          "height": 440
         }
       ],
-      "alignment": "320x440 RGBA; standing foot anchor [160,428]. Frames18-23 use uniform per-outfit scale; frame23 uses virtual standing baseline so bent feet float naturally.",
-      "limitations": "AI-drawn key poses; minor linework variation. Runtime supplements these drawings with small in-between motion. Legacy clip suggestions are retained only as historical metadata.",
+      "alignment": "320x440 RGBA; standing foot anchor [160,428]. Each new sheet uses uniform per-outfit scale. Frame23 keeps a virtual standing baseline for dangling feet; frames24-31 retain the standing foot anchor.",
+      "limitations": "AI-drawn key poses with minor linework variations. Runtime supplements poses with subtle in-between motion. Historical clip suggestions are not playback authority.",
       "legacyClipSuggestions": {
         "idle": {
           "frames": [
@@ -2388,10 +3109,10 @@
         }
       },
       "runtimeClipSource": "PetAnimations.cs",
-      "assetRevision": "3.2"
+      "assetRevision": "3.3"
     },
     "ancient": {
-      "frameCount": 24,
+      "frameCount": 32,
       "frames": [
         {
           "index": 0,
@@ -3352,10 +4073,306 @@
           "sha256": "1bd163b89082e092f5950e933dd742e42a94b9f5b45a7be86dba66cd78082165",
           "width": 320,
           "height": 440
+        },
+        {
+          "index": 24,
+          "kind": "kiss_prepare",
+          "file": "frame_24.png",
+          "sourceSheet": "ancient-sheet-v33.png",
+          "sourceCell": 0,
+          "sourceCrop": [
+            0,
+            0,
+            444,
+            444
+          ],
+          "sourceBBox": [
+            133,
+            7,
+            312,
+            432
+          ],
+          "scale": 0.966903,
+          "sourceFoot": [
+            223.305,
+            431
+          ],
+          "pasteOffset": [
+            -56,
+            11
+          ],
+          "opaqueBBox": [
+            72,
+            18,
+            245,
+            428
+          ],
+          "sha256": "2dce63bd480856993824b74787a14ea4ba9ca13c010a124417656b964722d193",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 25,
+          "kind": "blow_kiss",
+          "file": "frame_25.png",
+          "sourceSheet": "ancient-sheet-v33.png",
+          "sourceCell": 1,
+          "sourceCrop": [
+            444,
+            0,
+            887,
+            444
+          ],
+          "sourceBBox": [
+            130,
+            7,
+            312,
+            432
+          ],
+          "scale": 0.966903,
+          "sourceFoot": [
+            223.432,
+            431
+          ],
+          "pasteOffset": [
+            -56,
+            11
+          ],
+          "opaqueBBox": [
+            69,
+            18,
+            245,
+            429
+          ],
+          "sha256": "e1f03435fdc15152feab6eeef8589546111e75870ed6cdc2705b5b3d3eaf7dd4",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 26,
+          "kind": "kiss_blush",
+          "file": "frame_26.png",
+          "sourceSheet": "ancient-sheet-v33.png",
+          "sourceCell": 2,
+          "sourceCrop": [
+            887,
+            0,
+            1330,
+            444
+          ],
+          "sourceBBox": [
+            132,
+            8,
+            311,
+            432
+          ],
+          "scale": 0.966903,
+          "sourceFoot": [
+            223.537,
+            431
+          ],
+          "pasteOffset": [
+            -56,
+            11
+          ],
+          "opaqueBBox": [
+            72,
+            19,
+            245,
+            428
+          ],
+          "sha256": "c2e8aecc492339d8a36467a1a7c14ed9c848749e1c668cef30b5e53a437d712c",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 27,
+          "kind": "hug_open",
+          "file": "frame_27.png",
+          "sourceSheet": "ancient-sheet-v33.png",
+          "sourceCell": 3,
+          "sourceCrop": [
+            1330,
+            0,
+            1774,
+            444
+          ],
+          "sourceBBox": [
+            94,
+            7,
+            362,
+            432
+          ],
+          "scale": 0.966903,
+          "sourceFoot": [
+            224.88,
+            431
+          ],
+          "pasteOffset": [
+            -57,
+            11
+          ],
+          "opaqueBBox": [
+            33,
+            18,
+            293,
+            428
+          ],
+          "sha256": "ad2392d7d3b835aadd323b21583fc19cd4e0b287d2cd7cc541c8d00656df90b1",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 28,
+          "kind": "hug_close",
+          "file": "frame_28.png",
+          "sourceSheet": "ancient-sheet-v33.png",
+          "sourceCell": 4,
+          "sourceCrop": [
+            0,
+            444,
+            444,
+            887
+          ],
+          "sourceBBox": [
+            133,
+            10,
+            312,
+            432
+          ],
+          "scale": 0.966903,
+          "sourceFoot": [
+            223.249,
+            431
+          ],
+          "pasteOffset": [
+            -56,
+            11
+          ],
+          "opaqueBBox": [
+            72,
+            21,
+            245,
+            428
+          ],
+          "sha256": "02584afbbdc9e58f111b4057bb988d0cd85bf09b9efe0860e630b544b91adb43",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 29,
+          "kind": "cheek_nuzzle",
+          "file": "frame_29.png",
+          "sourceSheet": "ancient-sheet-v33.png",
+          "sourceCell": 5,
+          "sourceCrop": [
+            444,
+            444,
+            887,
+            887
+          ],
+          "sourceBBox": [
+            121,
+            12,
+            311,
+            432
+          ],
+          "scale": 0.966903,
+          "sourceFoot": [
+            224.105,
+            431
+          ],
+          "pasteOffset": [
+            -57,
+            11
+          ],
+          "opaqueBBox": [
+            60,
+            23,
+            244,
+            428
+          ],
+          "sha256": "be576118da8a145bfd60615335b539b7afba76f85517eaf12710f9ee3a64b1a2",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 30,
+          "kind": "finger_heart",
+          "file": "frame_30.png",
+          "sourceSheet": "ancient-sheet-v33.png",
+          "sourceCell": 6,
+          "sourceCrop": [
+            887,
+            444,
+            1330,
+            887
+          ],
+          "sourceBBox": [
+            132,
+            10,
+            312,
+            432
+          ],
+          "scale": 0.966903,
+          "sourceFoot": [
+            223.539,
+            431
+          ],
+          "pasteOffset": [
+            -56,
+            11
+          ],
+          "opaqueBBox": [
+            72,
+            20,
+            246,
+            428
+          ],
+          "sha256": "563b7b2b8042d4da96e8fdb68655028ef6b094d3291be3fbf1a598154ca95b3c",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 31,
+          "kind": "double_hand_heart",
+          "file": "frame_31.png",
+          "sourceSheet": "ancient-sheet-v33.png",
+          "sourceCell": 7,
+          "sourceCrop": [
+            1330,
+            444,
+            1774,
+            887
+          ],
+          "sourceBBox": [
+            133,
+            10,
+            315,
+            432
+          ],
+          "scale": 0.966903,
+          "sourceFoot": [
+            223.768,
+            431
+          ],
+          "pasteOffset": [
+            -56,
+            11
+          ],
+          "opaqueBBox": [
+            73,
+            20,
+            248,
+            428
+          ],
+          "sha256": "756fc62bae7609f4b3ad0d93e1ad8321bbe295f6ea905a9bc723c850a721c687",
+          "width": 320,
+          "height": 440
         }
       ],
-      "alignment": "320x440 RGBA; standing foot anchor [160,428]. Frames18-23 use uniform per-outfit scale; frame23 uses virtual standing baseline so bent feet float naturally.",
-      "limitations": "AI-drawn key poses; minor linework variation. Runtime supplements these drawings with small in-between motion. Legacy clip suggestions are retained only as historical metadata.",
+      "alignment": "320x440 RGBA; standing foot anchor [160,428]. Each new sheet uses uniform per-outfit scale. Frame23 keeps a virtual standing baseline for dangling feet; frames24-31 retain the standing foot anchor.",
+      "limitations": "AI-drawn key poses with minor linework variations. Runtime supplements poses with subtle in-between motion. Historical clip suggestions are not playback authority.",
       "legacyClipSuggestions": {
         "idle": {
           "frames": [
@@ -3421,10 +4438,10 @@
         }
       },
       "runtimeClipSource": "PetAnimations.cs",
-      "assetRevision": "3.2"
+      "assetRevision": "3.3"
     },
     "qipao": {
-      "frameCount": 24,
+      "frameCount": 32,
       "frames": [
         {
           "index": 0,
@@ -4385,10 +5402,306 @@
           "sha256": "575dd1a787fa418d76eff6dca0fa28aa66175a3d3a1cd6e05b95cdfb7d772d9c",
           "width": 320,
           "height": 440
+        },
+        {
+          "index": 24,
+          "kind": "kiss_prepare",
+          "file": "frame_24.png",
+          "sourceSheet": "qipao-sheet-v33.png",
+          "sourceCell": 0,
+          "sourceCrop": [
+            0,
+            0,
+            444,
+            444
+          ],
+          "sourceBBox": [
+            133,
+            14,
+            304,
+            427
+          ],
+          "scale": 0.993939,
+          "sourceFoot": [
+            233.369,
+            426
+          ],
+          "pasteOffset": [
+            -72,
+            5
+          ],
+          "opaqueBBox": [
+            60,
+            19,
+            230,
+            429
+          ],
+          "sha256": "1d1d7697ceb8354844c4dab370d4e503565890d92048036bafbd63b7c45b9caa",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 25,
+          "kind": "blow_kiss",
+          "file": "frame_25.png",
+          "sourceSheet": "qipao-sheet-v33.png",
+          "sourceCell": 1,
+          "sourceCrop": [
+            444,
+            0,
+            887,
+            444
+          ],
+          "sourceBBox": [
+            134,
+            14,
+            305,
+            427
+          ],
+          "scale": 0.993939,
+          "sourceFoot": [
+            230.055,
+            426
+          ],
+          "pasteOffset": [
+            -69,
+            5
+          ],
+          "opaqueBBox": [
+            64,
+            19,
+            234,
+            429
+          ],
+          "sha256": "1cff3d5ae324ef87a15519f7068ef1c57943e8a303155cee540d7bb225465d86",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 26,
+          "kind": "kiss_blush",
+          "file": "frame_26.png",
+          "sourceSheet": "qipao-sheet-v33.png",
+          "sourceCell": 2,
+          "sourceCrop": [
+            887,
+            0,
+            1330,
+            444
+          ],
+          "sourceBBox": [
+            136,
+            14,
+            305,
+            427
+          ],
+          "scale": 0.993939,
+          "sourceFoot": [
+            233.892,
+            426
+          ],
+          "pasteOffset": [
+            -72,
+            5
+          ],
+          "opaqueBBox": [
+            63,
+            19,
+            231,
+            429
+          ],
+          "sha256": "9c2f425d907b5c6863b273511bf96975ace83455fc0c0b766b077ff0d013138d",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 27,
+          "kind": "hug_open",
+          "file": "frame_27.png",
+          "sourceSheet": "qipao-sheet-v33.png",
+          "sourceCell": 3,
+          "sourceCrop": [
+            1330,
+            0,
+            1774,
+            444
+          ],
+          "sourceBBox": [
+            113,
+            14,
+            333,
+            427
+          ],
+          "scale": 0.993939,
+          "sourceFoot": [
+            234.216,
+            426
+          ],
+          "pasteOffset": [
+            -73,
+            5
+          ],
+          "opaqueBBox": [
+            39,
+            19,
+            258,
+            429
+          ],
+          "sha256": "283abb49bd4a6e16be7808967f029ab774a3675533c52ea9d09aa517e877c068",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 28,
+          "kind": "hug_close",
+          "file": "frame_28.png",
+          "sourceSheet": "qipao-sheet-v33.png",
+          "sourceCell": 4,
+          "sourceCrop": [
+            0,
+            444,
+            444,
+            887
+          ],
+          "sourceBBox": [
+            134,
+            15,
+            305,
+            427
+          ],
+          "scale": 0.993939,
+          "sourceFoot": [
+            232.907,
+            426
+          ],
+          "pasteOffset": [
+            -71,
+            5
+          ],
+          "opaqueBBox": [
+            62,
+            20,
+            232,
+            429
+          ],
+          "sha256": "86ee0741a2821f2c5c175d5c45fa7e35d642d9417effce55fbfbe91c5f1c02f6",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 29,
+          "kind": "cheek_nuzzle",
+          "file": "frame_29.png",
+          "sourceSheet": "qipao-sheet-v33.png",
+          "sourceCell": 5,
+          "sourceCrop": [
+            444,
+            444,
+            887,
+            887
+          ],
+          "sourceBBox": [
+            120,
+            18,
+            306,
+            427
+          ],
+          "scale": 0.993939,
+          "sourceFoot": [
+            233.605,
+            426
+          ],
+          "pasteOffset": [
+            -72,
+            5
+          ],
+          "opaqueBBox": [
+            48,
+            23,
+            232,
+            429
+          ],
+          "sha256": "63ad29c7ca9745ed123cd4052c84413efe1e9ed7104571d6b0a67086ff1534fd",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 30,
+          "kind": "finger_heart",
+          "file": "frame_30.png",
+          "sourceSheet": "qipao-sheet-v33.png",
+          "sourceCell": 6,
+          "sourceCrop": [
+            887,
+            444,
+            1330,
+            887
+          ],
+          "sourceBBox": [
+            136,
+            16,
+            306,
+            427
+          ],
+          "scale": 0.993939,
+          "sourceFoot": [
+            233.859,
+            426
+          ],
+          "pasteOffset": [
+            -72,
+            5
+          ],
+          "opaqueBBox": [
+            63,
+            21,
+            232,
+            429
+          ],
+          "sha256": "1950ef7a4e24141bdfdc57690acaecea50694a80a7dad29781ab294dfa4a0a12",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 31,
+          "kind": "double_hand_heart",
+          "file": "frame_31.png",
+          "sourceSheet": "qipao-sheet-v33.png",
+          "sourceCell": 7,
+          "sourceCrop": [
+            1330,
+            444,
+            1774,
+            887
+          ],
+          "sourceBBox": [
+            137,
+            16,
+            307,
+            427
+          ],
+          "scale": 0.993939,
+          "sourceFoot": [
+            234.202,
+            426
+          ],
+          "pasteOffset": [
+            -73,
+            5
+          ],
+          "opaqueBBox": [
+            63,
+            21,
+            232,
+            429
+          ],
+          "sha256": "cf8235610fd09a2c0be39a31757426b677b198eff7ed50c04050f76cae4f4512",
+          "width": 320,
+          "height": 440
         }
       ],
-      "alignment": "320x440 RGBA; standing foot anchor [160,428]. Frames18-23 use uniform per-outfit scale; frame23 uses virtual standing baseline so bent feet float naturally.",
-      "limitations": "AI-drawn key poses; minor linework variation. Runtime supplements these drawings with small in-between motion. Legacy clip suggestions are retained only as historical metadata.",
+      "alignment": "320x440 RGBA; standing foot anchor [160,428]. Each new sheet uses uniform per-outfit scale. Frame23 keeps a virtual standing baseline for dangling feet; frames24-31 retain the standing foot anchor.",
+      "limitations": "AI-drawn key poses with minor linework variations. Runtime supplements poses with subtle in-between motion. Historical clip suggestions are not playback authority.",
       "legacyClipSuggestions": {
         "idle": {
           "frames": [
@@ -4454,9 +5767,9 @@
         }
       },
       "runtimeClipSource": "PetAnimations.cs",
-      "assetRevision": "3.2"
+      "assetRevision": "3.3"
     }
   },
-  "interactionRevision": "3.2: shake warning, dizzy carrying/landing, regain balance, tidy clothes, dangling, yawn/doze; 24 drawn frames per outfit.",
-  "assetRevision": "3.2"
+  "interactionRevision": "3.3: gentle kisses, blown kisses, shy cheeks, open/closed hugs, cheek nuzzles, finger hearts, two-handed hearts; retains v3.2 shake and sleepy interaction poses.",
+  "assetRevision": "3.3"
 }

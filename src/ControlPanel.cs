@@ -24,6 +24,7 @@ public sealed class ControlPanel : Window
     };
     private readonly Button poke;
     private readonly Button headpat;
+    private readonly Button kiss;
     private readonly Button focus;
     private readonly Button hide;
     private bool updating;
@@ -52,17 +53,23 @@ public sealed class ControlPanel : Window
         body.Children.Add(MakeWardrobe());
         body.Children.Add(new TextBlock
         {
-            Text = "轻戳逗她，摸头哄她。按住可拖动。\n来回晃几下会晕，摸摸头让她缓过来。",
+            Text = "双击脸颊亲亲，按住身体抱抱；移动可拖动。\n右键「亲亲」可选抱抱、贴贴、比心。",
             FontSize = 12.5, Foreground = Muted, TextWrapping = TextWrapping.Wrap,
             LineHeight = 20, Margin = new Thickness(0, 3, 0, 13)
         });
 
-        var interactions = new UniformGrid { Columns = 2, Margin = new Thickness(0, 0, 0, 14) };
+        var interactions = new UniformGrid { Columns = 3, Margin = new Thickness(0, 0, 0, 14) };
         poke = MakeButton("逗逗她", () => pet.Play("poke"));
         headpat = MakeButton("摸摸头", () => pet.Play("headpat"));
-        poke.Height = headpat.Height = 42;
-        poke.Margin = new Thickness(0, 0, 6, 0); headpat.Margin = new Thickness(6, 0, 0, 0);
-        interactions.Children.Add(poke); interactions.Children.Add(headpat);
+        kiss = MakeButton("亲亲", () => pet.Play("kiss"));
+        kiss.ToolTip="单击亲亲；右键还可选抱抱、贴贴、比心。";
+        var affectionMenu=new ContextMenu();
+        foreach(var choice in new[]{("亲亲","kiss"),("抱抱","hug"),("贴贴","cheek"),("比心","heart")})
+        {var item=new MenuItem{Header=choice.Item1};string gesture=choice.Item2;item.Click+=(_,_)=>pet.Play(gesture);affectionMenu.Items.Add(item);}
+        kiss.ContextMenu=affectionMenu;
+        poke.Height = headpat.Height = kiss.Height = 42;
+        poke.Margin = new Thickness(0, 0, 4, 0); headpat.Margin = new Thickness(4, 0, 4, 0);kiss.Margin=new Thickness(4,0,0,0);
+        interactions.Children.Add(poke); interactions.Children.Add(headpat);interactions.Children.Add(kiss);
         body.Children.Add(interactions);
 
         var statusRow = new Grid();
@@ -223,7 +230,7 @@ public sealed class ControlPanel : Window
                 outfit.Value.BorderBrush = selected ? SelectedLine : Line;
             }
             bool canPlay = !pet.State.IsQuiet && !pet.IsManuallyHidden;
-            poke.IsEnabled = headpat.IsEnabled = canPlay;
+            poke.IsEnabled = headpat.IsEnabled = kiss.IsEnabled = canPlay;
             headpat.Content = pet.State.IsPouting ? "哄哄她" : "摸摸头";
             focus.Content = pet.State.ManualFocus ? "恢复互动" : "专注陪伴";
             hide.Content = pet.IsManuallyHidden ? "显示" : "收起";

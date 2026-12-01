@@ -123,7 +123,8 @@ public sealed partial class PetWindow
         if (gesture.StartsWith("hover_", StringComparison.Ordinal)) return true;
         if (landingPhase == "dizzy")
         {
-            if (gesture == "headpat") BeginLanding("steady", "嗯……扶住了，缓过来啦。", 750, now);
+            if (gesture is "headpat" or "hug" or "kiss" or "cheek")
+                BeginLanding("steady", gesture=="hug"?"抱稳了……这下不转了。":"嗯……扶住了，缓过来啦。", 750, now);
             else if (gesture == "poke" && (recoveryTouchAt == 0 || now - recoveryTouchAt > 1200))
             {
                 recoveryTouchAt = now;
@@ -138,6 +139,7 @@ public sealed partial class PetWindow
 
     private void ResetDragPlay()
     {
+        ResetAffectionEffects();
         dragGestures.Reset(); airPose = "drag"; landingPhase = "none";
         dragXDip = dragYDip = dragVelocityX = 0;
         airPoseUntil = landingUntil = recoveryTouchAt = 0;
@@ -160,12 +162,21 @@ public sealed partial class PetWindow
             "tidy" => Math.Sin(progress * Math.PI * 2) * 2,
             "yawn" => -3 * Math.Sin(progress * Math.PI),
             "doze" => 3 + Math.Sin(seconds * 2) * .6,
+            "kiss" or "blow_kiss" => affectionDirection*Math.Sin(progress*Math.PI)*3,
+            "kiss_shy" or "shy_peek" => -affectionDirection*Math.Sin(progress*Math.PI)*4,
+            "hug_open" => Math.Sin(progress*Math.PI)*1.5,
+            "hug" => Math.Sin(seconds*3.6)*2,
+            "cheek" => affectionDirection*(3+Math.Sin(seconds*3)*1.2),
+            "finger_heart" or "heart_big" => Math.Sin(progress*Math.PI*2)*1.5,
             _ => 0
         };
         bodyTilt.Angle += (angle - bodyTilt.Angle) * .35;
         double squash = pose is "settle" or "stumble" ? Math.Sin(progress * Math.PI) * .045 : 0;
         double stretch = pose is "stretch" or "yawn" ? Math.Sin(progress * Math.PI) * .025 : 0;
         bodyScale.ScaleX = 1 + squash * .45; bodyScale.ScaleY = 1 - squash + stretch;
+        if(pose is "kiss" or "hug" or "cheek")
+        {double lean=Math.Sin(progress*Math.PI)*.025;bodyScale.ScaleX+=lean;bodyScale.ScaleY+=lean;}
+        bodyOffset.X=pose=="cheek"?affectionDirection*Math.Sin(progress*Math.PI)*4:0;
         bodyOffset.Y = pose == "startle" ? -Math.Sin(progress * Math.PI) * 9 :
             pose == "stretch" ? -Math.Sin(progress * Math.PI) * 3 : 0;
         bool spinning = pose is "dizzy" or "dizzy_air";
@@ -180,5 +191,6 @@ public sealed partial class PetWindow
                 orbitStars[i].Opacity = .55 + .45 * (Math.Sin(phase) + 1) / 2;
             }
         }
+        UpdateAffectionEffects(pose,now,progress,seconds);
     }
 }
