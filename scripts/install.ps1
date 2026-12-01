@@ -3,7 +3,7 @@ param(
     [ValidatePattern('^[A-Za-z0-9][A-Za-z0-9-]*/[A-Za-z0-9][A-Za-z0-9._-]*$')]
     [string]$Repository = 'fin-fine/desk-me',
     [ValidatePattern('^v[0-9]+\.[0-9]+\.[0-9]+(?:-[A-Za-z0-9.-]+)?$')]
-    [string]$ReleaseVersion = 'v3.1.0',
+    [string]$ReleaseVersion = 'v3.2.0',
     [string]$InstallRoot = (Join-Path $env:LOCALAPPDATA 'Programs\DeskMe'),
     [string]$ArchivePath,
     [string]$ChecksumPath,

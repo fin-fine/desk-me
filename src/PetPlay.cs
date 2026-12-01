@@ -14,7 +14,7 @@ public sealed partial class PetWindow
     private double motionFromX,motionFromY,motionTargetX,motionDuration;
     private readonly Queue<object> playEvents=new();
     public string InteractionStatus {get;private set;}="在这里陪你。";
-    private bool IsPlayingInteraction=>dragging||pointerDown||playMode!="none"||tease.PendingFollowup is not null||Environment.TickCount64<interactionUntil;
+    private bool IsPlayingInteraction=>dragging||pointerDown||landingPhase!="none"||playMode!="none"||tease.PendingFollowup is not null||Environment.TickCount64<interactionUntil;
 
     private void RecordPlayEvent(string name)
     {
@@ -28,6 +28,7 @@ public sealed partial class PetWindow
         if(disposed||State.IsQuiet)return;
         if(manuallyHidden){manuallyHidden=false;Show();NativeWindows.SetTopmostNoActivate(hwnd,true);}
         long now=Environment.TickCount64;
+        if(TryLandingTouch(gesture,now)){Save();return;}
         var response=tease.Handle(gesture,now);
         State.IsPouting=tease.IsPouting;
         lastMouseReaction=now;
@@ -62,13 +63,15 @@ public sealed partial class PetWindow
 
     private void TickPlay(long now)
     {
-        if(State.IsQuiet||dragging)return;
+        if(State.IsQuiet)return;
+        if(dragging){TickDirectDrag(now);return;}
         if(pointerDown)
         {
             if(pressedHead&&now-pointerDownAt>=500&&now-lastHeldPat>=900)
             {heldPat=true;lastHeldPat=now;Play("headpat");}
             return;
         }
+        if(TickLanding(now))return;
         var followup=tease.Tick(now);
         State.IsPouting=tease.IsPouting;
         if(followup is not null)ApplyPlayResponse(followup,now);
@@ -99,13 +102,17 @@ public sealed partial class PetWindow
     private static double Ease(double t){t=Math.Clamp(t,0,1);return t*t*(3-2*t);}
     private static double Lerp(double a,double b,double t)=>a+(b-a)*t;
 
-    private void BeginDirectDrag()
+    private void BeginDirectDrag(NativePoint cursor,long now)
     {
         tease.Reset(Environment.TickCount64);State.IsPouting=false;
         playMode="none";hasPlayHome=false;interactionUntil=0;
+        StartDragGesture(cursor,now);
     }
     private void CancelPlay(bool returnToOrigin)
     {
+        pointerDown=false;dragging=false;
+        if(sprite.IsMouseCaptured)sprite.ReleaseMouseCapture();
+        ResetDragPlay();
         if(hasPlayHome&&returnToOrigin&&hwnd!=0&&PresentationSource.FromVisual(this)!=null)
             MoveClamped(playHome.X,playHome.Y,NativeWindows.GetMonitorArea(hwnd).WorkArea);
         tease.Reset(Environment.TickCount64);State.IsPouting=false;

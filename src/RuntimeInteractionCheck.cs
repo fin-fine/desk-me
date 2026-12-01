@@ -134,6 +134,7 @@ public static class RuntimeInteractionCheck
             var legacyResume = new PetEngine(new PetState { StoryId="butterfly",StoryStep=1,StoryPath="catch" }).LastReaction;
             Check("legacy_story_entry_is_inert", pet.State.StoryId == legacyStory && pet.State.StoryStep == legacyStep && pet.State.Collection.Count == previousCollectionCount && pet.Engine.LastReaction == previous && legacyResume.Action=="idle" && !legacyResume.Text.Contains("故事"),
                 new { pet.State.StoryId, CollectionCount = pet.State.Collection.Count, Reaction = pet.Engine.LastReaction.Action });
+            await RuntimeDragCheck.RunAsync(pet,reportPath,Check);
         }
         catch (Exception ex)
         {
@@ -210,7 +211,7 @@ public static class RuntimeInteractionCheck
         foreach (string outfit in PetEngine.Outfits.Keys)
         {
             if (!loaded.TryGetValue(outfit, out var frames)) { valid = false; evidence.Add(new { Outfit = outfit, Missing = true }); continue; }
-            bool allValid = frames.Length >= 18;
+            bool allValid = frames.Length == PetAnimations.ExpectedFrameCount;
             var hashes = new HashSet<string>();
             foreach (BitmapSource source in frames)
             {

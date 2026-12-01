@@ -1,5 +1,5 @@
 {
-  "frameCount": 18,
+  "frameCount": 24,
   "frames": [
     {
       "index": 0,
@@ -25,7 +25,9 @@
         267,
         428
       ],
-      "sha256": "f914122c324df930f8c795c726ee9b4fe7eca1c29b679ada1b53db68d2765aab"
+      "sha256": "f914122c324df930f8c795c726ee9b4fe7eca1c29b679ada1b53db68d2765aab",
+      "width": 320,
+      "height": 440
     },
     {
       "index": 1,
@@ -51,7 +53,9 @@
         267,
         428
       ],
-      "sha256": "787e6a30ebcf2d174b07d779d161cca73ecf71ae04338ce60137da95f5fcfd70"
+      "sha256": "787e6a30ebcf2d174b07d779d161cca73ecf71ae04338ce60137da95f5fcfd70",
+      "width": 320,
+      "height": 440
     },
     {
       "index": 2,
@@ -77,7 +81,9 @@
         267,
         428
       ],
-      "sha256": "9aea46e08f7979ace83e7c55f44afad8303b284e9635a0efd155f8d858954ae2"
+      "sha256": "9aea46e08f7979ace83e7c55f44afad8303b284e9635a0efd155f8d858954ae2",
+      "width": 320,
+      "height": 440
     },
     {
       "index": 3,
@@ -103,7 +109,9 @@
         265,
         428
       ],
-      "sha256": "9f684bb889139aed379bb30b4d1cf2c464214c6c35346a90801c467baecd7add"
+      "sha256": "9f684bb889139aed379bb30b4d1cf2c464214c6c35346a90801c467baecd7add",
+      "width": 320,
+      "height": 440
     },
     {
       "index": 4,
@@ -129,7 +137,9 @@
         267,
         428
       ],
-      "sha256": "d361bfd3a2cc31aa6e2696787705275c0cbae3c7e306fd5266e0fe61b505e254"
+      "sha256": "d361bfd3a2cc31aa6e2696787705275c0cbae3c7e306fd5266e0fe61b505e254",
+      "width": 320,
+      "height": 440
     },
     {
       "index": 5,
@@ -155,7 +165,9 @@
         259,
         428
       ],
-      "sha256": "4c47aab402852c0ec6d01b07cbfd84f5c6c00bf6c4fd68b1e8e0d969f818c3aa"
+      "sha256": "4c47aab402852c0ec6d01b07cbfd84f5c6c00bf6c4fd68b1e8e0d969f818c3aa",
+      "width": 320,
+      "height": 440
     },
     {
       "index": 6,
@@ -189,7 +201,9 @@
         252,
         429
       ],
-      "sha256": "af3dd7ce6bb45c3ec7459aeb3065dbb004253602c7c43bf82b07f9cb9662d93d"
+      "sha256": "af3dd7ce6bb45c3ec7459aeb3065dbb004253602c7c43bf82b07f9cb9662d93d",
+      "width": 320,
+      "height": 440
     },
     {
       "index": 7,
@@ -223,7 +237,9 @@
         254,
         429
       ],
-      "sha256": "e594d3877416f120e7617830a14cfa0c71685ca315760b3fa1264a082035e486"
+      "sha256": "e594d3877416f120e7617830a14cfa0c71685ca315760b3fa1264a082035e486",
+      "width": 320,
+      "height": 440
     },
     {
       "index": 8,
@@ -257,7 +273,9 @@
         249,
         429
       ],
-      "sha256": "51b4b85db18e95df1cd1da8eb05171a0c54f4fd5439898106206fb253990f54d"
+      "sha256": "51b4b85db18e95df1cd1da8eb05171a0c54f4fd5439898106206fb253990f54d",
+      "width": 320,
+      "height": 440
     },
     {
       "index": 9,
@@ -291,7 +309,9 @@
         261,
         429
       ],
-      "sha256": "da23d98002ceb0251ec1237ebb65b68b79c10bd548f481d394154e0bdd08e898"
+      "sha256": "da23d98002ceb0251ec1237ebb65b68b79c10bd548f481d394154e0bdd08e898",
+      "width": 320,
+      "height": 440
     },
     {
       "index": 10,
@@ -325,7 +345,9 @@
         275,
         430
       ],
-      "sha256": "ffa43c7058c043882f13d0f52d350ee0d7ac28d8131a3e949176ce9eb41f181f"
+      "sha256": "ffa43c7058c043882f13d0f52d350ee0d7ac28d8131a3e949176ce9eb41f181f",
+      "width": 320,
+      "height": 440
     },
     {
       "index": 11,
@@ -359,7 +381,9 @@
         280,
         372
       ],
-      "sha256": "7e94ca4cdd37399683cc2346c36dfe7b1c40039d1f3671091c5316aa47cfc975"
+      "sha256": "7e94ca4cdd37399683cc2346c36dfe7b1c40039d1f3671091c5316aa47cfc975",
+      "width": 320,
+      "height": 440
     },
     {
       "index": 12,
@@ -393,7 +417,9 @@
         286,
         380
       ],
-      "sha256": "e0705362aefc2833e2e3bc01e0c7470a11f75dd8873cd9710fbd8bab4112f35d"
+      "sha256": "e0705362aefc2833e2e3bc01e0c7470a11f75dd8873cd9710fbd8bab4112f35d",
+      "width": 320,
+      "height": 440
     },
     {
       "index": 13,
@@ -427,7 +453,9 @@
         272,
         429
       ],
-      "sha256": "d3937dec6a67cc4cad2e226a8b4de548eb43b135d5015d92146689ffcc62186e"
+      "sha256": "d3937dec6a67cc4cad2e226a8b4de548eb43b135d5015d92146689ffcc62186e",
+      "width": 320,
+      "height": 440
     },
     {
       "index": 14,
@@ -461,7 +489,9 @@
         272,
         429
       ],
-      "sha256": "346427f2e9fc79c74233d1dcfc7569e2d02683cc5b6ade341dd3fd8009a591ee"
+      "sha256": "346427f2e9fc79c74233d1dcfc7569e2d02683cc5b6ade341dd3fd8009a591ee",
+      "width": 320,
+      "height": 440
     },
     {
       "index": 15,
@@ -495,7 +525,9 @@
         293,
         429
       ],
-      "sha256": "531cd341b9499581b18f37a09a025eef2e34c9b074805dd2999653f974b7c844"
+      "sha256": "531cd341b9499581b18f37a09a025eef2e34c9b074805dd2999653f974b7c844",
+      "width": 320,
+      "height": 440
     },
     {
       "index": 16,
@@ -529,7 +561,9 @@
         269,
         429
       ],
-      "sha256": "705e68e17127c25aff1c15c6751d5e4c94e2f6f2cc965c5b34c591eea6aef0ac"
+      "sha256": "705e68e17127c25aff1c15c6751d5e4c94e2f6f2cc965c5b34c591eea6aef0ac",
+      "width": 320,
+      "height": 440
     },
     {
       "index": 17,
@@ -563,10 +597,207 @@
         256,
         430
       ],
-      "sha256": "83d9d78cd3d7f0b3156e5fa3fea848594c6182ed0ac2c4ebf4f8950eed0c0f12"
+      "sha256": "83d9d78cd3d7f0b3156e5fa3fea848594c6182ed0ac2c4ebf4f8950eed0c0f12",
+      "width": 320,
+      "height": 440
+    },
+    {
+      "index": 18,
+      "kind": "dizzy_left",
+      "file": "frame_18.png",
+      "sourceSheet": "dog-sheet-v32.png",
+      "sourceCell": 0,
+      "sourceBBox": [
+        112,
+        24,
+        414,
+        486
+      ],
+      "scale": 0.877944,
+      "sourceFoot": [
+        254.213,
+        485
+      ],
+      "virtualStandingFootY": 485,
+      "pasteOffset": [
+        -63,
+        2
+      ],
+      "opaqueBBox": [
+        35,
+        23,
+        301,
+        430
+      ],
+      "sha256": "d10f0d72b165fec2f8a042ba524692acd71a7e71f4e5eea9b8450a7507e8642a",
+      "width": 320,
+      "height": 440
+    },
+    {
+      "index": 19,
+      "kind": "dizzy_right",
+      "file": "frame_19.png",
+      "sourceSheet": "dog-sheet-v32.png",
+      "sourceCell": 1,
+      "sourceBBox": [
+        96,
+        25,
+        414,
+        486
+      ],
+      "scale": 0.877944,
+      "sourceFoot": [
+        255.806,
+        485
+      ],
+      "virtualStandingFootY": 485,
+      "pasteOffset": [
+        -65,
+        2
+      ],
+      "opaqueBBox": [
+        19,
+        24,
+        299,
+        429
+      ],
+      "sha256": "057f4aa1b48a39263eab5d7f48fa13dde25a752cddb63847781ea632015236b6",
+      "width": 320,
+      "height": 440
+    },
+    {
+      "index": 20,
+      "kind": "recover_balance",
+      "file": "frame_20.png",
+      "sourceSheet": "dog-sheet-v32.png",
+      "sourceCell": 2,
+      "sourceBBox": [
+        132,
+        20,
+        372,
+        487
+      ],
+      "scale": 0.877944,
+      "sourceFoot": [
+        245.783,
+        486
+      ],
+      "virtualStandingFootY": 486,
+      "pasteOffset": [
+        -56,
+        1
+      ],
+      "opaqueBBox": [
+        60,
+        19,
+        271,
+        429
+      ],
+      "sha256": "b4d399749edb762ad691b69296105c8b35ead28c7a45b340c0a32bccf8a9af76",
+      "width": 320,
+      "height": 440
+    },
+    {
+      "index": 21,
+      "kind": "tidy_clothes",
+      "file": "frame_21.png",
+      "sourceSheet": "dog-sheet-v32.png",
+      "sourceCell": 3,
+      "sourceBBox": [
+        144,
+        22,
+        382,
+        490
+      ],
+      "scale": 0.877944,
+      "sourceFoot": [
+        263.773,
+        489
+      ],
+      "virtualStandingFootY": 489,
+      "pasteOffset": [
+        -72,
+        -1
+      ],
+      "opaqueBBox": [
+        54,
+        18,
+        264,
+        430
+      ],
+      "sha256": "547b14930576f77a46529648055e9be7873a9060f2439df0c4faaa2a2c799211",
+      "width": 320,
+      "height": 440
+    },
+    {
+      "index": 22,
+      "kind": "sleepy_yawn",
+      "file": "frame_22.png",
+      "sourceSheet": "dog-sheet-v32.png",
+      "sourceCell": 4,
+      "sourceBBox": [
+        129,
+        19,
+        377,
+        490
+      ],
+      "scale": 0.877944,
+      "sourceFoot": [
+        256.992,
+        489
+      ],
+      "virtualStandingFootY": 489,
+      "pasteOffset": [
+        -66,
+        -1
+      ],
+      "opaqueBBox": [
+        47,
+        16,
+        265,
+        430
+      ],
+      "sha256": "da82ac55a866cf50c341c8a3232a04897872e5f172431ed83a274dd3de3ccb74",
+      "width": 320,
+      "height": 440
+    },
+    {
+      "index": 23,
+      "kind": "dangling_feet",
+      "file": "frame_23.png",
+      "sourceSheet": "dog-sheet-v32.png",
+      "sourceCell": 5,
+      "sourceBBox": [
+        123,
+        23,
+        394,
+        437
+      ],
+      "scale": 0.877944,
+      "sourceFoot": [
+        223.982,
+        436
+      ],
+      "virtualStandingFootY": 486.0,
+      "pasteOffset": [
+        -37,
+        1
+      ],
+      "opaqueBBox": [
+        71,
+        21,
+        309,
+        385
+      ],
+      "sha256": "71130b164c0ec35687fb81962cda974346205d4a2ff63541adfbd6b75363be4e",
+      "width": 320,
+      "height": 440
     }
   ],
-  "clips": {
+  "alignment": "320x440 RGBA; standing foot anchor [160,428]. Frames18-23 use uniform per-outfit scale; frame23 uses virtual standing baseline so bent feet float naturally.",
+  "limitations": "AI-drawn key poses; minor linework variation. Runtime supplements these drawings with small in-between motion. Legacy clip suggestions are retained only as historical metadata.",
+  "assetRevision": "3.2",
+  "legacyClipSuggestions": {
     "idle": {
       "frames": [
         0,
@@ -720,6 +951,6 @@
       "loop": false
     }
   },
-  "alignment": "uniform scale per outfit; foot centroids aligned; no per-frame bounding-box scaling",
-  "limitations": "AI-drawn keyframes may have minor line variation; independently drawn pat/startle/held/land/chase/sulk/peek poses are included. No dedicated typing or full walk cycle."
+  "runtimeClipSource": "PetAnimations.cs; generated clip snapshot in ../metadata.json",
+  "playbackAuthority": "PetAnimations.cs, not legacyClipSuggestions"
 }

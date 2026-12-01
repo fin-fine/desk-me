@@ -13,7 +13,7 @@ $TestRoot = [IO.Path]::GetFullPath($TestRoot)
 if (Test-Path -LiteralPath $TestRoot) { throw 'Use a new TestRoot so existing files cannot affect the results.' }
 [IO.Directory]::CreateDirectory($TestRoot) | Out-Null
 $installer = Join-Path $PSScriptRoot 'install.ps1'
-$assetName = 'DeskMe-v3.1.0-win-x64.zip'
+$assetName = 'DeskMe-v3.2.0-win-x64.zip'
 $results = New-Object 'System.Collections.Generic.List[object]'
 
 function Assert([bool]$Condition, [string]$Name) {
@@ -54,7 +54,7 @@ try {
     $saveHash = (Get-FileHash -LiteralPath $userSave -Algorithm SHA256).Hash
     $first = & $installer -ArchivePath $good.Archive -ChecksumPath $good.Checksums -InstallRoot $root -NoLaunch -NoShortcut
     Assert (Test-Path -LiteralPath $first.Executable -PathType Leaf) 'correct checksum installs the payload'
-    Assert ($first.InstallDirectory -eq (Join-Path $root 'versions/v3.1.0')) 'all installed files stay in the version directory'
+    Assert ($first.InstallDirectory -eq (Join-Path $root 'versions/v3.2.0')) 'all installed files stay in the version directory'
     Assert (-not $first.Started -and $null -eq $first.Shortcut) 'NoLaunch and NoShortcut cause no desktop actions'
     Assert (Test-Path -LiteralPath (Join-Path $first.InstallDirectory '.deskme-install.json')) 'installation manifest records verified contents'
     Assert ((Get-FileHash -LiteralPath $userSave -Algorithm SHA256).Hash -eq $saveHash) 'existing user memory remains unchanged'

@@ -1,0 +1,766 @@
+{
+  "version": "3.2",
+  "canvas": {
+    "width": 320,
+    "height": 440,
+    "footAnchor": [
+      160,
+      428
+    ]
+  },
+  "frameIndices": [
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+  ],
+  "method": "Built-in image_gen new artwork; equal-grid slicing; uniform scale per outfit; silhouette-only alpha support; no recoloring or repainting. Dangling uses a virtual standing-foot baseline to preserve head position.",
+  "outfits": {
+    "daily": {
+      "newFrames": 6,
+      "totalFrames": 24,
+      "frames": [
+        {
+          "index": 18,
+          "kind": "dizzy_left",
+          "file": "frame_18.png",
+          "sourceSheet": "daily-sheet-v32.png",
+          "sourceCell": 0,
+          "sourceBBox": [
+            122,
+            20,
+            398,
+            495
+          ],
+          "scale": 0.862869,
+          "sourceFoot": [
+            249.514,
+            494
+          ],
+          "virtualStandingFootY": 494,
+          "pasteOffset": [
+            -55,
+            2
+          ],
+          "opaqueBBox": [
+            50,
+            20,
+            289,
+            429
+          ],
+          "sha256": "5ab5990f962cd53401445cb909ab5ae937cec567725e675652881a9fc9918280"
+        },
+        {
+          "index": 19,
+          "kind": "dizzy_right",
+          "file": "frame_19.png",
+          "sourceSheet": "daily-sheet-v32.png",
+          "sourceCell": 1,
+          "sourceBBox": [
+            122,
+            21,
+            392,
+            495
+          ],
+          "scale": 0.862869,
+          "sourceFoot": [
+            256.598,
+            494
+          ],
+          "virtualStandingFootY": 494,
+          "pasteOffset": [
+            -61,
+            2
+          ],
+          "opaqueBBox": [
+            44,
+            20,
+            277,
+            429
+          ],
+          "sha256": "e0cbb2d3ed9a2bec02fe80e87192cc17d8e7b370af4caec7503b485e95a77a19"
+        },
+        {
+          "index": 20,
+          "kind": "recover_balance",
+          "file": "frame_20.png",
+          "sourceSheet": "daily-sheet-v32.png",
+          "sourceCell": 2,
+          "sourceBBox": [
+            158,
+            19,
+            379,
+            493
+          ],
+          "scale": 0.862869,
+          "sourceFoot": [
+            258.851,
+            492
+          ],
+          "virtualStandingFootY": 492,
+          "pasteOffset": [
+            -63,
+            3
+          ],
+          "opaqueBBox": [
+            74,
+            19,
+            264,
+            429
+          ],
+          "sha256": "0220467fde26cee4d3f76dcb8cbf5b8f1b8dd618a8a6068185ea8503d1c4fc64"
+        },
+        {
+          "index": 21,
+          "kind": "tidy_clothes",
+          "file": "frame_21.png",
+          "sourceSheet": "daily-sheet-v32.png",
+          "sourceCell": 3,
+          "sourceBBox": [
+            165,
+            22,
+            356,
+            494
+          ],
+          "scale": 0.862869,
+          "sourceFoot": [
+            264.662,
+            493
+          ],
+          "virtualStandingFootY": 493,
+          "pasteOffset": [
+            -68,
+            3
+          ],
+          "opaqueBBox": [
+            75,
+            22,
+            240,
+            429
+          ],
+          "sha256": "e66baa503c74c2f800352be024a1fcf6af1f276723a8dc70ecc264902d76b33d"
+        },
+        {
+          "index": 22,
+          "kind": "sleepy_yawn",
+          "file": "frame_22.png",
+          "sourceSheet": "daily-sheet-v32.png",
+          "sourceCell": 4,
+          "sourceBBox": [
+            156,
+            18,
+            365,
+            493
+          ],
+          "scale": 0.862869,
+          "sourceFoot": [
+            258.222,
+            492
+          ],
+          "virtualStandingFootY": 492,
+          "pasteOffset": [
+            -63,
+            3
+          ],
+          "opaqueBBox": [
+            72,
+            19,
+            252,
+            428
+          ],
+          "sha256": "c9d3a16355874e277f19d3d19e4e4fe94b0d3dd6608408d0e2d76d919eee249d"
+        },
+        {
+          "index": 23,
+          "kind": "dangling_feet",
+          "file": "frame_23.png",
+          "sourceSheet": "daily-sheet-v32.png",
+          "sourceCell": 5,
+          "sourceBBox": [
+            150,
+            20,
+            380,
+            462
+          ],
+          "scale": 0.862869,
+          "sourceFoot": [
+            267.227,
+            461
+          ],
+          "virtualStandingFootY": 493.0,
+          "pasteOffset": [
+            -71,
+            3
+          ],
+          "opaqueBBox": [
+            58,
+            20,
+            257,
+            402
+          ],
+          "sha256": "5403def2ac59145df1e35af2eaa7f959cea941920075febbfe0d09baa990b82e"
+        }
+      ]
+    },
+    "dog": {
+      "newFrames": 6,
+      "totalFrames": 24,
+      "frames": [
+        {
+          "index": 18,
+          "kind": "dizzy_left",
+          "file": "frame_18.png",
+          "sourceSheet": "dog-sheet-v32.png",
+          "sourceCell": 0,
+          "sourceBBox": [
+            112,
+            24,
+            414,
+            486
+          ],
+          "scale": 0.877944,
+          "sourceFoot": [
+            254.213,
+            485
+          ],
+          "virtualStandingFootY": 485,
+          "pasteOffset": [
+            -63,
+            2
+          ],
+          "opaqueBBox": [
+            35,
+            23,
+            301,
+            430
+          ],
+          "sha256": "d10f0d72b165fec2f8a042ba524692acd71a7e71f4e5eea9b8450a7507e8642a"
+        },
+        {
+          "index": 19,
+          "kind": "dizzy_right",
+          "file": "frame_19.png",
+          "sourceSheet": "dog-sheet-v32.png",
+          "sourceCell": 1,
+          "sourceBBox": [
+            96,
+            25,
+            414,
+            486
+          ],
+          "scale": 0.877944,
+          "sourceFoot": [
+            255.806,
+            485
+          ],
+          "virtualStandingFootY": 485,
+          "pasteOffset": [
+            -65,
+            2
+          ],
+          "opaqueBBox": [
+            19,
+            24,
+            299,
+            429
+          ],
+          "sha256": "057f4aa1b48a39263eab5d7f48fa13dde25a752cddb63847781ea632015236b6"
+        },
+        {
+          "index": 20,
+          "kind": "recover_balance",
+          "file": "frame_20.png",
+          "sourceSheet": "dog-sheet-v32.png",
+          "sourceCell": 2,
+          "sourceBBox": [
+            132,
+            20,
+            372,
+            487
+          ],
+          "scale": 0.877944,
+          "sourceFoot": [
+            245.783,
+            486
+          ],
+          "virtualStandingFootY": 486,
+          "pasteOffset": [
+            -56,
+            1
+          ],
+          "opaqueBBox": [
+            60,
+            19,
+            271,
+            429
+          ],
+          "sha256": "b4d399749edb762ad691b69296105c8b35ead28c7a45b340c0a32bccf8a9af76"
+        },
+        {
+          "index": 21,
+          "kind": "tidy_clothes",
+          "file": "frame_21.png",
+          "sourceSheet": "dog-sheet-v32.png",
+          "sourceCell": 3,
+          "sourceBBox": [
+            144,
+            22,
+            382,
+            490
+          ],
+          "scale": 0.877944,
+          "sourceFoot": [
+            263.773,
+            489
+          ],
+          "virtualStandingFootY": 489,
+          "pasteOffset": [
+            -72,
+            -1
+          ],
+          "opaqueBBox": [
+            54,
+            18,
+            264,
+            430
+          ],
+          "sha256": "547b14930576f77a46529648055e9be7873a9060f2439df0c4faaa2a2c799211"
+        },
+        {
+          "index": 22,
+          "kind": "sleepy_yawn",
+          "file": "frame_22.png",
+          "sourceSheet": "dog-sheet-v32.png",
+          "sourceCell": 4,
+          "sourceBBox": [
+            129,
+            19,
+            377,
+            490
+          ],
+          "scale": 0.877944,
+          "sourceFoot": [
+            256.992,
+            489
+          ],
+          "virtualStandingFootY": 489,
+          "pasteOffset": [
+            -66,
+            -1
+          ],
+          "opaqueBBox": [
+            47,
+            16,
+            265,
+            430
+          ],
+          "sha256": "da82ac55a866cf50c341c8a3232a04897872e5f172431ed83a274dd3de3ccb74"
+        },
+        {
+          "index": 23,
+          "kind": "dangling_feet",
+          "file": "frame_23.png",
+          "sourceSheet": "dog-sheet-v32.png",
+          "sourceCell": 5,
+          "sourceBBox": [
+            123,
+            23,
+            394,
+            437
+          ],
+          "scale": 0.877944,
+          "sourceFoot": [
+            223.982,
+            436
+          ],
+          "virtualStandingFootY": 486.0,
+          "pasteOffset": [
+            -37,
+            1
+          ],
+          "opaqueBBox": [
+            71,
+            21,
+            309,
+            385
+          ],
+          "sha256": "71130b164c0ec35687fb81962cda974346205d4a2ff63541adfbd6b75363be4e"
+        }
+      ]
+    },
+    "ancient": {
+      "newFrames": 6,
+      "totalFrames": 24,
+      "frames": [
+        {
+          "index": 18,
+          "kind": "dizzy_left",
+          "file": "frame_18.png",
+          "sourceSheet": "ancient-sheet-v32.png",
+          "sourceCell": 0,
+          "sourceBBox": [
+            129,
+            20,
+            414,
+            481
+          ],
+          "scale": 0.873932,
+          "sourceFoot": [
+            257.126,
+            480
+          ],
+          "virtualStandingFootY": 480,
+          "pasteOffset": [
+            -65,
+            9
+          ],
+          "opaqueBBox": [
+            48,
+            26,
+            297,
+            429
+          ],
+          "sha256": "463091489a32c0aec7cb5377c98d6f211085de3d5eeff039090ead6103949b80"
+        },
+        {
+          "index": 19,
+          "kind": "dizzy_right",
+          "file": "frame_19.png",
+          "sourceSheet": "ancient-sheet-v32.png",
+          "sourceCell": 1,
+          "sourceBBox": [
+            117,
+            18,
+            409,
+            478
+          ],
+          "scale": 0.873932,
+          "sourceFoot": [
+            240.192,
+            477
+          ],
+          "virtualStandingFootY": 477,
+          "pasteOffset": [
+            -50,
+            11
+          ],
+          "opaqueBBox": [
+            52,
+            27,
+            307,
+            428
+          ],
+          "sha256": "43591eb0683ca87a592f9ed4c97b414305f06e7b90924ab45f1631f89bcb9d66"
+        },
+        {
+          "index": 20,
+          "kind": "recover_balance",
+          "file": "frame_20.png",
+          "sourceSheet": "ancient-sheet-v32.png",
+          "sourceCell": 2,
+          "sourceBBox": [
+            149,
+            14,
+            394,
+            482
+          ],
+          "scale": 0.873932,
+          "sourceFoot": [
+            256.719,
+            481
+          ],
+          "virtualStandingFootY": 481,
+          "pasteOffset": [
+            -64,
+            8
+          ],
+          "opaqueBBox": [
+            66,
+            20,
+            280,
+            428
+          ],
+          "sha256": "9b20f31a5d0e5ac3af668f3a15d6d1ca70a48232f523864483048273b83aaa9b"
+        },
+        {
+          "index": 21,
+          "kind": "tidy_clothes",
+          "file": "frame_21.png",
+          "sourceSheet": "ancient-sheet-v32.png",
+          "sourceCell": 3,
+          "sourceBBox": [
+            150,
+            16,
+            377,
+            487
+          ],
+          "scale": 0.873932,
+          "sourceFoot": [
+            263.978,
+            486
+          ],
+          "virtualStandingFootY": 486,
+          "pasteOffset": [
+            -71,
+            3
+          ],
+          "opaqueBBox": [
+            60,
+            17,
+            258,
+            428
+          ],
+          "sha256": "24413ebee60b4fe02a00e09b82bdbae198f1020a0df4453169f3bbac7a61d18e"
+        },
+        {
+          "index": 22,
+          "kind": "sleepy_yawn",
+          "file": "frame_22.png",
+          "sourceSheet": "ancient-sheet-v32.png",
+          "sourceCell": 4,
+          "sourceBBox": [
+            141,
+            14,
+            381,
+            487
+          ],
+          "scale": 0.873932,
+          "sourceFoot": [
+            245.634,
+            486
+          ],
+          "virtualStandingFootY": 486,
+          "pasteOffset": [
+            -55,
+            3
+          ],
+          "opaqueBBox": [
+            68,
+            15,
+            277,
+            428
+          ],
+          "sha256": "5c580c90e6ddcfcf5639cdbbbcedd183d8035b5bb2237092324c20fd78ec3cfc"
+        },
+        {
+          "index": 23,
+          "kind": "dangling_feet",
+          "file": "frame_23.png",
+          "sourceSheet": "ancient-sheet-v32.png",
+          "sourceCell": 5,
+          "sourceBBox": [
+            129,
+            16,
+            397,
+            428
+          ],
+          "scale": 0.873932,
+          "sourceFoot": [
+            239.638,
+            427
+          ],
+          "virtualStandingFootY": 481.0,
+          "pasteOffset": [
+            -49,
+            8
+          ],
+          "opaqueBBox": [
+            63,
+            22,
+            297,
+            381
+          ],
+          "sha256": "1bd163b89082e092f5950e933dd742e42a94b9f5b45a7be86dba66cd78082165"
+        }
+      ]
+    },
+    "qipao": {
+      "newFrames": 6,
+      "totalFrames": 24,
+      "frames": [
+        {
+          "index": 18,
+          "kind": "dizzy_left",
+          "file": "frame_18.png",
+          "sourceSheet": "qipao-sheet-v32.png",
+          "sourceCell": 0,
+          "sourceBBox": [
+            147,
+            29,
+            404,
+            482
+          ],
+          "scale": 0.895197,
+          "sourceFoot": [
+            240.591,
+            481
+          ],
+          "virtualStandingFootY": 481,
+          "pasteOffset": [
+            -55,
+            -3
+          ],
+          "opaqueBBox": [
+            76,
+            23,
+            306,
+            428
+          ],
+          "sha256": "1dfd539f6b7e3f9163207f75fe2f638419859df33dae12d61e4329e60d0a07bc"
+        },
+        {
+          "index": 19,
+          "kind": "dizzy_right",
+          "file": "frame_19.png",
+          "sourceSheet": "qipao-sheet-v32.png",
+          "sourceCell": 1,
+          "sourceBBox": [
+            117,
+            28,
+            377,
+            482
+          ],
+          "scale": 0.895197,
+          "sourceFoot": [
+            249.186,
+            481
+          ],
+          "virtualStandingFootY": 481,
+          "pasteOffset": [
+            -63,
+            -3
+          ],
+          "opaqueBBox": [
+            41,
+            22,
+            274,
+            428
+          ],
+          "sha256": "ae2a281acd9896ddc1fc22936ad585839d3c11881ee10851b2d2c46c79f3f64c"
+        },
+        {
+          "index": 20,
+          "kind": "recover_balance",
+          "file": "frame_20.png",
+          "sourceSheet": "qipao-sheet-v32.png",
+          "sourceCell": 2,
+          "sourceBBox": [
+            149,
+            24,
+            337,
+            482
+          ],
+          "scale": 0.895197,
+          "sourceFoot": [
+            245.784,
+            481
+          ],
+          "virtualStandingFootY": 481,
+          "pasteOffset": [
+            -60,
+            -3
+          ],
+          "opaqueBBox": [
+            73,
+            19,
+            242,
+            428
+          ],
+          "sha256": "de789c74fa9061ecf3e0e81a4dc025fa972439012ac247415de96d6ed6c01a61"
+        },
+        {
+          "index": 21,
+          "kind": "tidy_clothes",
+          "file": "frame_21.png",
+          "sourceSheet": "qipao-sheet-v32.png",
+          "sourceCell": 3,
+          "sourceBBox": [
+            167,
+            24,
+            353,
+            490
+          ],
+          "scale": 0.895197,
+          "sourceFoot": [
+            272.984,
+            489
+          ],
+          "virtualStandingFootY": 489,
+          "pasteOffset": [
+            -84,
+            -10
+          ],
+          "opaqueBBox": [
+            66,
+            11,
+            232,
+            428
+          ],
+          "sha256": "849a430affa9090d84804db9ba353c00c1a035978f31ff4c9d28b4d7b5644ce2"
+        },
+        {
+          "index": 22,
+          "kind": "sleepy_yawn",
+          "file": "frame_22.png",
+          "sourceSheet": "qipao-sheet-v32.png",
+          "sourceCell": 4,
+          "sourceBBox": [
+            150,
+            22,
+            360,
+            490
+          ],
+          "scale": 0.895197,
+          "sourceFoot": [
+            260.07,
+            489
+          ],
+          "virtualStandingFootY": 489,
+          "pasteOffset": [
+            -73,
+            -10
+          ],
+          "opaqueBBox": [
+            61,
+            9,
+            249,
+            428
+          ],
+          "sha256": "e1f0ef77925d31d35bbb3e5ba742b4a35d4e50e5610b592b736adcdfee37fda4"
+        },
+        {
+          "index": 23,
+          "kind": "dangling_feet",
+          "file": "frame_23.png",
+          "sourceSheet": "qipao-sheet-v32.png",
+          "sourceCell": 5,
+          "sourceBBox": [
+            139,
+            24,
+            385,
+            454
+          ],
+          "scale": 0.895197,
+          "sourceFoot": [
+            245.785,
+            453
+          ],
+          "virtualStandingFootY": 481.0,
+          "pasteOffset": [
+            -60,
+            -3
+          ],
+          "opaqueBBox": [
+            64,
+            19,
+            284,
+            403
+          ],
+          "sha256": "575dd1a787fa418d76eff6dca0fa28aa66175a3d3a1cd6e05b95cdfb7d772d9c"
+        }
+      ]
+    }
+  }
+}

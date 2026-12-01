@@ -65,13 +65,13 @@ public sealed partial class PetWindow : Window
         layout.RowDefinitions.Add(new RowDefinition {Height=new GridLength(1,GridUnitType.Star)});
         balloon=new Border {Child=speech,Background=new SolidColorBrush(Color.FromRgb(255,252,245)), BorderBrush=new SolidColorBrush(Color.FromRgb(208,218,202)),BorderThickness=new Thickness(1),CornerRadius=new CornerRadius(12),Padding=new Thickness(10,7,10,7),Margin=new Thickness(3,0,3,7),VerticalAlignment=VerticalAlignment.Bottom,Visibility=Visibility.Hidden};
         layout.Children.Add(balloon); Grid.SetRow(sprite,1); layout.Children.Add(sprite);Grid.SetRow(effect,1);layout.Children.Add(effect);
-        Content=layout;
+        InitializeBodyEffects(layout);Content=layout;
         Closing+=(_,_)=>Cleanup();
         foreach(string outfit in PetEngine.Outfits.Keys)
         {
             string directory=Path.Combine(AppContext.BaseDirectory,"Assets",outfit);
             var paths=Directory.Exists(directory)?Directory.GetFiles(directory,"frame_*.png").OrderBy(p=>p).ToArray():Array.Empty<string>();
-            if(paths.Length<18)throw new InvalidDataException("动画素材不完整："+outfit);
+            if(paths.Length<PetAnimations.ExpectedFrameCount)throw new InvalidDataException("动画素材不完整："+outfit);
             frames[outfit]=paths.Select(LoadImage).ToArray();
             seenFrames[outfit]=new();
         }
@@ -127,8 +127,8 @@ public sealed partial class PetWindow : Window
         TickPlay(now);
         if(now>bubbleUntil||State.IsQuiet){balloon.Visibility=Visibility.Hidden;effect.Text="";}
         int next=0;
-        if(dragging)next=PetAnimations.Frame("drag",now-actionStarted);
-        else if(State.ManualFocus)next=(now/3000%2==0)?0:2;
+        if(State.ManualFocus)next=(now/3000%2==0)?0:2;
+        else if(dragging)next=PetAnimations.Frame(dragGestures.IsDizzy?"dizzy_air":airPose,now-actionStarted);
         else if(now<actionUntil&&action!="idle")next=PetAnimations.Frame(action,now-actionStarted);
         else if(State.IsPouting)next=16;
         else if(State.Music&&State.MediaEnabled&&!State.SystemQuiet)next=PetAnimations.Frame("dance",now);
@@ -138,6 +138,7 @@ public sealed partial class PetWindow : Window
             if(blinkPhase>=0){blinkPhase=(int)((now-blinkStarted)/110);next=new[]{1,2,1,0}[Math.Min(3,blinkPhase)];if(blinkPhase>=4){blinkPhase=-1;nextBlink=now+random.Next(3000,6500);}}
         }
         if(frame!=next||!ReferenceEquals(sprite.Source,frames[State.Outfit][next])){frame=next;sprite.Source=frames[State.Outfit][next];FrameChanges++;seenFrames[State.Outfit].Add(next);}
+        UpdateBodyEffects(now);
     }
 
     private void PollSystem()
@@ -230,8 +231,9 @@ public sealed partial class PetWindow : Window
     {
         if(!pointerDown||!NativeWindows.TryGetCursor(out var point))return;
         int dx=point.X-dragStart.X,dy=point.Y-dragStart.Y;
-        if(!dragging&&Math.Sqrt(dx*(double)dx+dy*(double)dy)>8*deviceScale){BeginDirectDrag();dragging=true;State.WindowFollowEnabled=false;anchor=0;Send("DRAG_START",null,false);}
-        if(dragging)MoveClamped(dragOrigin.X+dx,dragOrigin.Y+dy,NativeWindows.GetMonitorArea(point).WorkArea);
+        long now=Environment.TickCount64;
+        if(!dragging&&Math.Sqrt(dx*(double)dx+dy*(double)dy)>8*deviceScale){BeginDirectDrag(point,now);dragging=true;State.WindowFollowEnabled=false;anchor=0;Send("DRAG_START",null,false);}
+        if(dragging){TrackDragGesture(point,now);MoveClamped(dragOrigin.X+dx,dragOrigin.Y+dy,NativeWindows.GetMonitorArea(point).WorkArea);}
     }
     private void OnPointerUp(object sender,MouseButtonEventArgs e)
     {
@@ -247,7 +249,7 @@ public sealed partial class PetWindow : Window
         bool moved=dragging;
         if(!moved&&playMode!="none")motionStarted+=Environment.TickCount64-Math.Max(pointerDownAt,motionStarted);
         pointerDown=false;dragging=false;sprite.ReleaseMouseCapture();
-        if(moved){ClampCurrentPosition();SavePosition();Send("DROP");interactionUntil=Environment.TickCount64+800;}
+        if(moved){ClampCurrentPosition();SavePosition();CompleteDirectDrag(Environment.TickCount64);Save();}
     }
     public void ResizePet()
     {

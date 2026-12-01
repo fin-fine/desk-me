@@ -1,5 +1,5 @@
 {
-  "frameCount": 6,
+  "frameCount": 24,
   "frames": [
     {
       "index": 0,
@@ -25,7 +25,9 @@
         240,
         428
       ],
-      "sha256": "d7e09cb31e8e694777fa05b629073e59daf30455d55044c4c4ef62d65e7c3005"
+      "sha256": "d7e09cb31e8e694777fa05b629073e59daf30455d55044c4c4ef62d65e7c3005",
+      "width": 320,
+      "height": 440
     },
     {
       "index": 1,
@@ -51,7 +53,9 @@
         240,
         429
       ],
-      "sha256": "2e64a3566daa340dce56d4abfb3203a2fefb23ee7a8bc911819e977106fbc4c0"
+      "sha256": "2e64a3566daa340dce56d4abfb3203a2fefb23ee7a8bc911819e977106fbc4c0",
+      "width": 320,
+      "height": 440
     },
     {
       "index": 2,
@@ -77,7 +81,9 @@
         239,
         428
       ],
-      "sha256": "ab1f2276d239239a897aa48c841354df3e2ceb853aab9e73a306834c9d2b6b7b"
+      "sha256": "ab1f2276d239239a897aa48c841354df3e2ceb853aab9e73a306834c9d2b6b7b",
+      "width": 320,
+      "height": 440
     },
     {
       "index": 3,
@@ -103,7 +109,9 @@
         240,
         429
       ],
-      "sha256": "0c06b048b725900b25cadfdec33e5d8b1d483b00b3b660156b21cbe241da2ca1"
+      "sha256": "0c06b048b725900b25cadfdec33e5d8b1d483b00b3b660156b21cbe241da2ca1",
+      "width": 320,
+      "height": 440
     },
     {
       "index": 4,
@@ -129,7 +137,9 @@
         240,
         429
       ],
-      "sha256": "cb5e122b7a8941b7a2f927b9cb73890381f44d23fe71b7a3e4a5bc2ed9ccf71b"
+      "sha256": "cb5e122b7a8941b7a2f927b9cb73890381f44d23fe71b7a3e4a5bc2ed9ccf71b",
+      "width": 320,
+      "height": 440
     },
     {
       "index": 5,
@@ -155,10 +165,807 @@
         239,
         429
       ],
-      "sha256": "efa6821efe0709f6d3ef9436c20215c932e04d118b75a225e66377ff8005d6ef"
+      "sha256": "efa6821efe0709f6d3ef9436c20215c932e04d118b75a225e66377ff8005d6ef",
+      "width": 320,
+      "height": 440
+    },
+    {
+      "index": 6,
+      "name": "pat_look_up",
+      "sourceCell": [
+        0,
+        0
+      ],
+      "sourceCellBox": [
+        0,
+        0,
+        314,
+        418
+      ],
+      "sourceBBox": [
+        86,
+        13,
+        255,
+        410
+      ],
+      "faceFeature": {
+        "bbox": [
+          125,
+          40,
+          106,
+          144
+        ],
+        "center": [
+          179.01470009187557,
+          122.72292951830948
+        ],
+        "area": 7619
+      },
+      "scale": 1.0196078431372548,
+      "offset": [
+        -13,
+        11
+      ],
+      "alignment": "foot_centroid",
+      "outputBBox": [
+        75,
+        24,
+        247,
+        429
+      ],
+      "sha256": "b2e93330e0205fdd2d7fffbd482f8384966da50d1756139ec6209d94f4927a83",
+      "kind": "pat_look_up",
+      "file": "frame_06.png",
+      "width": 320,
+      "height": 440
+    },
+    {
+      "index": 7,
+      "name": "pat_content_closed",
+      "sourceCell": [
+        0,
+        1
+      ],
+      "sourceCellBox": [
+        314,
+        0,
+        627,
+        418
+      ],
+      "sourceBBox": [
+        80,
+        10,
+        244,
+        410
+      ],
+      "faceFeature": {
+        "bbox": [
+          118,
+          50,
+          102,
+          125
+        ],
+        "center": [
+          169.23838413731875,
+          129.3563184374075
+        ],
+        "area": 6758
+      },
+      "scale": 1.0196078431372548,
+      "offset": [
+        -11,
+        11
+      ],
+      "alignment": "foot_centroid",
+      "outputBBox": [
+        71,
+        22,
+        238,
+        429
+      ],
+      "sha256": "40e54fb991cd11b90cc13be07898cbc0ac97d3d043b0b6ddcbd2e20a3bb6f4a1",
+      "kind": "pat_content_closed",
+      "file": "frame_07.png",
+      "width": 320,
+      "height": 440
+    },
+    {
+      "index": 8,
+      "name": "pat_blush_lean",
+      "sourceCell": [
+        0,
+        2
+      ],
+      "sourceCellBox": [
+        627,
+        0,
+        940,
+        418
+      ],
+      "sourceBBox": [
+        61,
+        15,
+        234,
+        410
+      ],
+      "faceFeature": {
+        "bbox": [
+          111,
+          59,
+          103,
+          186
+        ],
+        "center": [
+          157.87987012987014,
+          146.63708513708514
+        ],
+        "area": 8316
+      },
+      "scale": 1.0196078431372548,
+      "offset": [
+        -5,
+        11
+      ],
+      "alignment": "foot_centroid",
+      "outputBBox": [
+        57,
+        27,
+        233,
+        428
+      ],
+      "sha256": "f5641bffdb7f65c015aeb60322fe812cd46deaf00e97b780ef21ed45ead19c46",
+      "kind": "pat_blush_lean",
+      "file": "frame_08.png",
+      "width": 320,
+      "height": 440
+    },
+    {
+      "index": 9,
+      "name": "pat_settle",
+      "sourceCell": [
+        0,
+        3
+      ],
+      "sourceCellBox": [
+        940,
+        0,
+        1254,
+        418
+      ],
+      "sourceBBox": [
+        67,
+        9,
+        234,
+        410
+      ],
+      "faceFeature": {
+        "bbox": [
+          103,
+          50,
+          103,
+          126
+        ],
+        "center": [
+          155.49916451465896,
+          130.1566155248367
+        ],
+        "area": 6583
+      },
+      "scale": 1.0196078431372548,
+      "offset": [
+        4,
+        11
+      ],
+      "alignment": "foot_centroid",
+      "outputBBox": [
+        72,
+        20,
+        242,
+        429
+      ],
+      "sha256": "76e73d73912898a3e5fcd1ef22b169b3ae1c7794425e0c2e45be02b6f8d20514",
+      "kind": "pat_settle",
+      "file": "frame_09.png",
+      "width": 320,
+      "height": 440
+    },
+    {
+      "index": 10,
+      "name": "tease_startled",
+      "sourceCell": [
+        1,
+        0
+      ],
+      "sourceCellBox": [
+        0,
+        418,
+        314,
+        836
+      ],
+      "sourceBBox": [
+        57,
+        10,
+        257,
+        408
+      ],
+      "faceFeature": {
+        "bbox": [
+          133,
+          46,
+          101,
+          130
+        ],
+        "center": [
+          183.8384962406015,
+          122.48601503759399
+        ],
+        "area": 6650
+      },
+      "scale": 1.0196078431372548,
+      "offset": [
+        -11,
+        13
+      ],
+      "alignment": "foot_centroid",
+      "outputBBox": [
+        47,
+        24,
+        250,
+        429
+      ],
+      "sha256": "4b813476a1c41cf9234fcb9947fcb9b0e485a061c2077919e50df81304c39eb6",
+      "kind": "tease_startled",
+      "file": "frame_10.png",
+      "width": 320,
+      "height": 440
+    },
+    {
+      "index": 11,
+      "name": "lift_tuck_a",
+      "sourceCell": [
+        1,
+        1
+      ],
+      "sourceCellBox": [
+        314,
+        418,
+        627,
+        836
+      ],
+      "sourceBBox": [
+        78,
+        9,
+        249,
+        352
+      ],
+      "faceFeature": {
+        "bbox": [
+          122,
+          45,
+          100,
+          120
+        ],
+        "center": [
+          171.8835186080232,
+          120.59755115192524
+        ],
+        "area": 6207
+      },
+      "scale": 1.0196078431372548,
+      "offset": [
+        -14,
+        19
+      ],
+      "alignment": "reference_face_center; feet suspended",
+      "outputBBox": [
+        66,
+        28,
+        239,
+        378
+      ],
+      "sha256": "47d67bee9155cf7e3928182e561a7748e8f748f57a8f2a52dbb245df8ded2432",
+      "kind": "lift_tuck_a",
+      "file": "frame_11.png",
+      "width": 320,
+      "height": 440
+    },
+    {
+      "index": 12,
+      "name": "lift_wriggle_b",
+      "sourceCell": [
+        1,
+        2
+      ],
+      "sourceCellBox": [
+        627,
+        418,
+        940,
+        836
+      ],
+      "sourceBBox": [
+        66,
+        10,
+        245,
+        348
+      ],
+      "faceFeature": {
+        "bbox": [
+          115,
+          46,
+          105,
+          129
+        ],
+        "center": [
+          167.1606233605925,
+          123.30612559790156
+        ],
+        "area": 6481
+      },
+      "scale": 1.0196078431372548,
+      "offset": [
+        -10,
+        16
+      ],
+      "alignment": "reference_face_center; feet suspended",
+      "outputBBox": [
+        58,
+        27,
+        239,
+        370
+      ],
+      "sha256": "d286a70c5c18e73e8df36cfa9b054c6cff9bd060067d5e8418b9662b816e2c52",
+      "kind": "lift_wriggle_b",
+      "file": "frame_12.png",
+      "width": 320,
+      "height": 440
+    },
+    {
+      "index": 13,
+      "name": "landing_crouch",
+      "sourceCell": [
+        1,
+        3
+      ],
+      "sourceCellBox": [
+        940,
+        418,
+        1254,
+        836
+      ],
+      "sourceBBox": [
+        49,
+        64,
+        263,
+        403
+      ],
+      "faceFeature": {
+        "bbox": [
+          106,
+          132,
+          100,
+          110
+        ],
+        "center": [
+          158.0436656671664,
+          202.99081709145426
+        ],
+        "area": 5336
+      },
+      "scale": 1.0196078431372548,
+      "offset": [
+        8,
+        18
+      ],
+      "alignment": "foot_centroid",
+      "outputBBox": [
+        58,
+        84,
+        276,
+        429
+      ],
+      "sha256": "4767882c263e393f0693745b2eb69de0bb8027b2f69325bf4b3b5194d15a45e2",
+      "kind": "landing_crouch",
+      "file": "frame_13.png",
+      "width": 320,
+      "height": 440
+    },
+    {
+      "index": 14,
+      "name": "chase_reach",
+      "sourceCell": [
+        2,
+        0
+      ],
+      "sourceCellBox": [
+        0,
+        836,
+        314,
+        1254
+      ],
+      "sourceBBox": [
+        49,
+        15,
+        263,
+        402
+      ],
+      "faceFeature": {
+        "bbox": [
+          118,
+          46,
+          100,
+          141
+        ],
+        "center": [
+          167.44709649250473,
+          122.57196914568476
+        ],
+        "area": 6871
+      },
+      "scale": 1.0196078431372548,
+      "offset": [
+        -14,
+        19
+      ],
+      "alignment": "foot_centroid",
+      "outputBBox": [
+        36,
+        34,
+        254,
+        429
+      ],
+      "sha256": "dad24ca7bd1e48567fd01ab398aec42e9f0a89e4e03e293a10f3ee7370177773",
+      "kind": "chase_reach",
+      "file": "frame_14.png",
+      "width": 320,
+      "height": 440
+    },
+    {
+      "index": 15,
+      "name": "chase_catch",
+      "sourceCell": [
+        2,
+        1
+      ],
+      "sourceCellBox": [
+        314,
+        836,
+        627,
+        1254
+      ],
+      "sourceBBox": [
+        29,
+        12,
+        250,
+        397
+      ],
+      "faceFeature": {
+        "bbox": [
+          98,
+          45,
+          107,
+          124
+        ],
+        "center": [
+          146.748231313442,
+          120.48277453091356
+        ],
+        "area": 6502
+      },
+      "scale": 1.0196078431372548,
+      "offset": [
+        13,
+        24
+      ],
+      "alignment": "foot_centroid",
+      "outputBBox": [
+        42,
+        36,
+        268,
+        428
+      ],
+      "sha256": "44d2f7b61fc6a13d4b49e9fed2c15d9fa3479f09375c6bef333b3ec31f74cfec",
+      "kind": "chase_catch",
+      "file": "frame_15.png",
+      "width": 320,
+      "height": 440
+    },
+    {
+      "index": 16,
+      "name": "sulk_fold_arms",
+      "sourceCell": [
+        2,
+        2
+      ],
+      "sourceCellBox": [
+        627,
+        836,
+        940,
+        1254
+      ],
+      "sourceBBox": [
+        69,
+        8,
+        239,
+        403
+      ],
+      "faceFeature": {
+        "bbox": [
+          116,
+          52,
+          101,
+          120
+        ],
+        "center": [
+          167.4146176021706,
+          129.32236730540953
+        ],
+        "area": 5897
+      },
+      "scale": 1.0196078431372548,
+      "offset": [
+        -8,
+        18
+      ],
+      "alignment": "foot_centroid",
+      "outputBBox": [
+        63,
+        26,
+        235,
+        429
+      ],
+      "sha256": "554e6d70c71f0912d9bd9612fb1c61737e3e689f679da9c686d20273baf77438",
+      "kind": "sulk_fold_arms",
+      "file": "frame_16.png",
+      "width": 320,
+      "height": 440
+    },
+    {
+      "index": 17,
+      "name": "peek_make_up",
+      "sourceCell": [
+        2,
+        3
+      ],
+      "sourceCellBox": [
+        940,
+        836,
+        1254,
+        1254
+      ],
+      "sourceBBox": [
+        59,
+        11,
+        234,
+        403
+      ],
+      "faceFeature": {
+        "bbox": [
+          130,
+          47,
+          89,
+          123
+        ],
+        "center": [
+          175.04803728266714,
+          121.45958056999463
+        ],
+        "area": 5579
+      },
+      "scale": 1.0196078431372548,
+      "offset": [
+        -3,
+        18
+      ],
+      "alignment": "foot_centroid",
+      "outputBBox": [
+        57,
+        30,
+        235,
+        428
+      ],
+      "sha256": "50a8ce237e038f01f8a3d38c03d210c5be8865965d3ee2e7e51192f39b0a8b41",
+      "kind": "peek_make_up",
+      "file": "frame_17.png",
+      "width": 320,
+      "height": 440
+    },
+    {
+      "index": 18,
+      "kind": "dizzy_left",
+      "file": "frame_18.png",
+      "sourceSheet": "qipao-sheet-v32.png",
+      "sourceCell": 0,
+      "sourceBBox": [
+        147,
+        29,
+        404,
+        482
+      ],
+      "scale": 0.895197,
+      "sourceFoot": [
+        240.591,
+        481
+      ],
+      "virtualStandingFootY": 481,
+      "pasteOffset": [
+        -55,
+        -3
+      ],
+      "opaqueBBox": [
+        76,
+        23,
+        306,
+        428
+      ],
+      "sha256": "1dfd539f6b7e3f9163207f75fe2f638419859df33dae12d61e4329e60d0a07bc",
+      "width": 320,
+      "height": 440
+    },
+    {
+      "index": 19,
+      "kind": "dizzy_right",
+      "file": "frame_19.png",
+      "sourceSheet": "qipao-sheet-v32.png",
+      "sourceCell": 1,
+      "sourceBBox": [
+        117,
+        28,
+        377,
+        482
+      ],
+      "scale": 0.895197,
+      "sourceFoot": [
+        249.186,
+        481
+      ],
+      "virtualStandingFootY": 481,
+      "pasteOffset": [
+        -63,
+        -3
+      ],
+      "opaqueBBox": [
+        41,
+        22,
+        274,
+        428
+      ],
+      "sha256": "ae2a281acd9896ddc1fc22936ad585839d3c11881ee10851b2d2c46c79f3f64c",
+      "width": 320,
+      "height": 440
+    },
+    {
+      "index": 20,
+      "kind": "recover_balance",
+      "file": "frame_20.png",
+      "sourceSheet": "qipao-sheet-v32.png",
+      "sourceCell": 2,
+      "sourceBBox": [
+        149,
+        24,
+        337,
+        482
+      ],
+      "scale": 0.895197,
+      "sourceFoot": [
+        245.784,
+        481
+      ],
+      "virtualStandingFootY": 481,
+      "pasteOffset": [
+        -60,
+        -3
+      ],
+      "opaqueBBox": [
+        73,
+        19,
+        242,
+        428
+      ],
+      "sha256": "de789c74fa9061ecf3e0e81a4dc025fa972439012ac247415de96d6ed6c01a61",
+      "width": 320,
+      "height": 440
+    },
+    {
+      "index": 21,
+      "kind": "tidy_clothes",
+      "file": "frame_21.png",
+      "sourceSheet": "qipao-sheet-v32.png",
+      "sourceCell": 3,
+      "sourceBBox": [
+        167,
+        24,
+        353,
+        490
+      ],
+      "scale": 0.895197,
+      "sourceFoot": [
+        272.984,
+        489
+      ],
+      "virtualStandingFootY": 489,
+      "pasteOffset": [
+        -84,
+        -10
+      ],
+      "opaqueBBox": [
+        66,
+        11,
+        232,
+        428
+      ],
+      "sha256": "849a430affa9090d84804db9ba353c00c1a035978f31ff4c9d28b4d7b5644ce2",
+      "width": 320,
+      "height": 440
+    },
+    {
+      "index": 22,
+      "kind": "sleepy_yawn",
+      "file": "frame_22.png",
+      "sourceSheet": "qipao-sheet-v32.png",
+      "sourceCell": 4,
+      "sourceBBox": [
+        150,
+        22,
+        360,
+        490
+      ],
+      "scale": 0.895197,
+      "sourceFoot": [
+        260.07,
+        489
+      ],
+      "virtualStandingFootY": 489,
+      "pasteOffset": [
+        -73,
+        -10
+      ],
+      "opaqueBBox": [
+        61,
+        9,
+        249,
+        428
+      ],
+      "sha256": "e1f0ef77925d31d35bbb3e5ba742b4a35d4e50e5610b592b736adcdfee37fda4",
+      "width": 320,
+      "height": 440
+    },
+    {
+      "index": 23,
+      "kind": "dangling_feet",
+      "file": "frame_23.png",
+      "sourceSheet": "qipao-sheet-v32.png",
+      "sourceCell": 5,
+      "sourceBBox": [
+        139,
+        24,
+        385,
+        454
+      ],
+      "scale": 0.895197,
+      "sourceFoot": [
+        245.785,
+        453
+      ],
+      "virtualStandingFootY": 481.0,
+      "pasteOffset": [
+        -60,
+        -3
+      ],
+      "opaqueBBox": [
+        64,
+        19,
+        284,
+        403
+      ],
+      "sha256": "575dd1a787fa418d76eff6dca0fa28aa66175a3d3a1cd6e05b95cdfb7d772d9c",
+      "width": 320,
+      "height": 440
     }
   ],
-  "clips": {
+  "alignment": "320x440 RGBA; standing foot anchor [160,428]. Frames18-23 use uniform per-outfit scale; frame23 uses virtual standing baseline so bent feet float naturally.",
+  "limitations": "AI-drawn key poses; minor linework variation. Runtime supplements these drawings with small in-between motion. Legacy clip suggestions are retained only as historical metadata.",
+  "assetRevision": "3.2",
+  "legacyClipSuggestions": {
     "idle": {
       "frames": [
         0,
@@ -222,6 +1029,6 @@
       "loop": true
     }
   },
-  "alignment": "uniform scale per outfit; foot centroids aligned; no per-frame bounding-box scaling",
-  "limitations": "AI-drawn key frames; minor linework variation between frames; typing and drag use existing greeting/idle clips, not bespoke hand-typing or lifted-leg frames."
+  "runtimeClipSource": "PetAnimations.cs; generated clip snapshot in ../metadata.json",
+  "playbackAuthority": "PetAnimations.cs, not legacyClipSuggestions"
 }

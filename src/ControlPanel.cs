@@ -52,7 +52,7 @@ public sealed class ControlPanel : Window
         body.Children.Add(MakeWardrobe());
         body.Children.Add(new TextBlock
         {
-            Text = "轻戳逗她，摸头哄她。她会记得刚才怎么玩。\n右键打开设置，按住头部摸摸头。",
+            Text = "轻戳逗她，摸头哄她。按住可拖动。\n来回晃几下会晕，摸摸头让她缓过来。",
             FontSize = 12.5, Foreground = Muted, TextWrapping = TextWrapping.Wrap,
             LineHeight = 20, Margin = new Thickness(0, 3, 0, 13)
         });

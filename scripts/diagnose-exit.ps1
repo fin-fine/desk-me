@@ -135,11 +135,13 @@ if ($tracked.Count -gt 0) {
 } else {
     try {
         if (-not $ExecutablePath) {
-            $official=Join-Path $env:LOCALAPPDATA 'Programs\DeskMe\versions\v3.1.0\DeskMe.exe'
-            if (Test-Path -LiteralPath $official -PathType Leaf) { $ExecutablePath=$official }
+            $candidate=@($shortcutRecords | Where-Object { Test-Path -LiteralPath $_.TargetPath -PathType Leaf } | Select-Object -First 1)
+            if ($candidate.Count) { $ExecutablePath=$candidate[0].TargetPath }
             else {
-                $candidate=@($shortcutRecords | Where-Object { Test-Path -LiteralPath $_.TargetPath -PathType Leaf } | Select-Object -First 1)
-                if ($candidate.Count) { $ExecutablePath=$candidate[0].TargetPath }
+                foreach($version in @('v3.2.0','v3.1.0')) {
+                    $official=Join-Path $env:LOCALAPPDATA "Programs\DeskMe\versions\$version\DeskMe.exe"
+                    if(Test-Path -LiteralPath $official -PathType Leaf){$ExecutablePath=$official;break}
+                }
             }
         }
         if (-not $ExecutablePath) { throw '未找到 DeskMe.exe。请通过 -ExecutablePath 指定已安装程序。' }

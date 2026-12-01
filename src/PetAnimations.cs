@@ -3,10 +3,11 @@ using System.Collections.Generic;
 
 namespace DeskMe;
 
-/// <summary>Drawn frames, not transforms of a single illustration. Every clip has
-/// a defined end or an explicit loop; movement and scene timing live separately.</summary>
+/// <summary>Drawn pose sequences with supplemental in-between motion. Every clip
+/// has a defined end or explicit loop; gesture and recovery timing live separately.</summary>
 public static class PetAnimations
 {
+    public const int ExpectedFrameCount = 24;
     public sealed record Clip(int[] Frames,int FrameMs,int DurationMs,bool Loop=false);
     public static readonly IReadOnlyDictionary<string,Clip> Clips=new Dictionary<string,Clip>
     {
@@ -24,6 +25,18 @@ public static class PetAnimations
         ["peek"]=new([17,17,17,9,9,0],180,1080),
         ["drag"]=new([11,11,12,12],180,720,true),
         ["fall"]=new([13,13,9,9,0],160,800),
+        ["shake_warning"]=new([10,23,10,23],180,950),
+        ["dizzy_air"]=new([18,18,19,19],150,600,true),
+        ["dizzy"]=new([18,18,19,19,18,19],190,3000,true),
+        ["dangling"]=new([11,23,23,12,23,11],250,1800,true),
+        ["settle"]=new([13,20,20,0],120,480),
+        ["stumble"]=new([13,20,18,20,20,0],170,1050),
+        ["steady"]=new([19,20,20,20,0],180,1100),
+        ["tidy"]=new([21,21,21,9,0],200,1000),
+        ["stretch"]=new([13,14,15,20,20,0],210,1300),
+        ["yawn"]=new([1,22,22,22,2,0],266,1600),
+        ["doze"]=new([2,2,2,1,2],500,2400,true),
+        ["startle"]=new([10,10,20,9,0],200,1000),
         ["sulk"]=new([16],250,2600,true),
         ["reconcile"]=new([17,6,7,7,8,9,0],200,1400),
         ["sleep"]=new([1,2],250,7000),

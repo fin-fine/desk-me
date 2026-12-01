@@ -198,7 +198,7 @@ public static class NativeSelfTest
             var details = new List<object>();
             var hashes = new HashSet<string>(StringComparer.Ordinal);
             var sizes = new HashSet<string>(StringComparer.Ordinal);
-            bool valid = files.Length == 18 && files.Select(Path.GetFileName).SequenceEqual(Enumerable.Range(0,18).Select(i=>$"frame_{i:00}.png"));
+            bool valid = files.Length == PetAnimations.ExpectedFrameCount && files.Select(Path.GetFileName).SequenceEqual(Enumerable.Range(0,PetAnimations.ExpectedFrameCount).Select(i=>$"frame_{i:00}.png"));
             foreach (string file in files)
             {
                 byte[] bytes = File.ReadAllBytes(file);
@@ -212,9 +212,9 @@ public static class NativeSelfTest
                 valid &= png && width == 320 && height == 440 && (colorType == 6 || colorType == 4);
                 details.Add(new { File = Path.GetFileName(file), Width = width, Height = height, ColorType = colorType, Sha256 = hash });
             }
-            valid &= sizes.Count == 1 && hashes.Count == 18;
+            valid &= sizes.Count == 1 && hashes.Count == PetAnimations.ExpectedFrameCount;
             checks.Add(new("frames-" + outfit, valid ? "passed" : "failed",
-                "检查18个320×440透明通道PNG、帧号连续、18个不同文件；画面与帧间动作质量另由视觉检查确认。",
+                $"检查{PetAnimations.ExpectedFrameCount}个320×440透明通道PNG、帧号连续、文件各不相同；画面与帧间动作质量另由视觉检查确认。",
                 new { Count = files.Length, DistinctFileHashes = hashes.Count, DistinctCanvasSizes = sizes.Count, Frames = details }));
         }
         catch (Exception ex) { checks.Add(new("frames-" + outfit, "failed", ex.GetType().Name + ": " + ex.Message)); }

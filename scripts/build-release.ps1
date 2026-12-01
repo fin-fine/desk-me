@@ -1,6 +1,6 @@
 [CmdletBinding()]
 param(
-    [ValidatePattern('^v[0-9]+\.[0-9]+\.[0-9]+$')][string]$Version='v3.1.0',
+    [ValidatePattern('^v[0-9]+\.[0-9]+\.[0-9]+$')][string]$Version='v3.2.0',
     [string]$OutputRoot
 )
 $ErrorActionPreference='Stop'
@@ -13,6 +13,8 @@ New-Item -ItemType Directory -Path $OutputRoot -Force | Out-Null
 if(Test-Path -LiteralPath $publish){throw "Publish directory already exists. Choose a fresh OutputRoot: $publish"}
 & dotnet run --project (Join-Path $repoRoot 'tests/TeaseCheck/TeaseCheck.csproj') -c Release
 if($LASTEXITCODE -ne 0){throw 'Interaction tests failed.'}
+& dotnet run --project (Join-Path $repoRoot 'tests/DragCheck/DragCheck.csproj') -c Release
+if($LASTEXITCODE -ne 0){throw 'Drag recognition tests failed.'}
 & dotnet publish (Join-Path $repoRoot 'src/DeskMe.csproj') -c Release -r win-x64 --self-contained true -p:Version=$($Version.TrimStart('v')) -p:PublishTrimmed=false -p:DebugType=None -p:DebugSymbols=false -o $publish
 if($LASTEXITCODE -ne 0){throw 'Self-contained publish failed.'}
 Copy-Item -LiteralPath (Join-Path $repoRoot 'docs/PORTABLE_README.txt') -Destination (Join-Path $publish 'README.txt')

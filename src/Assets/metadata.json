@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "frameCountPerOutfit": 18,
-  "totalFrameCount": 72,
+  "frameCountPerOutfit": 24,
+  "totalFrameCount": 96,
   "canvas": {
     "width": 320,
     "height": 440,
@@ -11,10 +11,10 @@
     ]
   },
   "source": "image_gen; real separately drawn poses",
-  "playbackAuthority": "runtimeClipsPetAnimations; legacy clip suggestions are superseded",
+  "playbackAuthority": "PetAnimations.cs; runtimeClipsPetAnimations is a generated snapshot; legacy clip suggestions are superseded",
   "runtimeClipsPetAnimations": {
     "source": "PetAnimations.cs",
-    "sha256": "5a6523e10ce4d81982cf4833e4fdd80a0de5a93f2e782711a74e04ef37bc5e3d",
+    "sha256": "6bbb4e25150a1e66cefa198b92e6499f3d74172265212e55e8d1773e15634ebd",
     "clips": {
       "headpat": {
         "frames": [
@@ -201,6 +201,152 @@
         "durationMs": 800,
         "loop": false
       },
+      "shake_warning": {
+        "frames": [
+          10,
+          23,
+          10,
+          23
+        ],
+        "frameMs": 180,
+        "durationMs": 950,
+        "loop": false
+      },
+      "dizzy_air": {
+        "frames": [
+          18,
+          18,
+          19,
+          19
+        ],
+        "frameMs": 150,
+        "durationMs": 600,
+        "loop": true
+      },
+      "dizzy": {
+        "frames": [
+          18,
+          18,
+          19,
+          19,
+          18,
+          19
+        ],
+        "frameMs": 190,
+        "durationMs": 3000,
+        "loop": true
+      },
+      "dangling": {
+        "frames": [
+          11,
+          23,
+          23,
+          12,
+          23,
+          11
+        ],
+        "frameMs": 250,
+        "durationMs": 1800,
+        "loop": true
+      },
+      "settle": {
+        "frames": [
+          13,
+          20,
+          20,
+          0
+        ],
+        "frameMs": 120,
+        "durationMs": 480,
+        "loop": false
+      },
+      "stumble": {
+        "frames": [
+          13,
+          20,
+          18,
+          20,
+          20,
+          0
+        ],
+        "frameMs": 170,
+        "durationMs": 1050,
+        "loop": false
+      },
+      "steady": {
+        "frames": [
+          19,
+          20,
+          20,
+          20,
+          0
+        ],
+        "frameMs": 180,
+        "durationMs": 1100,
+        "loop": false
+      },
+      "tidy": {
+        "frames": [
+          21,
+          21,
+          21,
+          9,
+          0
+        ],
+        "frameMs": 200,
+        "durationMs": 1000,
+        "loop": false
+      },
+      "stretch": {
+        "frames": [
+          13,
+          14,
+          15,
+          20,
+          20,
+          0
+        ],
+        "frameMs": 210,
+        "durationMs": 1300,
+        "loop": false
+      },
+      "yawn": {
+        "frames": [
+          1,
+          22,
+          22,
+          22,
+          2,
+          0
+        ],
+        "frameMs": 266,
+        "durationMs": 1600,
+        "loop": false
+      },
+      "doze": {
+        "frames": [
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        "frameMs": 500,
+        "durationMs": 2400,
+        "loop": true
+      },
+      "startle": {
+        "frames": [
+          10,
+          10,
+          20,
+          9,
+          0
+        ],
+        "frameMs": 200,
+        "durationMs": 1000,
+        "loop": false
+      },
       "sulk": {
         "frames": [
           16
@@ -335,7 +481,7 @@
   },
   "outfits": {
     "daily": {
-      "frameCount": 18,
+      "frameCount": 24,
       "frames": [
         {
           "index": 0,
@@ -361,7 +507,9 @@
             238,
             428
           ],
-          "sha256": "8ec3fb1d890496cc8399fb6ee222728a1549eef038335433b12cb77cf521b075"
+          "sha256": "8ec3fb1d890496cc8399fb6ee222728a1549eef038335433b12cb77cf521b075",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 1,
@@ -387,7 +535,9 @@
             238,
             428
           ],
-          "sha256": "458828ecd245e83651ca777882d1a1e9e8d125677219c6ba58b21e35eb8e37c3"
+          "sha256": "458828ecd245e83651ca777882d1a1e9e8d125677219c6ba58b21e35eb8e37c3",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 2,
@@ -413,7 +563,9 @@
             238,
             428
           ],
-          "sha256": "44b75d2972d1efd5598b29577d0d94c9d24bdb9f049be244527b315c0d16f34c"
+          "sha256": "44b75d2972d1efd5598b29577d0d94c9d24bdb9f049be244527b315c0d16f34c",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 3,
@@ -439,7 +591,9 @@
             238,
             428
           ],
-          "sha256": "d3c5132ec7e2b6f181b7a361f23545a60bec7e0ee6bcb9fb78acebc3a5d7d5f1"
+          "sha256": "d3c5132ec7e2b6f181b7a361f23545a60bec7e0ee6bcb9fb78acebc3a5d7d5f1",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 4,
@@ -465,7 +619,9 @@
             237,
             428
           ],
-          "sha256": "7db529a6a5de9dc37be70ca12fd5e5fc5dccb6608cdb3e9a5caa802f8a145c07"
+          "sha256": "7db529a6a5de9dc37be70ca12fd5e5fc5dccb6608cdb3e9a5caa802f8a145c07",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 5,
@@ -491,7 +647,9 @@
             237,
             428
           ],
-          "sha256": "1020ef8252ab508a8e029312d00c0b6ae74146f37c6bc7669e4f68acef322817"
+          "sha256": "1020ef8252ab508a8e029312d00c0b6ae74146f37c6bc7669e4f68acef322817",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 6,
@@ -525,7 +683,9 @@
             237,
             429
           ],
-          "sha256": "d0bffbf65578717587d01b71869a31c020a7fcb4ea03f36c1682d02a41dc7030"
+          "sha256": "d0bffbf65578717587d01b71869a31c020a7fcb4ea03f36c1682d02a41dc7030",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 7,
@@ -559,7 +719,9 @@
             241,
             429
           ],
-          "sha256": "65fbc4b52eccfb27ed53d1f60500e227d1333e2bec7d57e623d1b39b37bd61db"
+          "sha256": "65fbc4b52eccfb27ed53d1f60500e227d1333e2bec7d57e623d1b39b37bd61db",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 8,
@@ -593,7 +755,9 @@
             239,
             429
           ],
-          "sha256": "fae0bcd41c641b020dabdcafc5321b43c8e96cbfbd3db9f12afcdba8c33d22bc"
+          "sha256": "fae0bcd41c641b020dabdcafc5321b43c8e96cbfbd3db9f12afcdba8c33d22bc",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 9,
@@ -627,7 +791,9 @@
             234,
             430
           ],
-          "sha256": "de0e2a0fb405f650688a0f9e80cd63aae4a2955655eb251f743bbb19df3ebe16"
+          "sha256": "de0e2a0fb405f650688a0f9e80cd63aae4a2955655eb251f743bbb19df3ebe16",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 10,
@@ -661,7 +827,9 @@
             242,
             428
           ],
-          "sha256": "6c461ddc650f5411d40669cc289d8a1b841489f6bc0c717f708b89cc7e15124d"
+          "sha256": "6c461ddc650f5411d40669cc289d8a1b841489f6bc0c717f708b89cc7e15124d",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 11,
@@ -695,7 +863,9 @@
             278,
             369
           ],
-          "sha256": "68e1d0216ab24b6cc3f37c2a5831ddfa9796ce475655958b7d4c50bf91087dd0"
+          "sha256": "68e1d0216ab24b6cc3f37c2a5831ddfa9796ce475655958b7d4c50bf91087dd0",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 12,
@@ -729,7 +899,9 @@
             285,
             373
           ],
-          "sha256": "2f1d77f2221adbeac249d2afe944413b26d1a9d2749d35751299ec870b5aead5"
+          "sha256": "2f1d77f2221adbeac249d2afe944413b26d1a9d2749d35751299ec870b5aead5",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 13,
@@ -763,7 +935,9 @@
             263,
             429
           ],
-          "sha256": "6c365767d8617fa9c00d92e894a38dbaf5c379798f9c78bdafa9e9585c652358"
+          "sha256": "6c365767d8617fa9c00d92e894a38dbaf5c379798f9c78bdafa9e9585c652358",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 14,
@@ -797,7 +971,9 @@
             269,
             429
           ],
-          "sha256": "48a9cd0230a04b66604de73b342fe456069fbda06d447a42c2993c774b6ddd32"
+          "sha256": "48a9cd0230a04b66604de73b342fe456069fbda06d447a42c2993c774b6ddd32",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 15,
@@ -831,7 +1007,9 @@
             306,
             429
           ],
-          "sha256": "a79f996aa4664295cd8bf902029ecdbbea4812cadbd2c1af76eae6fe65e890bd"
+          "sha256": "a79f996aa4664295cd8bf902029ecdbbea4812cadbd2c1af76eae6fe65e890bd",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 16,
@@ -865,7 +1043,9 @@
             239,
             430
           ],
-          "sha256": "f9949fc815ba35efb9ddd813f4ec602fcdbb4dd7adf0335c69221e864a99084f"
+          "sha256": "f9949fc815ba35efb9ddd813f4ec602fcdbb4dd7adf0335c69221e864a99084f",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 17,
@@ -899,11 +1079,205 @@
             247,
             429
           ],
-          "sha256": "7033d04c004042b49c4a1ccbdb373454dc52ebccc4fe7c30e1351f71329b52c5"
+          "sha256": "7033d04c004042b49c4a1ccbdb373454dc52ebccc4fe7c30e1351f71329b52c5",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 18,
+          "kind": "dizzy_left",
+          "file": "frame_18.png",
+          "sourceSheet": "daily-sheet-v32.png",
+          "sourceCell": 0,
+          "sourceBBox": [
+            122,
+            20,
+            398,
+            495
+          ],
+          "scale": 0.862869,
+          "sourceFoot": [
+            249.514,
+            494
+          ],
+          "virtualStandingFootY": 494,
+          "pasteOffset": [
+            -55,
+            2
+          ],
+          "opaqueBBox": [
+            50,
+            20,
+            289,
+            429
+          ],
+          "sha256": "5ab5990f962cd53401445cb909ab5ae937cec567725e675652881a9fc9918280",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 19,
+          "kind": "dizzy_right",
+          "file": "frame_19.png",
+          "sourceSheet": "daily-sheet-v32.png",
+          "sourceCell": 1,
+          "sourceBBox": [
+            122,
+            21,
+            392,
+            495
+          ],
+          "scale": 0.862869,
+          "sourceFoot": [
+            256.598,
+            494
+          ],
+          "virtualStandingFootY": 494,
+          "pasteOffset": [
+            -61,
+            2
+          ],
+          "opaqueBBox": [
+            44,
+            20,
+            277,
+            429
+          ],
+          "sha256": "e0cbb2d3ed9a2bec02fe80e87192cc17d8e7b370af4caec7503b485e95a77a19",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 20,
+          "kind": "recover_balance",
+          "file": "frame_20.png",
+          "sourceSheet": "daily-sheet-v32.png",
+          "sourceCell": 2,
+          "sourceBBox": [
+            158,
+            19,
+            379,
+            493
+          ],
+          "scale": 0.862869,
+          "sourceFoot": [
+            258.851,
+            492
+          ],
+          "virtualStandingFootY": 492,
+          "pasteOffset": [
+            -63,
+            3
+          ],
+          "opaqueBBox": [
+            74,
+            19,
+            264,
+            429
+          ],
+          "sha256": "0220467fde26cee4d3f76dcb8cbf5b8f1b8dd618a8a6068185ea8503d1c4fc64",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 21,
+          "kind": "tidy_clothes",
+          "file": "frame_21.png",
+          "sourceSheet": "daily-sheet-v32.png",
+          "sourceCell": 3,
+          "sourceBBox": [
+            165,
+            22,
+            356,
+            494
+          ],
+          "scale": 0.862869,
+          "sourceFoot": [
+            264.662,
+            493
+          ],
+          "virtualStandingFootY": 493,
+          "pasteOffset": [
+            -68,
+            3
+          ],
+          "opaqueBBox": [
+            75,
+            22,
+            240,
+            429
+          ],
+          "sha256": "e66baa503c74c2f800352be024a1fcf6af1f276723a8dc70ecc264902d76b33d",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 22,
+          "kind": "sleepy_yawn",
+          "file": "frame_22.png",
+          "sourceSheet": "daily-sheet-v32.png",
+          "sourceCell": 4,
+          "sourceBBox": [
+            156,
+            18,
+            365,
+            493
+          ],
+          "scale": 0.862869,
+          "sourceFoot": [
+            258.222,
+            492
+          ],
+          "virtualStandingFootY": 492,
+          "pasteOffset": [
+            -63,
+            3
+          ],
+          "opaqueBBox": [
+            72,
+            19,
+            252,
+            428
+          ],
+          "sha256": "c9d3a16355874e277f19d3d19e4e4fe94b0d3dd6608408d0e2d76d919eee249d",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 23,
+          "kind": "dangling_feet",
+          "file": "frame_23.png",
+          "sourceSheet": "daily-sheet-v32.png",
+          "sourceCell": 5,
+          "sourceBBox": [
+            150,
+            20,
+            380,
+            462
+          ],
+          "scale": 0.862869,
+          "sourceFoot": [
+            267.227,
+            461
+          ],
+          "virtualStandingFootY": 493.0,
+          "pasteOffset": [
+            -71,
+            3
+          ],
+          "opaqueBBox": [
+            58,
+            20,
+            257,
+            402
+          ],
+          "sha256": "5403def2ac59145df1e35af2eaa7f959cea941920075febbfe0d09baa990b82e",
+          "width": 320,
+          "height": 440
         }
       ],
-      "alignment": "uniform scale per outfit; foot centroids aligned; no per-frame bounding-box scaling",
-      "limitations": "AI-drawn keyframes may have minor line variation; independently drawn pat/startle/held/land/chase/sulk/peek poses are included. No dedicated typing or full walk cycle.",
+      "alignment": "320x440 RGBA; standing foot anchor [160,428]. Frames18-23 use uniform per-outfit scale; frame23 uses virtual standing baseline so bent feet float naturally.",
+      "limitations": "AI-drawn key poses; minor linework variation. Runtime supplements these drawings with small in-between motion. Legacy clip suggestions are retained only as historical metadata.",
       "legacyClipSuggestions": {
         "idle": {
           "frames": [
@@ -1058,10 +1432,11 @@
           "loop": false
         }
       },
-      "runtimeClipSource": "runtimeClipsPetAnimations"
+      "runtimeClipSource": "PetAnimations.cs",
+      "assetRevision": "3.2"
     },
     "dog": {
-      "frameCount": 18,
+      "frameCount": 24,
       "frames": [
         {
           "index": 0,
@@ -1087,7 +1462,9 @@
             267,
             428
           ],
-          "sha256": "f914122c324df930f8c795c726ee9b4fe7eca1c29b679ada1b53db68d2765aab"
+          "sha256": "f914122c324df930f8c795c726ee9b4fe7eca1c29b679ada1b53db68d2765aab",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 1,
@@ -1113,7 +1490,9 @@
             267,
             428
           ],
-          "sha256": "787e6a30ebcf2d174b07d779d161cca73ecf71ae04338ce60137da95f5fcfd70"
+          "sha256": "787e6a30ebcf2d174b07d779d161cca73ecf71ae04338ce60137da95f5fcfd70",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 2,
@@ -1139,7 +1518,9 @@
             267,
             428
           ],
-          "sha256": "9aea46e08f7979ace83e7c55f44afad8303b284e9635a0efd155f8d858954ae2"
+          "sha256": "9aea46e08f7979ace83e7c55f44afad8303b284e9635a0efd155f8d858954ae2",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 3,
@@ -1165,7 +1546,9 @@
             265,
             428
           ],
-          "sha256": "9f684bb889139aed379bb30b4d1cf2c464214c6c35346a90801c467baecd7add"
+          "sha256": "9f684bb889139aed379bb30b4d1cf2c464214c6c35346a90801c467baecd7add",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 4,
@@ -1191,7 +1574,9 @@
             267,
             428
           ],
-          "sha256": "d361bfd3a2cc31aa6e2696787705275c0cbae3c7e306fd5266e0fe61b505e254"
+          "sha256": "d361bfd3a2cc31aa6e2696787705275c0cbae3c7e306fd5266e0fe61b505e254",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 5,
@@ -1217,7 +1602,9 @@
             259,
             428
           ],
-          "sha256": "4c47aab402852c0ec6d01b07cbfd84f5c6c00bf6c4fd68b1e8e0d969f818c3aa"
+          "sha256": "4c47aab402852c0ec6d01b07cbfd84f5c6c00bf6c4fd68b1e8e0d969f818c3aa",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 6,
@@ -1251,7 +1638,9 @@
             252,
             429
           ],
-          "sha256": "af3dd7ce6bb45c3ec7459aeb3065dbb004253602c7c43bf82b07f9cb9662d93d"
+          "sha256": "af3dd7ce6bb45c3ec7459aeb3065dbb004253602c7c43bf82b07f9cb9662d93d",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 7,
@@ -1285,7 +1674,9 @@
             254,
             429
           ],
-          "sha256": "e594d3877416f120e7617830a14cfa0c71685ca315760b3fa1264a082035e486"
+          "sha256": "e594d3877416f120e7617830a14cfa0c71685ca315760b3fa1264a082035e486",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 8,
@@ -1319,7 +1710,9 @@
             249,
             429
           ],
-          "sha256": "51b4b85db18e95df1cd1da8eb05171a0c54f4fd5439898106206fb253990f54d"
+          "sha256": "51b4b85db18e95df1cd1da8eb05171a0c54f4fd5439898106206fb253990f54d",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 9,
@@ -1353,7 +1746,9 @@
             261,
             429
           ],
-          "sha256": "da23d98002ceb0251ec1237ebb65b68b79c10bd548f481d394154e0bdd08e898"
+          "sha256": "da23d98002ceb0251ec1237ebb65b68b79c10bd548f481d394154e0bdd08e898",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 10,
@@ -1387,7 +1782,9 @@
             275,
             430
           ],
-          "sha256": "ffa43c7058c043882f13d0f52d350ee0d7ac28d8131a3e949176ce9eb41f181f"
+          "sha256": "ffa43c7058c043882f13d0f52d350ee0d7ac28d8131a3e949176ce9eb41f181f",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 11,
@@ -1421,7 +1818,9 @@
             280,
             372
           ],
-          "sha256": "7e94ca4cdd37399683cc2346c36dfe7b1c40039d1f3671091c5316aa47cfc975"
+          "sha256": "7e94ca4cdd37399683cc2346c36dfe7b1c40039d1f3671091c5316aa47cfc975",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 12,
@@ -1455,7 +1854,9 @@
             286,
             380
           ],
-          "sha256": "e0705362aefc2833e2e3bc01e0c7470a11f75dd8873cd9710fbd8bab4112f35d"
+          "sha256": "e0705362aefc2833e2e3bc01e0c7470a11f75dd8873cd9710fbd8bab4112f35d",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 13,
@@ -1489,7 +1890,9 @@
             272,
             429
           ],
-          "sha256": "d3937dec6a67cc4cad2e226a8b4de548eb43b135d5015d92146689ffcc62186e"
+          "sha256": "d3937dec6a67cc4cad2e226a8b4de548eb43b135d5015d92146689ffcc62186e",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 14,
@@ -1523,7 +1926,9 @@
             272,
             429
           ],
-          "sha256": "346427f2e9fc79c74233d1dcfc7569e2d02683cc5b6ade341dd3fd8009a591ee"
+          "sha256": "346427f2e9fc79c74233d1dcfc7569e2d02683cc5b6ade341dd3fd8009a591ee",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 15,
@@ -1557,7 +1962,9 @@
             293,
             429
           ],
-          "sha256": "531cd341b9499581b18f37a09a025eef2e34c9b074805dd2999653f974b7c844"
+          "sha256": "531cd341b9499581b18f37a09a025eef2e34c9b074805dd2999653f974b7c844",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 16,
@@ -1591,7 +1998,9 @@
             269,
             429
           ],
-          "sha256": "705e68e17127c25aff1c15c6751d5e4c94e2f6f2cc965c5b34c591eea6aef0ac"
+          "sha256": "705e68e17127c25aff1c15c6751d5e4c94e2f6f2cc965c5b34c591eea6aef0ac",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 17,
@@ -1625,11 +2034,205 @@
             256,
             430
           ],
-          "sha256": "83d9d78cd3d7f0b3156e5fa3fea848594c6182ed0ac2c4ebf4f8950eed0c0f12"
+          "sha256": "83d9d78cd3d7f0b3156e5fa3fea848594c6182ed0ac2c4ebf4f8950eed0c0f12",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 18,
+          "kind": "dizzy_left",
+          "file": "frame_18.png",
+          "sourceSheet": "dog-sheet-v32.png",
+          "sourceCell": 0,
+          "sourceBBox": [
+            112,
+            24,
+            414,
+            486
+          ],
+          "scale": 0.877944,
+          "sourceFoot": [
+            254.213,
+            485
+          ],
+          "virtualStandingFootY": 485,
+          "pasteOffset": [
+            -63,
+            2
+          ],
+          "opaqueBBox": [
+            35,
+            23,
+            301,
+            430
+          ],
+          "sha256": "d10f0d72b165fec2f8a042ba524692acd71a7e71f4e5eea9b8450a7507e8642a",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 19,
+          "kind": "dizzy_right",
+          "file": "frame_19.png",
+          "sourceSheet": "dog-sheet-v32.png",
+          "sourceCell": 1,
+          "sourceBBox": [
+            96,
+            25,
+            414,
+            486
+          ],
+          "scale": 0.877944,
+          "sourceFoot": [
+            255.806,
+            485
+          ],
+          "virtualStandingFootY": 485,
+          "pasteOffset": [
+            -65,
+            2
+          ],
+          "opaqueBBox": [
+            19,
+            24,
+            299,
+            429
+          ],
+          "sha256": "057f4aa1b48a39263eab5d7f48fa13dde25a752cddb63847781ea632015236b6",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 20,
+          "kind": "recover_balance",
+          "file": "frame_20.png",
+          "sourceSheet": "dog-sheet-v32.png",
+          "sourceCell": 2,
+          "sourceBBox": [
+            132,
+            20,
+            372,
+            487
+          ],
+          "scale": 0.877944,
+          "sourceFoot": [
+            245.783,
+            486
+          ],
+          "virtualStandingFootY": 486,
+          "pasteOffset": [
+            -56,
+            1
+          ],
+          "opaqueBBox": [
+            60,
+            19,
+            271,
+            429
+          ],
+          "sha256": "b4d399749edb762ad691b69296105c8b35ead28c7a45b340c0a32bccf8a9af76",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 21,
+          "kind": "tidy_clothes",
+          "file": "frame_21.png",
+          "sourceSheet": "dog-sheet-v32.png",
+          "sourceCell": 3,
+          "sourceBBox": [
+            144,
+            22,
+            382,
+            490
+          ],
+          "scale": 0.877944,
+          "sourceFoot": [
+            263.773,
+            489
+          ],
+          "virtualStandingFootY": 489,
+          "pasteOffset": [
+            -72,
+            -1
+          ],
+          "opaqueBBox": [
+            54,
+            18,
+            264,
+            430
+          ],
+          "sha256": "547b14930576f77a46529648055e9be7873a9060f2439df0c4faaa2a2c799211",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 22,
+          "kind": "sleepy_yawn",
+          "file": "frame_22.png",
+          "sourceSheet": "dog-sheet-v32.png",
+          "sourceCell": 4,
+          "sourceBBox": [
+            129,
+            19,
+            377,
+            490
+          ],
+          "scale": 0.877944,
+          "sourceFoot": [
+            256.992,
+            489
+          ],
+          "virtualStandingFootY": 489,
+          "pasteOffset": [
+            -66,
+            -1
+          ],
+          "opaqueBBox": [
+            47,
+            16,
+            265,
+            430
+          ],
+          "sha256": "da82ac55a866cf50c341c8a3232a04897872e5f172431ed83a274dd3de3ccb74",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 23,
+          "kind": "dangling_feet",
+          "file": "frame_23.png",
+          "sourceSheet": "dog-sheet-v32.png",
+          "sourceCell": 5,
+          "sourceBBox": [
+            123,
+            23,
+            394,
+            437
+          ],
+          "scale": 0.877944,
+          "sourceFoot": [
+            223.982,
+            436
+          ],
+          "virtualStandingFootY": 486.0,
+          "pasteOffset": [
+            -37,
+            1
+          ],
+          "opaqueBBox": [
+            71,
+            21,
+            309,
+            385
+          ],
+          "sha256": "71130b164c0ec35687fb81962cda974346205d4a2ff63541adfbd6b75363be4e",
+          "width": 320,
+          "height": 440
         }
       ],
-      "alignment": "uniform scale per outfit; foot centroids aligned; no per-frame bounding-box scaling",
-      "limitations": "AI-drawn keyframes may have minor line variation; independently drawn pat/startle/held/land/chase/sulk/peek poses are included. No dedicated typing or full walk cycle.",
+      "alignment": "320x440 RGBA; standing foot anchor [160,428]. Frames18-23 use uniform per-outfit scale; frame23 uses virtual standing baseline so bent feet float naturally.",
+      "limitations": "AI-drawn key poses; minor linework variation. Runtime supplements these drawings with small in-between motion. Legacy clip suggestions are retained only as historical metadata.",
       "legacyClipSuggestions": {
         "idle": {
           "frames": [
@@ -1784,10 +2387,11 @@
           "loop": false
         }
       },
-      "runtimeClipSource": "runtimeClipsPetAnimations"
+      "runtimeClipSource": "PetAnimations.cs",
+      "assetRevision": "3.2"
     },
     "ancient": {
-      "frameCount": 18,
+      "frameCount": 24,
       "frames": [
         {
           "index": 0,
@@ -1813,7 +2417,9 @@
             246,
             429
           ],
-          "sha256": "48bf80e6b1c42473728d2c348a5116513b9c50848f57d33d94456596d374f52a"
+          "sha256": "48bf80e6b1c42473728d2c348a5116513b9c50848f57d33d94456596d374f52a",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 1,
@@ -1839,7 +2445,9 @@
             246,
             429
           ],
-          "sha256": "a7cb0cf55be46709fec76074c27403a5e1dcb3dd0498570e9e45efe1624dd01a"
+          "sha256": "a7cb0cf55be46709fec76074c27403a5e1dcb3dd0498570e9e45efe1624dd01a",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 2,
@@ -1865,7 +2473,9 @@
             247,
             429
           ],
-          "sha256": "810e8903c1ff7aad1f76a752b7eb9c07b41e84d68facd947ef244eec199dd2ad"
+          "sha256": "810e8903c1ff7aad1f76a752b7eb9c07b41e84d68facd947ef244eec199dd2ad",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 3,
@@ -1891,7 +2501,9 @@
             246,
             429
           ],
-          "sha256": "8eb26ea6b39599e6bb05535add4499fb0e66cda1e27fe0c517680fe0b455a530"
+          "sha256": "8eb26ea6b39599e6bb05535add4499fb0e66cda1e27fe0c517680fe0b455a530",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 4,
@@ -1917,7 +2529,9 @@
             246,
             429
           ],
-          "sha256": "fe2b384304d7208396b34d7422e3738f7d7c4330dd6d695a369c9c86fcbb9e3c"
+          "sha256": "fe2b384304d7208396b34d7422e3738f7d7c4330dd6d695a369c9c86fcbb9e3c",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 5,
@@ -1943,7 +2557,9 @@
             247,
             429
           ],
-          "sha256": "7e0460dafbd08e6e96ddf3035127a33338c27ad66a16438db767bd3dcd37e160"
+          "sha256": "7e0460dafbd08e6e96ddf3035127a33338c27ad66a16438db767bd3dcd37e160",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 6,
@@ -1991,7 +2607,9 @@
           ],
           "sha256": "892fb873096b771ca109da2302809c1015b2b013b33c48095f1b02cdf95d0191",
           "kind": "pat_look_up",
-          "file": "frame_06.png"
+          "file": "frame_06.png",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 7,
@@ -2039,7 +2657,9 @@
           ],
           "sha256": "9c14cd2285b5d19bce1df0eb1ae208d7af28b388817b6fd26baafe49af22cf22",
           "kind": "pat_content_closed",
-          "file": "frame_07.png"
+          "file": "frame_07.png",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 8,
@@ -2087,7 +2707,9 @@
           ],
           "sha256": "cac9ae6f686e1017cc723e3e43439a1f2c323a456d98e653e7f49a0bd3da615e",
           "kind": "pat_blush_lean",
-          "file": "frame_08.png"
+          "file": "frame_08.png",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 9,
@@ -2135,7 +2757,9 @@
           ],
           "sha256": "16e41efd11f944bddb0c8c41885b733767d67d0dc87e794d570c6fd133b2abe1",
           "kind": "pat_settle",
-          "file": "frame_09.png"
+          "file": "frame_09.png",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 10,
@@ -2183,7 +2807,9 @@
           ],
           "sha256": "bfaacb1cbb974fe85d81a495dea33ee5d9acda8bcd5214fdcd091486148a1bbd",
           "kind": "tease_startled",
-          "file": "frame_10.png"
+          "file": "frame_10.png",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 11,
@@ -2231,7 +2857,9 @@
           ],
           "sha256": "49f760abb95a034b9159718252c7104bd363d532f6be21d5abfbc371bdfa8c8b",
           "kind": "lift_tuck_a",
-          "file": "frame_11.png"
+          "file": "frame_11.png",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 12,
@@ -2279,7 +2907,9 @@
           ],
           "sha256": "b84796aa76c69b7aa3877ecbc6d04b671ae854ef049af71d4c4b88fe53cc767b",
           "kind": "lift_wriggle_b",
-          "file": "frame_12.png"
+          "file": "frame_12.png",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 13,
@@ -2327,7 +2957,9 @@
           ],
           "sha256": "78417e433ebb530f35e290811fed236d5d0020ffc4047fd50028c0bfd4afc5db",
           "kind": "landing_crouch",
-          "file": "frame_13.png"
+          "file": "frame_13.png",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 14,
@@ -2375,7 +3007,9 @@
           ],
           "sha256": "e5d5541e36595894a7c60bc1f4aed9b420e3018539eb70d010ce6694208d353a",
           "kind": "chase_reach",
-          "file": "frame_14.png"
+          "file": "frame_14.png",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 15,
@@ -2423,7 +3057,9 @@
           ],
           "sha256": "b5a7f6c39a4a83b7ace29e8dcbf54da173d4a458a0b96c072f820066c7b9f35e",
           "kind": "chase_catch",
-          "file": "frame_15.png"
+          "file": "frame_15.png",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 16,
@@ -2471,7 +3107,9 @@
           ],
           "sha256": "1afac1c9bf6d23f219f3d8588fddb7a77ba153d00dabaf70b947a56573a4e979",
           "kind": "sulk_fold_arms",
-          "file": "frame_16.png"
+          "file": "frame_16.png",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 17,
@@ -2519,11 +3157,205 @@
           ],
           "sha256": "98b26ef1e8a0123e12a7db2ebbcc57f53a8159a8d1309ca5c0b74b46269c8acb",
           "kind": "peek_make_up",
-          "file": "frame_17.png"
+          "file": "frame_17.png",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 18,
+          "kind": "dizzy_left",
+          "file": "frame_18.png",
+          "sourceSheet": "ancient-sheet-v32.png",
+          "sourceCell": 0,
+          "sourceBBox": [
+            129,
+            20,
+            414,
+            481
+          ],
+          "scale": 0.873932,
+          "sourceFoot": [
+            257.126,
+            480
+          ],
+          "virtualStandingFootY": 480,
+          "pasteOffset": [
+            -65,
+            9
+          ],
+          "opaqueBBox": [
+            48,
+            26,
+            297,
+            429
+          ],
+          "sha256": "463091489a32c0aec7cb5377c98d6f211085de3d5eeff039090ead6103949b80",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 19,
+          "kind": "dizzy_right",
+          "file": "frame_19.png",
+          "sourceSheet": "ancient-sheet-v32.png",
+          "sourceCell": 1,
+          "sourceBBox": [
+            117,
+            18,
+            409,
+            478
+          ],
+          "scale": 0.873932,
+          "sourceFoot": [
+            240.192,
+            477
+          ],
+          "virtualStandingFootY": 477,
+          "pasteOffset": [
+            -50,
+            11
+          ],
+          "opaqueBBox": [
+            52,
+            27,
+            307,
+            428
+          ],
+          "sha256": "43591eb0683ca87a592f9ed4c97b414305f06e7b90924ab45f1631f89bcb9d66",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 20,
+          "kind": "recover_balance",
+          "file": "frame_20.png",
+          "sourceSheet": "ancient-sheet-v32.png",
+          "sourceCell": 2,
+          "sourceBBox": [
+            149,
+            14,
+            394,
+            482
+          ],
+          "scale": 0.873932,
+          "sourceFoot": [
+            256.719,
+            481
+          ],
+          "virtualStandingFootY": 481,
+          "pasteOffset": [
+            -64,
+            8
+          ],
+          "opaqueBBox": [
+            66,
+            20,
+            280,
+            428
+          ],
+          "sha256": "9b20f31a5d0e5ac3af668f3a15d6d1ca70a48232f523864483048273b83aaa9b",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 21,
+          "kind": "tidy_clothes",
+          "file": "frame_21.png",
+          "sourceSheet": "ancient-sheet-v32.png",
+          "sourceCell": 3,
+          "sourceBBox": [
+            150,
+            16,
+            377,
+            487
+          ],
+          "scale": 0.873932,
+          "sourceFoot": [
+            263.978,
+            486
+          ],
+          "virtualStandingFootY": 486,
+          "pasteOffset": [
+            -71,
+            3
+          ],
+          "opaqueBBox": [
+            60,
+            17,
+            258,
+            428
+          ],
+          "sha256": "24413ebee60b4fe02a00e09b82bdbae198f1020a0df4453169f3bbac7a61d18e",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 22,
+          "kind": "sleepy_yawn",
+          "file": "frame_22.png",
+          "sourceSheet": "ancient-sheet-v32.png",
+          "sourceCell": 4,
+          "sourceBBox": [
+            141,
+            14,
+            381,
+            487
+          ],
+          "scale": 0.873932,
+          "sourceFoot": [
+            245.634,
+            486
+          ],
+          "virtualStandingFootY": 486,
+          "pasteOffset": [
+            -55,
+            3
+          ],
+          "opaqueBBox": [
+            68,
+            15,
+            277,
+            428
+          ],
+          "sha256": "5c580c90e6ddcfcf5639cdbbbcedd183d8035b5bb2237092324c20fd78ec3cfc",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 23,
+          "kind": "dangling_feet",
+          "file": "frame_23.png",
+          "sourceSheet": "ancient-sheet-v32.png",
+          "sourceCell": 5,
+          "sourceBBox": [
+            129,
+            16,
+            397,
+            428
+          ],
+          "scale": 0.873932,
+          "sourceFoot": [
+            239.638,
+            427
+          ],
+          "virtualStandingFootY": 481.0,
+          "pasteOffset": [
+            -49,
+            8
+          ],
+          "opaqueBBox": [
+            63,
+            22,
+            297,
+            381
+          ],
+          "sha256": "1bd163b89082e092f5950e933dd742e42a94b9f5b45a7be86dba66cd78082165",
+          "width": 320,
+          "height": 440
         }
       ],
-      "alignment": "uniform scale per outfit; foot centroids aligned; no per-frame bounding-box scaling",
-      "limitations": "AI-drawn key frames; minor linework variation between frames; typing and drag use existing greeting/idle clips, not bespoke hand-typing or lifted-leg frames.",
+      "alignment": "320x440 RGBA; standing foot anchor [160,428]. Frames18-23 use uniform per-outfit scale; frame23 uses virtual standing baseline so bent feet float naturally.",
+      "limitations": "AI-drawn key poses; minor linework variation. Runtime supplements these drawings with small in-between motion. Legacy clip suggestions are retained only as historical metadata.",
       "legacyClipSuggestions": {
         "idle": {
           "frames": [
@@ -2588,10 +3420,11 @@
           "loop": true
         }
       },
-      "runtimeClipSource": "runtimeClipsPetAnimations"
+      "runtimeClipSource": "PetAnimations.cs",
+      "assetRevision": "3.2"
     },
     "qipao": {
-      "frameCount": 18,
+      "frameCount": 24,
       "frames": [
         {
           "index": 0,
@@ -2617,7 +3450,9 @@
             240,
             428
           ],
-          "sha256": "d7e09cb31e8e694777fa05b629073e59daf30455d55044c4c4ef62d65e7c3005"
+          "sha256": "d7e09cb31e8e694777fa05b629073e59daf30455d55044c4c4ef62d65e7c3005",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 1,
@@ -2643,7 +3478,9 @@
             240,
             429
           ],
-          "sha256": "2e64a3566daa340dce56d4abfb3203a2fefb23ee7a8bc911819e977106fbc4c0"
+          "sha256": "2e64a3566daa340dce56d4abfb3203a2fefb23ee7a8bc911819e977106fbc4c0",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 2,
@@ -2669,7 +3506,9 @@
             239,
             428
           ],
-          "sha256": "ab1f2276d239239a897aa48c841354df3e2ceb853aab9e73a306834c9d2b6b7b"
+          "sha256": "ab1f2276d239239a897aa48c841354df3e2ceb853aab9e73a306834c9d2b6b7b",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 3,
@@ -2695,7 +3534,9 @@
             240,
             429
           ],
-          "sha256": "0c06b048b725900b25cadfdec33e5d8b1d483b00b3b660156b21cbe241da2ca1"
+          "sha256": "0c06b048b725900b25cadfdec33e5d8b1d483b00b3b660156b21cbe241da2ca1",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 4,
@@ -2721,7 +3562,9 @@
             240,
             429
           ],
-          "sha256": "cb5e122b7a8941b7a2f927b9cb73890381f44d23fe71b7a3e4a5bc2ed9ccf71b"
+          "sha256": "cb5e122b7a8941b7a2f927b9cb73890381f44d23fe71b7a3e4a5bc2ed9ccf71b",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 5,
@@ -2747,7 +3590,9 @@
             239,
             429
           ],
-          "sha256": "efa6821efe0709f6d3ef9436c20215c932e04d118b75a225e66377ff8005d6ef"
+          "sha256": "efa6821efe0709f6d3ef9436c20215c932e04d118b75a225e66377ff8005d6ef",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 6,
@@ -2795,7 +3640,9 @@
           ],
           "sha256": "b2e93330e0205fdd2d7fffbd482f8384966da50d1756139ec6209d94f4927a83",
           "kind": "pat_look_up",
-          "file": "frame_06.png"
+          "file": "frame_06.png",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 7,
@@ -2843,7 +3690,9 @@
           ],
           "sha256": "40e54fb991cd11b90cc13be07898cbc0ac97d3d043b0b6ddcbd2e20a3bb6f4a1",
           "kind": "pat_content_closed",
-          "file": "frame_07.png"
+          "file": "frame_07.png",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 8,
@@ -2891,7 +3740,9 @@
           ],
           "sha256": "f5641bffdb7f65c015aeb60322fe812cd46deaf00e97b780ef21ed45ead19c46",
           "kind": "pat_blush_lean",
-          "file": "frame_08.png"
+          "file": "frame_08.png",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 9,
@@ -2939,7 +3790,9 @@
           ],
           "sha256": "76e73d73912898a3e5fcd1ef22b169b3ae1c7794425e0c2e45be02b6f8d20514",
           "kind": "pat_settle",
-          "file": "frame_09.png"
+          "file": "frame_09.png",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 10,
@@ -2987,7 +3840,9 @@
           ],
           "sha256": "4b813476a1c41cf9234fcb9947fcb9b0e485a061c2077919e50df81304c39eb6",
           "kind": "tease_startled",
-          "file": "frame_10.png"
+          "file": "frame_10.png",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 11,
@@ -3035,7 +3890,9 @@
           ],
           "sha256": "47d67bee9155cf7e3928182e561a7748e8f748f57a8f2a52dbb245df8ded2432",
           "kind": "lift_tuck_a",
-          "file": "frame_11.png"
+          "file": "frame_11.png",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 12,
@@ -3083,7 +3940,9 @@
           ],
           "sha256": "d286a70c5c18e73e8df36cfa9b054c6cff9bd060067d5e8418b9662b816e2c52",
           "kind": "lift_wriggle_b",
-          "file": "frame_12.png"
+          "file": "frame_12.png",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 13,
@@ -3131,7 +3990,9 @@
           ],
           "sha256": "4767882c263e393f0693745b2eb69de0bb8027b2f69325bf4b3b5194d15a45e2",
           "kind": "landing_crouch",
-          "file": "frame_13.png"
+          "file": "frame_13.png",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 14,
@@ -3179,7 +4040,9 @@
           ],
           "sha256": "dad24ca7bd1e48567fd01ab398aec42e9f0a89e4e03e293a10f3ee7370177773",
           "kind": "chase_reach",
-          "file": "frame_14.png"
+          "file": "frame_14.png",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 15,
@@ -3227,7 +4090,9 @@
           ],
           "sha256": "44d2f7b61fc6a13d4b49e9fed2c15d9fa3479f09375c6bef333b3ec31f74cfec",
           "kind": "chase_catch",
-          "file": "frame_15.png"
+          "file": "frame_15.png",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 16,
@@ -3275,7 +4140,9 @@
           ],
           "sha256": "554e6d70c71f0912d9bd9612fb1c61737e3e689f679da9c686d20273baf77438",
           "kind": "sulk_fold_arms",
-          "file": "frame_16.png"
+          "file": "frame_16.png",
+          "width": 320,
+          "height": 440
         },
         {
           "index": 17,
@@ -3323,11 +4190,205 @@
           ],
           "sha256": "50a8ce237e038f01f8a3d38c03d210c5be8865965d3ee2e7e51192f39b0a8b41",
           "kind": "peek_make_up",
-          "file": "frame_17.png"
+          "file": "frame_17.png",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 18,
+          "kind": "dizzy_left",
+          "file": "frame_18.png",
+          "sourceSheet": "qipao-sheet-v32.png",
+          "sourceCell": 0,
+          "sourceBBox": [
+            147,
+            29,
+            404,
+            482
+          ],
+          "scale": 0.895197,
+          "sourceFoot": [
+            240.591,
+            481
+          ],
+          "virtualStandingFootY": 481,
+          "pasteOffset": [
+            -55,
+            -3
+          ],
+          "opaqueBBox": [
+            76,
+            23,
+            306,
+            428
+          ],
+          "sha256": "1dfd539f6b7e3f9163207f75fe2f638419859df33dae12d61e4329e60d0a07bc",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 19,
+          "kind": "dizzy_right",
+          "file": "frame_19.png",
+          "sourceSheet": "qipao-sheet-v32.png",
+          "sourceCell": 1,
+          "sourceBBox": [
+            117,
+            28,
+            377,
+            482
+          ],
+          "scale": 0.895197,
+          "sourceFoot": [
+            249.186,
+            481
+          ],
+          "virtualStandingFootY": 481,
+          "pasteOffset": [
+            -63,
+            -3
+          ],
+          "opaqueBBox": [
+            41,
+            22,
+            274,
+            428
+          ],
+          "sha256": "ae2a281acd9896ddc1fc22936ad585839d3c11881ee10851b2d2c46c79f3f64c",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 20,
+          "kind": "recover_balance",
+          "file": "frame_20.png",
+          "sourceSheet": "qipao-sheet-v32.png",
+          "sourceCell": 2,
+          "sourceBBox": [
+            149,
+            24,
+            337,
+            482
+          ],
+          "scale": 0.895197,
+          "sourceFoot": [
+            245.784,
+            481
+          ],
+          "virtualStandingFootY": 481,
+          "pasteOffset": [
+            -60,
+            -3
+          ],
+          "opaqueBBox": [
+            73,
+            19,
+            242,
+            428
+          ],
+          "sha256": "de789c74fa9061ecf3e0e81a4dc025fa972439012ac247415de96d6ed6c01a61",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 21,
+          "kind": "tidy_clothes",
+          "file": "frame_21.png",
+          "sourceSheet": "qipao-sheet-v32.png",
+          "sourceCell": 3,
+          "sourceBBox": [
+            167,
+            24,
+            353,
+            490
+          ],
+          "scale": 0.895197,
+          "sourceFoot": [
+            272.984,
+            489
+          ],
+          "virtualStandingFootY": 489,
+          "pasteOffset": [
+            -84,
+            -10
+          ],
+          "opaqueBBox": [
+            66,
+            11,
+            232,
+            428
+          ],
+          "sha256": "849a430affa9090d84804db9ba353c00c1a035978f31ff4c9d28b4d7b5644ce2",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 22,
+          "kind": "sleepy_yawn",
+          "file": "frame_22.png",
+          "sourceSheet": "qipao-sheet-v32.png",
+          "sourceCell": 4,
+          "sourceBBox": [
+            150,
+            22,
+            360,
+            490
+          ],
+          "scale": 0.895197,
+          "sourceFoot": [
+            260.07,
+            489
+          ],
+          "virtualStandingFootY": 489,
+          "pasteOffset": [
+            -73,
+            -10
+          ],
+          "opaqueBBox": [
+            61,
+            9,
+            249,
+            428
+          ],
+          "sha256": "e1f0ef77925d31d35bbb3e5ba742b4a35d4e50e5610b592b736adcdfee37fda4",
+          "width": 320,
+          "height": 440
+        },
+        {
+          "index": 23,
+          "kind": "dangling_feet",
+          "file": "frame_23.png",
+          "sourceSheet": "qipao-sheet-v32.png",
+          "sourceCell": 5,
+          "sourceBBox": [
+            139,
+            24,
+            385,
+            454
+          ],
+          "scale": 0.895197,
+          "sourceFoot": [
+            245.785,
+            453
+          ],
+          "virtualStandingFootY": 481.0,
+          "pasteOffset": [
+            -60,
+            -3
+          ],
+          "opaqueBBox": [
+            64,
+            19,
+            284,
+            403
+          ],
+          "sha256": "575dd1a787fa418d76eff6dca0fa28aa66175a3d3a1cd6e05b95cdfb7d772d9c",
+          "width": 320,
+          "height": 440
         }
       ],
-      "alignment": "uniform scale per outfit; foot centroids aligned; no per-frame bounding-box scaling",
-      "limitations": "AI-drawn key frames; minor linework variation between frames; typing and drag use existing greeting/idle clips, not bespoke hand-typing or lifted-leg frames.",
+      "alignment": "320x440 RGBA; standing foot anchor [160,428]. Frames18-23 use uniform per-outfit scale; frame23 uses virtual standing baseline so bent feet float naturally.",
+      "limitations": "AI-drawn key poses; minor linework variation. Runtime supplements these drawings with small in-between motion. Legacy clip suggestions are retained only as historical metadata.",
       "legacyClipSuggestions": {
         "idle": {
           "frames": [
@@ -3392,8 +4453,10 @@
           "loop": true
         }
       },
-      "runtimeClipSource": "runtimeClipsPetAnimations"
+      "runtimeClipSource": "PetAnimations.cs",
+      "assetRevision": "3.2"
     }
   },
-  "interactionRevision": "v3 teasing-only; adaptive responses use the same existing 72 drawn frames"
+  "interactionRevision": "3.2: shake warning, dizzy carrying/landing, regain balance, tidy clothes, dangling, yawn/doze; 24 drawn frames per outfit.",
+  "assetRevision": "3.2"
 }

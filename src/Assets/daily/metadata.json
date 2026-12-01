@@ -1,5 +1,5 @@
 {
-  "frameCount": 18,
+  "frameCount": 24,
   "frames": [
     {
       "index": 0,
@@ -25,7 +25,9 @@
         238,
         428
       ],
-      "sha256": "8ec3fb1d890496cc8399fb6ee222728a1549eef038335433b12cb77cf521b075"
+      "sha256": "8ec3fb1d890496cc8399fb6ee222728a1549eef038335433b12cb77cf521b075",
+      "width": 320,
+      "height": 440
     },
     {
       "index": 1,
@@ -51,7 +53,9 @@
         238,
         428
       ],
-      "sha256": "458828ecd245e83651ca777882d1a1e9e8d125677219c6ba58b21e35eb8e37c3"
+      "sha256": "458828ecd245e83651ca777882d1a1e9e8d125677219c6ba58b21e35eb8e37c3",
+      "width": 320,
+      "height": 440
     },
     {
       "index": 2,
@@ -77,7 +81,9 @@
         238,
         428
       ],
-      "sha256": "44b75d2972d1efd5598b29577d0d94c9d24bdb9f049be244527b315c0d16f34c"
+      "sha256": "44b75d2972d1efd5598b29577d0d94c9d24bdb9f049be244527b315c0d16f34c",
+      "width": 320,
+      "height": 440
     },
     {
       "index": 3,
@@ -103,7 +109,9 @@
         238,
         428
       ],
-      "sha256": "d3c5132ec7e2b6f181b7a361f23545a60bec7e0ee6bcb9fb78acebc3a5d7d5f1"
+      "sha256": "d3c5132ec7e2b6f181b7a361f23545a60bec7e0ee6bcb9fb78acebc3a5d7d5f1",
+      "width": 320,
+      "height": 440
     },
     {
       "index": 4,
@@ -129,7 +137,9 @@
         237,
         428
       ],
-      "sha256": "7db529a6a5de9dc37be70ca12fd5e5fc5dccb6608cdb3e9a5caa802f8a145c07"
+      "sha256": "7db529a6a5de9dc37be70ca12fd5e5fc5dccb6608cdb3e9a5caa802f8a145c07",
+      "width": 320,
+      "height": 440
     },
     {
       "index": 5,
@@ -155,7 +165,9 @@
         237,
         428
       ],
-      "sha256": "1020ef8252ab508a8e029312d00c0b6ae74146f37c6bc7669e4f68acef322817"
+      "sha256": "1020ef8252ab508a8e029312d00c0b6ae74146f37c6bc7669e4f68acef322817",
+      "width": 320,
+      "height": 440
     },
     {
       "index": 6,
@@ -189,7 +201,9 @@
         237,
         429
       ],
-      "sha256": "d0bffbf65578717587d01b71869a31c020a7fcb4ea03f36c1682d02a41dc7030"
+      "sha256": "d0bffbf65578717587d01b71869a31c020a7fcb4ea03f36c1682d02a41dc7030",
+      "width": 320,
+      "height": 440
     },
     {
       "index": 7,
@@ -223,7 +237,9 @@
         241,
         429
       ],
-      "sha256": "65fbc4b52eccfb27ed53d1f60500e227d1333e2bec7d57e623d1b39b37bd61db"
+      "sha256": "65fbc4b52eccfb27ed53d1f60500e227d1333e2bec7d57e623d1b39b37bd61db",
+      "width": 320,
+      "height": 440
     },
     {
       "index": 8,
@@ -257,7 +273,9 @@
         239,
         429
       ],
-      "sha256": "fae0bcd41c641b020dabdcafc5321b43c8e96cbfbd3db9f12afcdba8c33d22bc"
+      "sha256": "fae0bcd41c641b020dabdcafc5321b43c8e96cbfbd3db9f12afcdba8c33d22bc",
+      "width": 320,
+      "height": 440
     },
     {
       "index": 9,
@@ -291,7 +309,9 @@
         234,
         430
       ],
-      "sha256": "de0e2a0fb405f650688a0f9e80cd63aae4a2955655eb251f743bbb19df3ebe16"
+      "sha256": "de0e2a0fb405f650688a0f9e80cd63aae4a2955655eb251f743bbb19df3ebe16",
+      "width": 320,
+      "height": 440
     },
     {
       "index": 10,
@@ -325,7 +345,9 @@
         242,
         428
       ],
-      "sha256": "6c461ddc650f5411d40669cc289d8a1b841489f6bc0c717f708b89cc7e15124d"
+      "sha256": "6c461ddc650f5411d40669cc289d8a1b841489f6bc0c717f708b89cc7e15124d",
+      "width": 320,
+      "height": 440
     },
     {
       "index": 11,
@@ -359,7 +381,9 @@
         278,
         369
       ],
-      "sha256": "68e1d0216ab24b6cc3f37c2a5831ddfa9796ce475655958b7d4c50bf91087dd0"
+      "sha256": "68e1d0216ab24b6cc3f37c2a5831ddfa9796ce475655958b7d4c50bf91087dd0",
+      "width": 320,
+      "height": 440
     },
     {
       "index": 12,
@@ -393,7 +417,9 @@
         285,
         373
       ],
-      "sha256": "2f1d77f2221adbeac249d2afe944413b26d1a9d2749d35751299ec870b5aead5"
+      "sha256": "2f1d77f2221adbeac249d2afe944413b26d1a9d2749d35751299ec870b5aead5",
+      "width": 320,
+      "height": 440
     },
     {
       "index": 13,
@@ -427,7 +453,9 @@
         263,
         429
       ],
-      "sha256": "6c365767d8617fa9c00d92e894a38dbaf5c379798f9c78bdafa9e9585c652358"
+      "sha256": "6c365767d8617fa9c00d92e894a38dbaf5c379798f9c78bdafa9e9585c652358",
+      "width": 320,
+      "height": 440
     },
     {
       "index": 14,
@@ -461,7 +489,9 @@
         269,
         429
       ],
-      "sha256": "48a9cd0230a04b66604de73b342fe456069fbda06d447a42c2993c774b6ddd32"
+      "sha256": "48a9cd0230a04b66604de73b342fe456069fbda06d447a42c2993c774b6ddd32",
+      "width": 320,
+      "height": 440
     },
     {
       "index": 15,
@@ -495,7 +525,9 @@
         306,
         429
       ],
-      "sha256": "a79f996aa4664295cd8bf902029ecdbbea4812cadbd2c1af76eae6fe65e890bd"
+      "sha256": "a79f996aa4664295cd8bf902029ecdbbea4812cadbd2c1af76eae6fe65e890bd",
+      "width": 320,
+      "height": 440
     },
     {
       "index": 16,
@@ -529,7 +561,9 @@
         239,
         430
       ],
-      "sha256": "f9949fc815ba35efb9ddd813f4ec602fcdbb4dd7adf0335c69221e864a99084f"
+      "sha256": "f9949fc815ba35efb9ddd813f4ec602fcdbb4dd7adf0335c69221e864a99084f",
+      "width": 320,
+      "height": 440
     },
     {
       "index": 17,
@@ -563,10 +597,207 @@
         247,
         429
       ],
-      "sha256": "7033d04c004042b49c4a1ccbdb373454dc52ebccc4fe7c30e1351f71329b52c5"
+      "sha256": "7033d04c004042b49c4a1ccbdb373454dc52ebccc4fe7c30e1351f71329b52c5",
+      "width": 320,
+      "height": 440
+    },
+    {
+      "index": 18,
+      "kind": "dizzy_left",
+      "file": "frame_18.png",
+      "sourceSheet": "daily-sheet-v32.png",
+      "sourceCell": 0,
+      "sourceBBox": [
+        122,
+        20,
+        398,
+        495
+      ],
+      "scale": 0.862869,
+      "sourceFoot": [
+        249.514,
+        494
+      ],
+      "virtualStandingFootY": 494,
+      "pasteOffset": [
+        -55,
+        2
+      ],
+      "opaqueBBox": [
+        50,
+        20,
+        289,
+        429
+      ],
+      "sha256": "5ab5990f962cd53401445cb909ab5ae937cec567725e675652881a9fc9918280",
+      "width": 320,
+      "height": 440
+    },
+    {
+      "index": 19,
+      "kind": "dizzy_right",
+      "file": "frame_19.png",
+      "sourceSheet": "daily-sheet-v32.png",
+      "sourceCell": 1,
+      "sourceBBox": [
+        122,
+        21,
+        392,
+        495
+      ],
+      "scale": 0.862869,
+      "sourceFoot": [
+        256.598,
+        494
+      ],
+      "virtualStandingFootY": 494,
+      "pasteOffset": [
+        -61,
+        2
+      ],
+      "opaqueBBox": [
+        44,
+        20,
+        277,
+        429
+      ],
+      "sha256": "e0cbb2d3ed9a2bec02fe80e87192cc17d8e7b370af4caec7503b485e95a77a19",
+      "width": 320,
+      "height": 440
+    },
+    {
+      "index": 20,
+      "kind": "recover_balance",
+      "file": "frame_20.png",
+      "sourceSheet": "daily-sheet-v32.png",
+      "sourceCell": 2,
+      "sourceBBox": [
+        158,
+        19,
+        379,
+        493
+      ],
+      "scale": 0.862869,
+      "sourceFoot": [
+        258.851,
+        492
+      ],
+      "virtualStandingFootY": 492,
+      "pasteOffset": [
+        -63,
+        3
+      ],
+      "opaqueBBox": [
+        74,
+        19,
+        264,
+        429
+      ],
+      "sha256": "0220467fde26cee4d3f76dcb8cbf5b8f1b8dd618a8a6068185ea8503d1c4fc64",
+      "width": 320,
+      "height": 440
+    },
+    {
+      "index": 21,
+      "kind": "tidy_clothes",
+      "file": "frame_21.png",
+      "sourceSheet": "daily-sheet-v32.png",
+      "sourceCell": 3,
+      "sourceBBox": [
+        165,
+        22,
+        356,
+        494
+      ],
+      "scale": 0.862869,
+      "sourceFoot": [
+        264.662,
+        493
+      ],
+      "virtualStandingFootY": 493,
+      "pasteOffset": [
+        -68,
+        3
+      ],
+      "opaqueBBox": [
+        75,
+        22,
+        240,
+        429
+      ],
+      "sha256": "e66baa503c74c2f800352be024a1fcf6af1f276723a8dc70ecc264902d76b33d",
+      "width": 320,
+      "height": 440
+    },
+    {
+      "index": 22,
+      "kind": "sleepy_yawn",
+      "file": "frame_22.png",
+      "sourceSheet": "daily-sheet-v32.png",
+      "sourceCell": 4,
+      "sourceBBox": [
+        156,
+        18,
+        365,
+        493
+      ],
+      "scale": 0.862869,
+      "sourceFoot": [
+        258.222,
+        492
+      ],
+      "virtualStandingFootY": 492,
+      "pasteOffset": [
+        -63,
+        3
+      ],
+      "opaqueBBox": [
+        72,
+        19,
+        252,
+        428
+      ],
+      "sha256": "c9d3a16355874e277f19d3d19e4e4fe94b0d3dd6608408d0e2d76d919eee249d",
+      "width": 320,
+      "height": 440
+    },
+    {
+      "index": 23,
+      "kind": "dangling_feet",
+      "file": "frame_23.png",
+      "sourceSheet": "daily-sheet-v32.png",
+      "sourceCell": 5,
+      "sourceBBox": [
+        150,
+        20,
+        380,
+        462
+      ],
+      "scale": 0.862869,
+      "sourceFoot": [
+        267.227,
+        461
+      ],
+      "virtualStandingFootY": 493.0,
+      "pasteOffset": [
+        -71,
+        3
+      ],
+      "opaqueBBox": [
+        58,
+        20,
+        257,
+        402
+      ],
+      "sha256": "5403def2ac59145df1e35af2eaa7f959cea941920075febbfe0d09baa990b82e",
+      "width": 320,
+      "height": 440
     }
   ],
-  "clips": {
+  "alignment": "320x440 RGBA; standing foot anchor [160,428]. Frames18-23 use uniform per-outfit scale; frame23 uses virtual standing baseline so bent feet float naturally.",
+  "limitations": "AI-drawn key poses; minor linework variation. Runtime supplements these drawings with small in-between motion. Legacy clip suggestions are retained only as historical metadata.",
+  "assetRevision": "3.2",
+  "legacyClipSuggestions": {
     "idle": {
       "frames": [
         0,
@@ -720,6 +951,6 @@
       "loop": false
     }
   },
-  "alignment": "uniform scale per outfit; foot centroids aligned; no per-frame bounding-box scaling",
-  "limitations": "AI-drawn keyframes may have minor line variation; independently drawn pat/startle/held/land/chase/sulk/peek poses are included. No dedicated typing or full walk cycle."
+  "runtimeClipSource": "PetAnimations.cs; generated clip snapshot in ../metadata.json",
+  "playbackAuthority": "PetAnimations.cs, not legacyClipSuggestions"
 }

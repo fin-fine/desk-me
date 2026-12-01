@@ -80,12 +80,13 @@ public sealed class TeaseBrain
 
     private TeaseResponse Respond(long now, string action, string text, string movement,
         int duration, string effect = "none", string? followupText = null,
-        int quietDelay = 1600, string nextMood = "calm")
+        int quietDelay = 1600, string nextMood = "calm", string followupAction = "peek",
+        int followupDuration = 850)
     {
         busyUntil = now + duration;
         pending = followupText is null ? null : new Pending(
             new TeaseFollowup(now + Math.Max(quietDelay, duration + 200),
-                "peek", followupText, "none", "none", 850), nextMood);
+                followupAction, followupText, "none", "none", followupDuration), nextMood);
         return new(action, text, effect, movement, duration, pending?.Step);
     }
 
@@ -125,13 +126,30 @@ public sealed class TeaseBrain
         var continuation = pending; pending = null;
         Mood = continuation.NextMood;
         busyUntil = now + continuation.Step.DurationMs;
+        // A doze is brief, not a new mode that needs a button to leave. A new
+        // touch replaces this continuation through Respond just like any other.
+        if (continuation.Step.Action == "doze")
+            pending = new Pending(new TeaseFollowup(busyUntil + 100, "peek",
+                Say("doze-finished", "嗯？刚刚眯了一下。", "好了，我醒着呢。", "我没睡多久吧？"),
+                "none", "none", 850), "affectionate");
         return new(continuation.Step.Action, continuation.Step.Text,
-            continuation.Step.Effect, continuation.Step.Movement, continuation.Step.DurationMs);
+            continuation.Step.Effect, continuation.Step.Movement, continuation.Step.DurationMs, pending?.Step);
     }
 
     private TeaseResponse? Poke(long now)
     {
         Touch(now);
+        if (Mood is "sleepy" or "dozing")
+        {
+            Mood = "playful"; lastGesture = "poke"; lastPatAction = "none";
+            lastRawPoke = lastAcceptedPoke = now;
+            rapidPokes.Clear(); gentlePats = 0; pokeTurn = 1;
+            // These are authored reactions, separate from the three original
+            // user-provided speech samples retained below.
+            return Respond(now, "startle", Say("wake-poke", "醒了醒了。", "嗯？干什么？", "我就眯一下。"),
+                "none", 1000, followupText: Say("wake-peek", "现在看着你呢。", "好了，继续。", "这下清醒了。"),
+                quietDelay: 1600, nextMood: "playful");
+        }
         if (IsPouting)
         {
             lastRawPoke = now;
@@ -213,11 +231,30 @@ public sealed class TeaseBrain
                 "nuzzle", 1550, "heart", Say("nuzzle-peek", "和好啦。", "我在这里陪你。", "好了，抬头看看你。"), 1800, "affectionate");
         }
 
+        if (Mood is "sleepy" or "dozing")
+        {
+            // A held headpat can arrive every 900 ms. Let this nuzzle finish
+            // instead of restarting it on each repeat; contact postpones sleep.
+            if (lastPatAction == "sleepy_nuzzle" && now < busyUntil)
+            { WaitForStillness(now, 1700); return null; }
+            Mood = "sleepy"; lastPatAction = "sleepy_nuzzle";
+            return Respond(now, "nuzzle", Say("sleepy-nuzzle", "嗯……再靠一下。", "轻一点，我眯会儿。", "别动，靠一下。"),
+                "nuzzle", 1450, "heart", Say("sleepy-doze", "……", "就一小会儿。"),
+                1800, "dozing", "doze", 2400);
+        }
+
         if (!continuing) gentlePats = 1;
         else if (gap >= 500) gentlePats++;
-        if (gentlePats >= 3)
+        if (gentlePats >= 5)
         {
-            Mood = "shy"; gentlePats = 0; lastPatAction = "shy";
+            Mood = "sleepy"; gentlePats = 0; lastPatAction = "yawn";
+            return Respond(now, "yawn", Say("pat-yawn", "怎么摸着摸着困了……", "嗯……有点困。", "我打个哈欠。"),
+                "none", 1600, followupText: Say("yawn-doze", "眯一下。", "就一小会儿。", "……"),
+                quietDelay: 2000, nextMood: "dozing", followupAction: "doze", followupDuration: 2400);
+        }
+        if (gentlePats == 3)
+        {
+            Mood = "shy"; lastPatAction = "shy";
             return Respond(now, "shy", Say("shy", "哎，脸先藏一下。", "摸这么久，先不看你啦。", "我把脸藏一小会儿。"),
                 "none", 1250, "heart", Say("shy-peek", "……还是看看你吧。", "从这里露一点点脸。", "藏好了，再偷偷看一眼。"), 1700, "affectionate");
         }
@@ -233,7 +270,7 @@ public sealed class TeaseBrain
 
     private TeaseResponse? HoverFast(long now)
     {
-        if (IsPouting || Mood is "softening" or "shy" || now < busyUntil ||
+        if (IsPouting || Mood is "softening" or "shy" or "sleepy" or "dozing" || now < busyUntil ||
             lastFastHover is long previous && now - previous < 3000) return null;
         Touch(now); lastFastHover = now;
         Mood = "playful";
@@ -246,7 +283,7 @@ public sealed class TeaseBrain
 
     private TeaseResponse? HoverStill(long now)
     {
-        if (IsPouting || now < busyUntil || pending is not null ||
+        if (IsPouting || Mood is "sleepy" or "dozing" || now < busyUntil || pending is not null ||
             lastStillHover is long previous && now - previous < 5000) return null;
         Touch(now); lastStillHover = now;
         return Respond(now, "peek", Say("hover-still", "你在这里等我呀。", "手停在这里了。", "我也看看你。"), "none", 850);

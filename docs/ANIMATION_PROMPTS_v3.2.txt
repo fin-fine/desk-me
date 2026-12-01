@@ -1,0 +1,67 @@
+===== daily =====
+Builtin image_gen; referenced_image_paths=src/Assets/daily/frame_00.png; transparent_background=true
+Source: exec-84cac0e8-a980-4179-b7c0-9506c7823c5d.png
+
+Use case: identity-preserve / stylized-concept. Asset type: production animation sprite sheet for a Windows desktop pet.
+Use the attached image as the exact character/style/outfit master. Create SIX newly drawn full-body poses of that SAME character, not rotated copies. Preserve face shape, warm dark brown side-parted fringe, small beauty mark, hair color, tiny clover necklace where visible, hand-drawn thin warm outlines, soft cel/watercolor shading, exact outfit details and head-to-body ratio.
+Canvas 1536x1024 landscape, invisible exact 3 columns by 2 rows of equal 512x512 cells. Exactly one full-body character per cell, consistent HEAD SIZE and character scale across all six cells. Each character fully contained in its own cell, generous clear margins, no overlapping adjacent cells. Transparent alpha background, no floor, no ground shadows, no grid lines, no labels, no text, no numbers, no borders, no watermark. Each standing character's feet baseline at roughly y=485 within its cell, body centered horizontally; hair top around y=35. Keep original reference facial identity and modest clothing. NO added animals or objects. Accessories only if already in reference.
+Ordered cells reading left to right then next row:
+1. DIZZY LEFT: slightly leaning to viewer-left, loose elbows balancing, small spiral pupils showing comical dizziness, mouth slightly wobbly. Real drawn leaning body, not canvas rotation.
+2. DIZZY RIGHT: corresponding slight lean to viewer-right, arms shifting the other way to regain balance, same small spiral pupils; complementary wobble animation pose.
+3. RECOVER: standing upright again, normal eyes half open, one hand gently on forehead and the other balancing, faint embarrassed blush.
+4. TIDY: looking down slightly, both hands smoothing the front/sides of her clothing carefully, feet planted and balanced, calm expression.
+5. YAWN: sleepy closed eyes, one hand politely covering open yawning mouth, other arm relaxed, very slight shoulder stretch.
+6. DANGLING: hovering with both knees modestly bent and feet lifted a little, looking down at her feet with surprised pursed mouth, elbows slightly raised for balance. NO hand from above, no string, no chair, no support. Maintain complete covered dress/skirt, no exposed underwear, no falling implication beyond playful desk-pet carrying.
+The result should look like six adjacent animation cels belonging to the provided reference artwork.
+OUTFIT LOCK: ivory/cream short-sleeve puff-sleeved collared blouse, charcoal black pinafore skirt with broad straps, white socks, black Mary Jane shoes, low side ponytail. No glasses, no bag, no hat.
+
+===== dog =====
+Builtin image_gen; referenced_image_paths=src/Assets/dog/frame_00.png; transparent_background=true
+Source: exec-0c68ae36-d3db-40b3-abfc-8dd5d6d7a9f2.png
+
+Use case: identity-preserve / stylized-concept. Asset type: production animation sprite sheet for a Windows desktop pet.
+Use the attached image as the exact character/style/outfit master. Create SIX newly drawn full-body poses of that SAME character, not rotated copies. Preserve face shape, warm dark brown side-parted fringe, small beauty mark, hair color, tiny clover necklace where visible, hand-drawn thin warm outlines, soft cel/watercolor shading, exact outfit details and head-to-body ratio.
+Canvas 1536x1024 landscape, invisible exact 3 columns by 2 rows of equal 512x512 cells. Exactly one full-body character per cell, consistent HEAD SIZE and character scale across all six cells. Each character fully contained in its own cell, generous clear margins, no overlapping adjacent cells. Transparent alpha background, no floor, no ground shadows, no grid lines, no labels, no text, no numbers, no borders, no watermark. Each standing character's feet baseline at roughly y=485 within its cell, body centered horizontally; hair top around y=35. Keep original reference facial identity and modest clothing. NO added animals or objects. Accessories only if already in reference.
+Ordered cells reading left to right then next row:
+1. DIZZY LEFT: slightly leaning to viewer-left, loose elbows balancing, small spiral pupils showing comical dizziness, mouth slightly wobbly. Real drawn leaning body, not canvas rotation.
+2. DIZZY RIGHT: corresponding slight lean to viewer-right, arms shifting the other way to regain balance, same small spiral pupils; complementary wobble animation pose.
+3. RECOVER: standing upright again, normal eyes half open, one hand gently on forehead and the other balancing, faint embarrassed blush.
+4. TIDY: looking down slightly, both hands smoothing the front/sides of her clothing carefully, feet planted and balanced, calm expression.
+5. YAWN: sleepy closed eyes, one hand politely covering open yawning mouth, other arm relaxed, very slight shoulder stretch.
+6. DANGLING: hovering with both knees modestly bent and feet lifted a little, looking down at her feet with surprised pursed mouth, elbows slightly raised for balance. NO hand from above, no string, no chair, no support. Maintain complete covered dress/skirt, no exposed underwear, no falling implication beyond playful desk-pet carrying.
+The result should look like six adjacent animation cels belonging to the provided reference artwork.
+OUTFIT LOCK: dusty pink-and-cream gingham puff-sleeve calf-length tiered dress; soft white headband with long floppy dark brown DOG ears exactly like reference; two low wavy pigtails, little pink woven crossbody bag, white socks, dark Mary Jane shoes. The dog ears must remain floppy; never replace with cat or rabbit ears.
+
+===== ancient =====
+Builtin image_gen; referenced_image_paths=src/Assets/ancient/frame_00.png; transparent_background=true
+Source: exec-e57e9fb4-563a-48c9-be16-66efef88122f.png
+
+Use case: identity-preserve / stylized-concept. Asset type: production animation sprite sheet for a Windows desktop pet.
+Use the attached image as the exact character/style/outfit master. Create SIX newly drawn full-body poses of that SAME character, not rotated copies. Preserve face shape, warm dark brown side-parted fringe, small beauty mark, hair color, tiny clover necklace where visible, hand-drawn thin warm outlines, soft cel/watercolor shading, exact outfit details and head-to-body ratio.
+Canvas 1536x1024 landscape, invisible exact 3 columns by 2 rows of equal 512x512 cells. Exactly one full-body character per cell, consistent HEAD SIZE and character scale across all six cells. Each character fully contained in its own cell, generous clear margins, no overlapping adjacent cells. Transparent alpha background, no floor, no ground shadows, no grid lines, no labels, no text, no numbers, no borders, no watermark. Each standing character's feet baseline at roughly y=485 within its cell, body centered horizontally; hair top around y=35. Keep original reference facial identity and modest clothing. NO added animals or objects. Accessories only if already in reference.
+Ordered cells reading left to right then next row:
+1. DIZZY LEFT: slightly leaning to viewer-left, loose elbows balancing, small spiral pupils showing comical dizziness, mouth slightly wobbly. Real drawn leaning body, not canvas rotation.
+2. DIZZY RIGHT: corresponding slight lean to viewer-right, arms shifting the other way to regain balance, same small spiral pupils; complementary wobble animation pose.
+3. RECOVER: standing upright again, normal eyes half open, one hand gently on forehead and the other balancing, faint embarrassed blush.
+4. TIDY: looking down slightly, both hands smoothing the front/sides of her clothing carefully, feet planted and balanced, calm expression.
+5. YAWN: sleepy closed eyes, one hand politely covering open yawning mouth, other arm relaxed, very slight shoulder stretch.
+6. DANGLING: hovering with both knees modestly bent and feet lifted a little, looking down at her feet with surprised pursed mouth, elbows slightly raised for balance. NO hand from above, no string, no chair, no support. Maintain complete covered dress/skirt, no exposed underwear, no falling implication beyond playful desk-pet carrying.
+The result should look like six adjacent animation cels belonging to the provided reference artwork.
+OUTFIT LOCK: elaborate burgundy red and charcoal black ancient robe with muted gold scrolling embroidery, broad hanging sleeves, red ornamental crown-like comb, gold dangling side hair ornaments, dark shoes. Keep broad robe closed and fully covering legs; in tidy pose smooth broad sleeves/front robe; in dangling pose show only shoe tips and robe movement.
+
+===== qipao =====
+Builtin image_gen; referenced_image_paths=src/Assets/qipao/frame_00.png; transparent_background=true
+Source: exec-94e5774c-27a9-4b52-8e16-5aa08868033a.png
+
+Use case: identity-preserve / stylized-concept. Asset type: production animation sprite sheet for a Windows desktop pet.
+Use the attached image as the exact character/style/outfit master. Create SIX newly drawn full-body poses of that SAME character, not rotated copies. Preserve face shape, warm dark brown side-parted fringe, small beauty mark, hair color, tiny clover necklace where visible, hand-drawn thin warm outlines, soft cel/watercolor shading, exact outfit details and head-to-body ratio.
+Canvas 1536x1024 landscape, invisible exact 3 columns by 2 rows of equal 512x512 cells. Exactly one full-body character per cell, consistent HEAD SIZE and character scale across all six cells. Each character fully contained in its own cell, generous clear margins, no overlapping adjacent cells. Transparent alpha background, no floor, no ground shadows, no grid lines, no labels, no text, no numbers, no borders, no watermark. Each standing character's feet baseline at roughly y=485 within its cell, body centered horizontally; hair top around y=35. Keep original reference facial identity and modest clothing. NO added animals or objects. Accessories only if already in reference.
+Ordered cells reading left to right then next row:
+1. DIZZY LEFT: slightly leaning to viewer-left, loose elbows balancing, small spiral pupils showing comical dizziness, mouth slightly wobbly. Real drawn leaning body, not canvas rotation.
+2. DIZZY RIGHT: corresponding slight lean to viewer-right, arms shifting the other way to regain balance, same small spiral pupils; complementary wobble animation pose.
+3. RECOVER: standing upright again, normal eyes half open, one hand gently on forehead and the other balancing, faint embarrassed blush.
+4. TIDY: looking down slightly, both hands smoothing the front/sides of her clothing carefully, feet planted and balanced, calm expression.
+5. YAWN: sleepy closed eyes, one hand politely covering open yawning mouth, other arm relaxed, very slight shoulder stretch.
+6. DANGLING: hovering with both knees modestly bent and feet lifted a little, looking down at her feet with surprised pursed mouth, elbows slightly raised for balance. NO hand from above, no string, no chair, no support. Maintain complete covered dress/skirt, no exposed underwear, no falling implication beyond playful desk-pet carrying.
+The result should look like six adjacent animation cels belonging to the provided reference artwork.
+OUTFIT LOCK: dark moss-green fitted modest qipao with cream piped mandarin collar and diagonal frog buttons, muted floral embroidery on lower skirt, low side ponytail, cream Mary Jane shoes. Small round pale floral hand fan on a short green handle exactly as reference: in dizzy/yawn/recover/dangling hold it in the non-gesturing hand; in tidy pose one hand smooths skirt and the other holds fan. Do not add slit or change dress length.
